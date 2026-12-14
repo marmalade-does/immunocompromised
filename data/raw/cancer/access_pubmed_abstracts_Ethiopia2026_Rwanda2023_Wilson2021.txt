@@ -1,0 +1,193 @@
+1. Oncologist. 2026 Jul 8;31(8):oyag198. doi: 10.1093/oncolo/oyag198.
+
+Access and time to chemotherapy among Ethiopian cancer patients: a 
+population-based registry study.
+
+Hermann ESM(1), Seife E(2), Santos PSC(1), Kroeber ES(1), Asmare S(3), Roßner 
+S(1), Wienke A(1), Heise M(1)(4), Yesufe AA(5), Addissie A(1)(6), Assefa 
+M(1)(2)(3), Kantelhardt EJ(1)(7).
+
+Author information:
+(1)Global and Planetary Health Working Group, Institute for Medical 
+Epidemiology, Biometrics and Informatics, Martin Luther University 
+Halle-Wittenberg, Halle (Saale) 06112, Germany.
+(2)Department of Oncology, Tikur Anbessa Specialized Hospital, Addis Ababa 
+University, Addis Ababa 5657, Ethiopia.
+(3)Addis Ababa City Cancer Registry, Addis Ababa, Ethiopia.
+(4)Institute of General Practice and Family Medicine, Medical Faculty, 
+Martin-Luther-University Halle-Wittenberg, Halle (Saale) 06112, Germany.
+(5)Department of Oncology, St. Paul Hospital Millennium Medical College, Addis 
+Ababa 1271, Ethiopia.
+(6)School of Public Health, Addis Ababa University, Addis Ababa 9086, Ethiopia.
+(7)Department of Gynecology, Martin Luther University Halle-Wittenberg, Halle 
+(Saale), Germany.
+
+BACKGROUND: Chemotherapy is an essential component of comprehensive cancer care 
+and timely access can improve survival outcomes. The objective of this study was 
+to assess the time to chemotherapy initiation and patient-reported barriers to 
+cancer care among patients from Addis Ababa, Ethiopia.
+METHODS: We conducted a retrospective study using a randomly selected sample of 
+350 patients with common cancers (breast [ICD-10: C50], cervical [C53], 
+colorectal [C18-20], esophageal [C15], gastric [C16], and ovarian [C56]) 
+registered at the population-based Addis Ababa City Cancer Registry in 2021. 
+Patients or their relatives were followed-up via questionnaire-based telephone 
+interview and treatment data were extracted from their medical records. The time 
+from pathological diagnosis to initiation of chemotherapy (time to treatment) 
+was calculated. Regression analyses were conducted to identify predictors of 
+chemotherapy initiation and treatment delays.
+RESULTS: Most patients (71.7%) received chemotherapy and the median time to 
+treatment was 63 days (IQR 36.5-128 days). Patients reported considerable 
+barriers to treatment regarding fear, cost and waiting times. Having health 
+insurance (OR 2.70; 95% CI, 1.33-5.50) and trust in healthcare professionals (OR 
+1.76; 95% CI, 1.16-2.68) were associated with higher odds of receiving 
+chemotherapy. Patients with cervical (OR 0.07; 95% CI, 0.03-0.18), gastric (OR 
+0.21; 95% CI, 0.05-0.86) or esophageal cancer (OR 0.10; 95% CI, 0.02-0.53) were 
+less likely to initiate chemotherapy compared to breast cancer patients. Longer 
+time to treatment was not associated with any of the assessed characteristics or 
+perceived barriers.
+CONCLUSION: Over half of the cancer patients from Addis Ababa wait more than 2 
+months to initiate chemotherapy after a pathological diagnosis. Expanding 
+oncology services and health insurance coverage could enhance access to 
+treatment. Health professionals should promote patient trust by appropriately 
+addressing their psychosocial needs, including cancer-related fear, to improve 
+the uptake of treatment and thus clinical outcomes.
+
+© The Author(s) 2026. Published by Oxford University Press.
+
+DOI: 10.1093/oncolo/oyag198
+PMCID: PMC13375650
+PMID: 42159599 [Indexed for MEDLINE]
+
+Conflict of interest statement: None declared.
+
+
+2. Ecancermedicalscience. 2023 Nov 17;17:1631. doi: 10.3332/ecancer.2023.1631. 
+eCollection 2023.
+
+Assessing the utilization of cancer medicines in Rwanda: an analysis of 
+treatment patterns.
+
+Rubagumya F(1)(2)(3)(4), Wilson B(3)(4)(5), Shyirambere C(6), Manirakiza A(7), 
+Mugenzi P(1), Chamberlin M(8), Hopman WM(9), Booth C(3)(4).
+
+Author information:
+(1)Department of Oncology, Rwanda Military Hospital, KK 739 Street, Kicukiro, PO 
+BOX 4016, Kigali, Rwanda.
+(2)Research for Development (RD) Rwanda, Kigali, Rwanda.
+(3)Division of Cancer Care and Epidemiology, Queen's University Cancer Research 
+Institute, Kingston, ON K7L 3N6, Canada.
+(4)Department of Oncology, Queen's University, Kingston, ON K7L 3N6, Canada.
+(5)School of Public Health, University of New South Wales, Sydney, NSW 2052, 
+Australia.
+(6)Butaro Cancer Center of Excellence, Burera, Rwanda.
+(7)Oncology Unit, Department of Medicine, King Faisal Hospital, PO BOX 2534, 
+Kigali, Rwanda.
+(8)Dartmouth Cancer Center, Lebanon, NH 03755, USA.
+(9)Kingston Health Sciences, Kingston, ON, k7l 2v7, Canada.
+
+INTRODUCTION: Cancer is a growing public health concern in Africa, especially in 
+low- and middle-income countries (LMICs) like Rwanda. Increased cancer 
+incidences translate into increased utilisation of cancer medicine. Access to 
+affordable cancer medicines in Rwanda is a pressing issue as the National Health 
+Insurance plan does not provide coverage for cancer medicines. In this study, we 
+investigated the utilisation patterns of cancer medicines in Rwanda.
+METHODS: This retrospective cross-sectional study was conducted at all referral 
+hospitals (n = 3) capable of delivering chemotherapy in Rwanda. The data 
+collection was over a period of 6 months, during which a team of trained 
+research assistants reviewed a convenience sample of selected patient charts. 
+Both paper charts and electronic medical records were used to collect patients' 
+data, including cancer type, stage, treatment setting, type of drugs or regimen 
+used and completed cycles. Data were analysed using descriptive statistics.
+RESULTS: A total of 630 patients received chemotherapy during the study period 
+and were included. Seventy-seven percent (n = 486) were female and mean age was 
+51 (SD ± 13). Among all patients receiving chemotherapy, 43% (n = 270) had 
+breast cancer, 22% (n = 140) had cervical cancer and 19% (n = 121) had 
+colorectal cancer. The majority of patients (71%) had a community-based 
+insurance. Butaro Cancer Centre treated the most patients (48%, n = 303). 
+Thirty-six percent (221/630) had stage III cancer. The most common regimens 
+within the cohort were adriamycin, cyclophosphamide and taxane, capecitabine and 
+oxaliplatin (CAPOX), paclitaxel + carboplatin and a single agent cisplatin given 
+concurrently with radiotherapy. The proportion of chemotherapy that was given in 
+the curative and palliative setting was 72% and 28% respectively.
+CONCLUSION: Access to affordable cancer medicines remains a challenge in Rwanda. 
+The study's findings provide valuable information on the utilisation patterns of 
+cancer medicines in Rwanda, which can be used to guide policy decisions and 
+improve cancer care in the country.
+
+© the authors; licensee ecancermedicalscience.
+
+DOI: 10.3332/ecancer.2023.1631
+PMCID: PMC10898888
+PMID: 38414961
+
+Conflict of interest statement: The authors declared no conflicts of interest.
+
+
+3. JCO Glob Oncol. 2021 Jun;7:1074-1083. doi: 10.1200/GO.21.00028.
+
+Are NCCN Resource-Stratified Guidelines for Breast Cancer Systemic Therapy 
+Achievable? A Population-Based Study of Global Need and Economic Impact.
+
+Wilson BE(1)(2), Jacob S(1), Do V(1)(3), Amir E(2), Bray F(4), Ferlay J(4), 
+Knaul FM(5)(6)(7)(8)(9), Elawawy A(10)(11), Pearson SA(12)(13), Barton MB(1).
+
+Author information:
+(1)Collaboration for Cancer Outcomes, Research and Evaluation, South West 
+Clinical School, University of New South Wales, Liverpool, New South Wales, 
+Australia.
+(2)Princess Margaret Hospital, University of Toronto, Toronto, Ontario, Canada.
+(3)Liverpool Hospital, Department of Radiation Oncology, Liverpool, New South 
+Wales, Australia.
+(4)Cancer Surveillance Section, International Agency for Cancer Research, Lyon, 
+France.
+(5)Sylvester Comprehensive Cancer Center, University of Miami, Miami, FL.
+(6)Department of Public Health Sciences, Leonard M. Miller School of Medicine, 
+Miami, FL.
+(7)Institute for Advanced Study of the Americas, University of Miami, Coral 
+Gables, FL.
+(8)Tómatelo a Pecho, A.C., Mexico City, Mexico.
+(9)Mexican Health Foundation (FUNSALUD), Mexico City, Mexico.
+(10)Suez Canal University, Ismailia, Egypt.
+(11)Alsoliman Radiation and Oncology Center, Port Said, Egypt.
+(12)Centre for Big Data Research in Health, UNSW, Sydney, Australia.
+(13)Menzies Centre for Health Policy, University of Sydney, Sydney, Australia.
+
+PURPOSE: Resource-stratified guidelines (RSG) for cancer provide a hierarchy of 
+interventions, based on resource availability. We quantify treatment need and 
+cost if National Comprehensive Cancer Network (NCCN) RSGs for breast cancer (BC) 
+are adopted globally.
+METHODS: We developed decision trees for first-course systemic therapy, merged 
+with SEER and Global Cancer Observatory 2018 incidence data to estimate 
+treatment need and cost if NCCN RSG are implemented globally based on 
+country-level income. Simulations were used to quantify need and cost of 
+globally scaling up services to Maximal.
+RESULTS: Based on NCCN RSG, first-course chemotherapy is indicated in 0% 
+(Basic), 87% (Core), and 86% (Enhanced) but declined to 50% (Maximal) because of 
+incorporation of genomic profiling. First-course endocrine therapy (ET) is 
+indicated in 80% in all settings. In 2018, treatment need was 1.4 million people 
+for chemotherapy, 183,943 for human epidermal growth factor receptor 2 (HER2) 
+therapies and 1.6 million for ET. The cost per person for chemotherapy or HER2 
+or immunotherapy increased by 17-fold from Core to Maximal ($1,278-$22,313 
+Australian dollars [AUD]). The cost of ET per person rose eight-fold from Basic 
+to Maximal ($1,236-$9,809 AUD). If all patients with BC globally were treated 
+with Maximal resources, the need for chemotherapy would decline by 28%, whereas 
+cost of first-course treatment would rise by 1.8-fold ($21-$37 billion AUD) 
+because of more costly therapies.
+CONCLUSION: NCCN RSGs for BC could result in chemotherapy overtreatment in Core 
+and Enhanced settings. The absence of chemotherapy in Basic settings should be 
+reconsidered, and future iterations of RSG should perform cross-tumor 
+comparisons to ensure equitable resource distribution and maximize 
+population-level outcomes. Our model is flexible and can be tailored to the 
+costs, population attributes, and resource availability of any institution or 
+country for health-services planning.
+
+DOI: 10.1200/GO.21.00028
+PMCID: PMC8457816
+PMID: 34228485 [Indexed for MEDLINE]
+
+Conflict of interest statement: Susannah JacobStock and Other Ownership 
+Interests: Medibank Private Eitan AmirHonoraria: Apobiologix, Sandoz, Novartis, 
+Exact SciencesExpert Testimony: Genentech/Roche Felicia M. KnaulConsulting or 
+Advisory Role: Merck KGaA/EMD SeronoResearch Funding: Merck KGaA/EMD Serono, 
+Higia Inc, Merck Sharp & DohmeNo other potential conflicts of interest were 
+reported.

@@ -1,0 +1,12 @@
+1. Int J Cancer. 2001 Oct 15;94(2):153-6. doi: 10.1002/ijc.1440.
+
+Estimating the world cancer burden: Globocan 2000.
+
+Parkin DM(1), Bray F, Ferlay J, Pisani P.
+
+Author information:
+(1)Descriptive Epidemiology Unit, International Agency for Research on Cancer, 
+Lyon, France. parkin@iarc.fr
+
+DOI: 10.1002/ijc.1440
+PMID: 11668491 [Indexed for MEDLINE]

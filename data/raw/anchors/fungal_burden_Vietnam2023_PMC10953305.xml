@@ -1,0 +1,1182 @@
+
+<!DOCTYPE article
+  PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Archiving and Interchange DTD with MathML3 v1.4 20241031//EN" "JATS-archivearticle1-4-mathml3.dtd">
+<article id="myc13559" xml:lang="en" article-type="research-article" dtd-version="1.4"><?da-xref-anchor-style autodetect?><processing-meta base-tagset="archiving" mathml-version="3.0" table-model="xhtml" tagset-family="jats"><restricted-by>pmc</restricted-by></processing-meta><front><journal-meta><journal-id journal-id-type="nlm-ta">Mycoses</journal-id><journal-id journal-id-type="iso-abbrev">Mycoses</journal-id><journal-id journal-id-type="pmc-domain-id">379</journal-id><journal-id journal-id-type="pmc-domain">blackwellopen</journal-id><journal-id journal-id-type="nlm-id">8805008</journal-id><journal-id journal-id-type="publisher-id">MYC</journal-id><journal-title-group><journal-title>Mycoses</journal-title></journal-title-group><issn pub-type="ppub">0933-7407</issn><issn pub-type="epub">1439-0507</issn><?publisher_abbrev blackwell?><custom-meta-group><custom-meta><meta-name>pmc-is-collection-domain</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-collection-title</meta-name><meta-value>Wiley Open Access Collection</meta-value></custom-meta></custom-meta-group></journal-meta><article-meta><article-id pub-id-type="pmcid">PMC10953305</article-id><article-id pub-id-type="pmcid-ver">PMC10953305.1</article-id><article-id pub-id-type="pmcaid">10953305</article-id><article-id pub-id-type="pmcaiid">10953305</article-id><article-id pub-id-type="pmid">36564981</article-id><article-id pub-id-type="doi">10.1111/myc.13559</article-id><article-id pub-id-type="publisher-id">MYC13559</article-id><article-id pub-id-type="other">MYC-OR-2022-255.R2</article-id><article-version article-version-type="pmc-version">1</article-version><article-categories><subj-group subj-group-type="overline"><subject>Original Article</subject></subj-group><subj-group subj-group-type="heading"><subject>Original Articles</subject></subj-group></article-categories><title-group><article-title>Updated estimation of the burden of fungal disease in Vietnam</article-title><alt-title alt-title-type="left-running-head">Duong et al.</alt-title></title-group><contrib-group><contrib id="myc13559-cr-0001" contrib-type="author" corresp="yes"><name name-style="western"><surname>Duong</surname><given-names initials="TMN">Tra‐My N.</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-5337-1054</contrib-id><xref rid="myc13559-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="myc13559-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref><address><email>tramy.duongnu@sydney.edu.au</email></address></contrib><contrib id="myc13559-cr-0002" contrib-type="author"><name name-style="western"><surname>Le</surname><given-names initials="MH">Minh‐Hang</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0002-9800-7061</contrib-id><xref rid="myc13559-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="myc13559-aff-0002" ref-type="aff">
+<sup>2</sup>
+</xref></contrib><contrib id="myc13559-cr-0003" contrib-type="author"><name name-style="western"><surname>Beardsley</surname><given-names initials="J">Justin</given-names></name><contrib-id contrib-id-type="orcid" authenticated="false">https://orcid.org/0000-0003-1978-1559</contrib-id><xref rid="myc13559-aff-0001" ref-type="aff">
+<sup>1</sup>
+</xref><xref rid="myc13559-aff-0003" ref-type="aff">
+<sup>3</sup>
+</xref></contrib><contrib id="myc13559-cr-0004" contrib-type="author"><name name-style="western"><surname>Denning</surname><given-names initials="DW">David W.</given-names></name><xref rid="myc13559-aff-0004" ref-type="aff">
+<sup>4</sup>
+</xref><xref rid="myc13559-aff-0005" ref-type="aff">
+<sup>5</sup>
+</xref></contrib><contrib id="myc13559-cr-0005" contrib-type="author"><name name-style="western"><surname>Le</surname><given-names initials="NH">Ngoc‐Huy</given-names></name><xref rid="myc13559-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref></contrib><contrib id="myc13559-cr-0006" contrib-type="author"><name name-style="western"><surname>Nguyen</surname><given-names initials="BNT">Bich‐Ngoc T.</given-names></name><xref rid="myc13559-aff-0006" ref-type="aff">
+<sup>6</sup>
+</xref><xref rid="myc13559-aff-0007" ref-type="aff">
+<sup>7</sup>
+</xref></contrib></contrib-group><aff id="myc13559-aff-0001">
+<label>
+<sup>1</sup>
+</label>
+<named-content content-type="organisation-division">Sydney Infectious Diseases Institute</named-content>
+<institution>The University of Sydney</institution>
+<city>Sydney</city>
+<named-content content-type="country-part">New South Wales</named-content>
+<country country="AU">Australia</country>
+</aff><aff id="myc13559-aff-0002">
+<label>
+<sup>2</sup>
+</label>
+<institution>Woolcock Institute of Medical Research</institution>
+<city>Hanoi</city>
+<country country="VN">Vietnam</country>
+</aff><aff id="myc13559-aff-0003">
+<label>
+<sup>3</sup>
+</label>
+<institution>Westmead Institute for Medical Research</institution>
+<city>Westmead</city>
+<named-content content-type="country-part">New South Wales</named-content>
+<country country="AU">Australia</country>
+</aff><aff id="myc13559-aff-0004">
+<label>
+<sup>4</sup>
+</label>
+<named-content content-type="organisation-division">Manchester Fungal Infection Group, Faculty of Biology, Medicine and Health</named-content>
+<institution>University of Manchester and Manchester Academic Health Science Centre</institution>
+<city>Manchester</city>
+<country country="GB">UK</country>
+</aff><aff id="myc13559-aff-0005">
+<label>
+<sup>5</sup>
+</label>
+<institution>Global Action for Fungal Infections</institution>
+<city>Manchester</city>
+<country country="CH">Switzerland</country>
+</aff><aff id="myc13559-aff-0006">
+<label>
+<sup>6</sup>
+</label>
+<institution>National Lung Hospital</institution>
+<city>Hanoi</city>
+<country country="VN">Vietnam</country>
+</aff><aff id="myc13559-aff-0007">
+<label>
+<sup>7</sup>
+</label>
+<institution>Hanoi Medical University</institution>
+<city>Hanoi</city>
+<country country="VN">Vietnam</country>
+</aff><author-notes><corresp id="correspondenceTo">
+<label>*</label>
+<bold>Correspondence</bold>
+<break/>
+Tra‐My N. Duong, Sydney Infectious Diseases Institute, The University of Sydney, Sydney, New South Wales, Australia.<break/>
+Email: <email>tramy.duongnu@sydney.edu.au</email>
+<break/>
+</corresp></author-notes><pub-date pub-type="epub"><day>06</day><month>1</month><year>2023</year></pub-date><pub-date pub-type="ppub"><month>4</month><year>2023</year></pub-date><volume>66</volume><issue seq="100">4</issue><issue-id pub-id-type="pmc-issue-id">458263</issue-id><issue-id pub-id-type="doi">10.1111/myc.v66.4</issue-id><fpage>346</fpage><lpage>353</lpage><history>
+<date date-type="rev-recd"><day>14</day><month>12</month><year>2022</year></date>
+<date date-type="received"><day>12</day><month>8</month><year>2022</year></date>
+<date date-type="accepted"><day>19</day><month>12</month><year>2022</year></date>
+</history><pub-history><event event-type="pmc-release"><date><day>20</day><month>03</month><year>2024</year></date></event><event event-type="pmc-live"><date><day>21</day><month>03</month><year>2024</year></date></event><event event-type="pmc-last-change"><date iso-8601-date="2024-03-21 11:25:13.757"><day>21</day><month>03</month><year>2024</year></date></event></pub-history><permissions><copyright-statement content-type="article-copyright">© 2022 The Authors. <italic toggle="yes">Mycoses</italic> published by Wiley‐VCH GmbH.</copyright-statement><license><ali:license_ref xmlns:ali="http://www.niso.org/schemas/ali/1.0/" specific-use="textmining" content-type="ccbynclicense">https://creativecommons.org/licenses/by-nc/4.0/</ali:license_ref><license-p>This is an open access article under the terms of the <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" ext-link-type="uri" xlink:href="https://creativecommons.org/licenses/by-nc/4.0/">http://creativecommons.org/licenses/by-nc/4.0/</ext-link> License, which permits use, distribution and reproduction in any medium, provided the original work is properly cited and is not used for commercial purposes.</license-p></license></permissions><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pmc-pdf" xlink:href="MYC-66-346.pdf"><?pdf-name MYC-66-346.pdf?><?pdf-size 1187272?><?pdf-md5 2f86dca3f17ff3ac02c8429db10088bd?><?pdf-image-server-status NEVER_LOAD?><?pdf-cloudpmc-urn urn:app:11fc/10953305/2f86dca3f17f/MYC-66-346.pdf?></self-uri><self-uri xmlns:xlink="http://www.w3.org/1999/xlink" content-type="pdf" xlink:href="file:MYC-66-346.pdf"/><abstract><title>Abstract</title><sec id="myc13559-sec-0001"><title>Background</title><p>Anecdotally, the burden of fungal diseases in Vietnam is rapidly rising, but there has been no updated estimate on this issue since a previous report in 2015.</p></sec><sec id="myc13559-sec-0002"><title>Objectives</title><p>In this study, we aimed at estimating the incidence and prevalence of serious fungal infections for the year 2020.</p></sec><sec id="myc13559-sec-0003"><title>Methods</title><p>We made estimates with a previously described methodology, using reports on the incidence and prevalence of various established risk factors for fungal infections from local, regional or global sources.</p></sec><sec id="myc13559-sec-0004"><title>Results</title><p>We estimated 2,389,661 cases of serious fungal infection occurred in Vietnam in 2020. The most common condition was recurrent vaginal candidiasis (4047/100,000 women annually). Among people living with HIV, we estimated 451 cases of cryptococcal meningitis, 1030 of pneumocystis pneumonia, 166 of histoplasmosis and 1612 of talaromycosis annually. Candidaemia incidence was estimated at 12/100,000 population each year. Owing to its high burden of tuberculosis and respiratory diseases, Vietnam had high rates of severe infections caused by <italic toggle="no">Aspergillus</italic> species. Incidence of invasive aspergillosis is 24/100,000 population, allergic bronchopulmonary aspergillosis 78/100,000 and severe asthma with fungal sensitisation 102/100,000. Five‐year period prevalence of chronic pulmonary aspergillosis is 120/100,000 population /5‐year period. Mucormycosis, fungal keratitis and tinea capitis were estimated at 192, 14,431 and 201 episodes each year, respectively.</p></sec><sec id="myc13559-sec-0005"><title>Conclusions</title><p>The number of patients with mycoses in Vietnam is likely underestimated due to a lack of local data and limited diagnostic capacity, but at least 2.5% of the population might have some form of serious fungal disease.</p></sec></abstract><kwd-group kwd-group-type="author-generated"><kwd id="myc13559-kwd-0001">burden</kwd><kwd id="myc13559-kwd-0002">epidemiology</kwd><kwd id="myc13559-kwd-0003">fungal</kwd><kwd id="myc13559-kwd-0004">incidence</kwd><kwd id="myc13559-kwd-0005">prevalence</kwd><kwd id="myc13559-kwd-0006">Vietnam</kwd></kwd-group><funding-group><award-group id="funding-0001"><funding-source><institution-wrap><institution>National Health and Medical Research Council
+</institution><institution-id institution-id-type="doi">10.13039/501100000925</institution-id></institution-wrap></funding-source></award-group></funding-group><counts><fig-count count="1"/><table-count count="2"/><page-count count="8"/><word-count count="5171"/></counts><custom-meta-group><custom-meta><meta-name>pmc-status-qastatus</meta-name><meta-value>0</meta-value></custom-meta><custom-meta><meta-name>pmc-status-live</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-status-embargo</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-status-released</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-open-access</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-olf</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-manuscript</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-legally-suppressed</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-pdf</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-has-supplement</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-pdf-only</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-suppress-copyright</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-real-version</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-is-scanned-article</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-preprint</meta-name><meta-value>no</meta-value></custom-meta><custom-meta><meta-name>pmc-prop-in-epmc</meta-name><meta-value>yes</meta-value></custom-meta><custom-meta><meta-name>pmc-license-ref</meta-name><meta-value>CC BY-NC</meta-value></custom-meta><custom-meta><meta-name>source-schema-version-number</meta-name><meta-value>2.0</meta-value></custom-meta><custom-meta><meta-name>cover-date</meta-name><meta-value>April 2023</meta-value></custom-meta><custom-meta><meta-name>details-of-publishers-convertor</meta-name><meta-value>Converter:WILEY_ML3GV2_TO_JATSPMC version:6.3.9 mode:remove_FC converted:20.03.2024</meta-value></custom-meta></custom-meta-group></article-meta><notes><p content-type="self-citation">
+<mixed-citation publication-type="journal" id="MYC13559-cit-2001">
+<string-name name-style="western">
+<surname>Duong</surname>
+<given-names>T‐M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Le</surname>
+<given-names>M‐H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Beardsley</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Denning</surname>
+<given-names>DW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Le</surname>
+<given-names>N‐H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nguyen</surname>
+<given-names>B‐N</given-names>
+</string-name>. <article-title>Updated estimation of the burden of fungal disease in Vietnam</article-title>. <source>Mycoses</source>. <year>2023</year>;<volume>66</volume>:<fpage>346</fpage>‐<lpage>353</lpage>. doi:<pub-id pub-id-type="doi">10.1111/myc.13559</pub-id>
+<pub-id pub-id-type="pmid">36564981</pub-id>
+<pub-id pub-id-type="pmcid">PMC10953305</pub-id></mixed-citation>
+</p></notes></front><body id="myc13559-body-0001"><sec id="myc13559-sec-0006"><label>1</label><title>INTRODUCTION</title><p>Serious fungal diseases cause significant morbidity and mortality worldwide. They affect more than 150 million people, with &gt;1.6 million deaths a year.<xref rid="myc13559-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref> Identification of high‐risk patients is an important initial step to reduce fungal infection‐associated mortality. The risk of serious fungal infections increases with the presence of certain underlying conditions, including HIV/AIDS, pulmonary tuberculosis (PTB), asthma, chronic obstructive pulmonary disease (COPD), leukaemia and solid organ transplantation. In addition, COVID‐19 has recently been identified as a new risk factor for invasive fungal infection because of its effect on the immune system and because treatments for COVID‐19 can weaken the body's defences against fungi.<xref rid="myc13559-bib-0002" ref-type="bibr">
+<sup>2</sup>
+</xref> Fungal co‐infections have been reported in COVID‐19 patients, with most commonly caused by <italic toggle="yes">Aspergillus</italic>, <italic toggle="yes">Candida</italic> and <italic toggle="yes">Mucormycetes</italic>.<xref rid="myc13559-bib-0003" ref-type="bibr">
+<sup>3</sup>
+</xref>, <xref rid="myc13559-bib-0004" ref-type="bibr">
+<sup>4</sup>
+</xref>, <xref rid="myc13559-bib-0005" ref-type="bibr">
+<sup>5</sup>
+</xref>, <xref rid="myc13559-bib-0006" ref-type="bibr">
+<sup>6</sup>
+</xref>, <xref rid="myc13559-bib-0007" ref-type="bibr">
+<sup>7</sup>
+</xref>
+</p><p>Vietnam has a population of about 100 million, and large numbers of people are affected by tuberculosis, HIV infection and more recently COVID‐19.<xref rid="myc13559-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> In the limited context of both reliable diagnostics and antifungal medications, it is a challenge for Vietnamese clinicians to confirm causative fungal pathogens and to select appropriate antifungal therapy. Therefore, there is a need to raise awareness among clinicians and community members about mycoses. In 2015, the first report on the burden of fungal diseases in Vietnam was published, but since then, no further estimates on this issue have been made.<xref rid="myc13559-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>
+</p><p>Many factors including the advancement of medicine and public health initiatives, emerging diseases and changes to vulnerable populations are likely to have altered the frequency of fungal diseases. Furthermore, access to national databases in Vietnam is improving, for example, Health Statistics Yearbook. Therefore, an updated and improved estimate of the fungal disease burden in Vietnam is timely. This will provide critical baseline information that enables government leaders to identify which programmes are working and achieving the highest returns.</p></sec><sec sec-type="materials-and-methods" id="myc13559-sec-0007"><label>2</label><title>MATERIALS AND METHODS</title><p>The authors confirm that the ethical policies of the journal have been adhered to. No ethics approval is required since the study only used publicly available data. No individual patient data were used.</p><p>We estimated the burden of serious fungal infections in Vietnam using an updated version of the methodology previously described.<xref rid="myc13559-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> In brief, this approach sources publicly available data on the prevalence of risk factors and multiplies them by published data on the incidence of fungal infections related to those risk factors, to arrive at estimates of likely annual incidence and prevalence. In the absence of surveillance, this is the best method to make such estimates. By virtue of using the same methods as implemented in numerous other countries, this approach has the additional benefit of generating data that are comparable between countries. We held a series of round table discussions with Vietnamese clinicians, researchers, scientists and international collaborators to establish optimal sources of data and to identify clinicians working in relevant areas, who could potentially supplement published data with personal communications.</p><p>Using relevant keywords, we searched for updates on local disease and risk factor data through PubMed (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.ncbi.nlm.nih.gov/" ext-link-type="uri">https://www.ncbi.nlm.nih.gov/</ext-link>) with date of publication within the last 5 years; if there were no matches in the certain period of time, we would extend the search period, but no later than 2010. In the absence of local information, the best alternative source would be from other Southeast Asian countries, otherwise from international reports.</p><p>We used the national population estimates 2019 from the General Statistics Office of Vietnam (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.gso.gov.vn" ext-link-type="uri">www.gso.gov.vn</ext-link>). HIV‐related data were derived from the Vietnam Administration of HIV/AIDS Control (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.vaac.gov.vn" ext-link-type="uri">www.vaac.gov.vn</ext-link>). The WHO Global Tuberculosis Programme (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.who.int/teams/global-tuberculosis-programme" ext-link-type="uri">https://www.who.int/teams/global‐tuberculosis‐programme</ext-link>) and the Vietnam National Tuberculosis Programme provided information on tuberculosis (TB) and pulmonary TB incidences in 2020, respectively.</p><p>In this study, we calculated the burden of HIV‐related fungal diseases including cryptococcal meningitis (CM), pneumocystis pneumonia (PCP) and histoplasmosis, in the HIV population at risk for new AIDS infections and drug resistance; except talaromycosis (previously termed penicilliosis) was calculated against the at‐risk population of new HIV infections and drug resistance to match the reference disease rate used. We considered new AIDS cases were newly diagnosed HIV patients having CD4 ≤ 100 cells/μl, with an assumption of patients presenting CD4 count 100–200 cells/μl as not at risk.</p><p>For candidaemia, we used a regional median rate to estimate its incidence based on hospital admissions in Vietnam.<xref rid="myc13559-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="myc13559-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="myc13559-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="myc13559-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="myc13559-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="myc13559-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> Since the number of national inpatients in 2019 was not available, we referred to the 2018 figure recorded by Vietnam Ministry of Health (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.moh.gov.vn" ext-link-type="uri">www.moh.gov.vn</ext-link>). Other <italic toggle="yes">Candida</italic> infections such as peritoneal candidiasis, oral candidiasis, oesophageal candidiasis and recurrent vulvovaginal candidiasis (RVVC) incidences were updated with more recent data.</p><p>In the current estimate of invasive aspergillosis (IA), besides leukaemia, organ transplant and COPD hospitalisation, we added risk factors of haematopoietic stem cell transplantation (HSCT), lung cancer and HIV/AIDS‐related death into the calculation. Chronic pulmonary aspergillosis (CPA) incidence was estimated based on combination of misdiagnosed cases, CPA cases arising within 12 months of TB diagnosis or subsequent years plus 33% additional cases, for those not linked to TB (based on international reports).<xref rid="myc13559-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="myc13559-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="myc13559-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="myc13559-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="myc13559-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref> The method for estimating allergic bronchopulmonary aspergillosis (ABPA) and severe asthma with fungal sensitisation (SAFS) remained unchanged from 2015, except the denominator numbers for adult asthma cases were updated to reflect local reports.<xref rid="myc13559-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref>, <xref rid="myc13559-bib-0021" ref-type="bibr">
+<sup>21</sup>
+</xref>
+</p><p>The incidence of fungal keratitis, mucormycosis and tinea capitis was estimated based on recent regional data.</p></sec><sec sec-type="results" id="myc13559-sec-0008"><label>3</label><title>RESULTS</title><sec id="myc13559-sec-0009"><label>3.1</label><title>Population and country profile</title><p>Vietnam is one of the most dynamic emerging countries in the Southeast Asia region and now classified as a lower middle‐income country by the World Bank (<ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.worldbank.org" ext-link-type="uri">https://www.worldbank.org</ext-link>). In 2019, the entire country population was 96,208,984 with 24.3% under 15 years old (<italic toggle="yes">n</italic> = 23,378,783). 32.9% of women were over 50 years, and there were 27,810,118 women between 15 and 54 years old.<xref rid="myc13559-bib-0008" ref-type="bibr">
+<sup>8</sup>
+</xref> Figure <xref rid="myc13559-fig-0001" ref-type="fig">1</xref> shows the population structure of Vietnam in 2019. According to the Vietnam Health Statistics Yearbook 2018, there were approximately 15,361,698 inpatients.<xref rid="myc13559-bib-0023" ref-type="bibr">
+<sup>23</sup>
+</xref>
+</p><fig position="float" fig-type="FIGURE" id="myc13559-fig-0001" orientation="portrait"><label>FIGURE 1</label><caption><p>Population structure by age and gender in Vietnam, 2019 (data source: <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://population.un.org/wpp/Download/Standard/CSV/" ext-link-type="uri">https://population.un.org/wpp/Download/Standard/CSV/</ext-link>)<xref rid="myc13559-bib-0024" ref-type="bibr">
+<sup>24</sup>
+</xref>
+</p></caption><graphic xmlns:xlink="http://www.w3.org/1999/xlink" position="anchor" id="jats-graphic-1" orientation="portrait" xlink:href="MYC-66-346-g001.jpg"><?image-name MYC-66-346-g001.jpg?><?image-size 65551?><?image-md5 527437143be93f8ae2ede4389a7796ee?><?image-image-server-status LOAD_COMPLETED?><?image-original-height 652?><?image-original-width 1064?><?image-scaled-height 434?><?image-scaled-width 709?><?image-cloudpmc-urn urn:cdn:blobs/11fc/10953305/527437143be9/MYC-66-346-g001.jpg?><?thumb-name MYC-66-346-g001.gif?><?thumb-size 3086?><?thumb-md5 3fe9b26e0da3889fed0ed3ad48db2963?><?thumb-image-server-status NEVER_LOAD?><?thumb-scaled-height 80?><?thumb-scaled-width 130?><?thumb-cloudpmc-urn urn:cdn:blobs/11fc/10953305/3fe9b26e0da3/MYC-66-346-g001.gif?></graphic></fig><p>Table <xref rid="myc13559-tbl-0001" ref-type="table">1</xref> presents the estimated prevalence and incidence rates of selected serious fungal infections burden in Vietnam in 2020. We estimate 2,389,661 episodes of serious fungal infection occurred in Vietnam in 2020.</p><table-wrap position="float" id="myc13559-tbl-0001" content-type="TABLE" orientation="portrait"><label>TABLE 1</label><caption><p>Estimation of total case numbers, prevalence and incidence rates of selected serious fungal infections in Vietnam, 2020.</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">Infection</th><th align="left" valign="bottom" rowspan="1" colspan="1">Burden</th><th align="left" valign="bottom" rowspan="1" colspan="1">Cases incidence/prevalence per 100 k population</th><th align="left" valign="bottom" rowspan="1" colspan="1">Estimation method</th><th align="left" valign="bottom" rowspan="1" colspan="1">References</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Cryptococcal meningitis</td><td align="left" valign="top" rowspan="1" colspan="1">451</td><td align="left" valign="top" rowspan="1" colspan="1">0.5</td><td align="left" valign="top" rowspan="1" colspan="1">3.1% of both newly diagnosed AIDS and HIV drug resistance are CrAg‐positive; 70% of positive cases develop into CM</td><td align="left" valign="top" rowspan="1" colspan="1">
+<xref rid="myc13559-bib-0026" ref-type="bibr">26</xref>, <xref rid="myc13559-bib-0028" ref-type="bibr">28</xref>, <xref rid="myc13559-bib-0029" ref-type="bibr">29</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Pneumocystis pneumonia</td><td align="left" valign="top" rowspan="1" colspan="1">1030</td><td align="left" valign="top" rowspan="1" colspan="1">1.1</td><td align="left" valign="top" rowspan="1" colspan="1">6.2% cases of both newly diagnosed AIDS and HIV drug resistance</td><td align="left" valign="top" rowspan="1" colspan="1">
+<xref rid="myc13559-bib-0030" ref-type="bibr">30</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Histoplasmosis</td><td align="left" valign="top" rowspan="1" colspan="1">166</td><td align="left" valign="top" rowspan="1" colspan="1">0.2</td><td align="left" valign="top" rowspan="1" colspan="1">1% cases of both newly diagnosed AIDS and HIV drug resistance</td><td align="left" valign="top" rowspan="1" colspan="1">
+<xref rid="myc13559-bib-0031" ref-type="bibr">31</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Talaromycosis</td><td align="left" valign="top" rowspan="1" colspan="1">1612</td><td align="left" valign="top" rowspan="1" colspan="1">1.7</td><td align="left" valign="top" rowspan="1" colspan="1">6.4% cases of newly diagnosed HIV/AIDS and HIV drug resistance</td><td align="left" valign="top" rowspan="1" colspan="1">
+<xref rid="myc13559-bib-0032" ref-type="bibr">32</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Oral candidiasis</td><td align="left" valign="top" rowspan="1" colspan="1">80,574</td><td align="left" valign="top" rowspan="1" colspan="1">83.7</td><td align="left" valign="top" rowspan="1" colspan="1">37.7% of total HIV patients</td><td align="left" valign="top" rowspan="1" colspan="1">
+<xref rid="myc13559-bib-0032" ref-type="bibr">32</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Oesophageal candidiasis</td><td align="left" valign="top" rowspan="1" colspan="1">19,349</td><td align="left" valign="top" rowspan="1" colspan="1">20.1</td><td align="left" valign="top" rowspan="1" colspan="1">20% of HIV patients not on ARTs and 5% of those taking ARTs</td><td align="left" valign="top" rowspan="1" colspan="1">
+<xref rid="myc13559-bib-0033" ref-type="bibr">33</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Chronic pulmonary aspergillosis (CPA)</td><td align="left" valign="top" rowspan="1" colspan="1">115,675</td><td align="left" valign="top" rowspan="1" colspan="1">120.2</td><td align="left" valign="top" rowspan="1" colspan="1">Combination of misdiagnosed cases, CPA cases arising within 12 months of TB diagnosis and subsequently; plus 33% additional cases, not linked to TB</td><td align="left" valign="top" rowspan="1" colspan="1">
+<xref rid="myc13559-bib-0016" ref-type="bibr">16</xref>, <xref rid="myc13559-bib-0017" ref-type="bibr">17</xref>, <xref rid="myc13559-bib-0018" ref-type="bibr">18</xref>, <xref rid="myc13559-bib-0019" ref-type="bibr">19</xref>, <xref rid="myc13559-bib-0020" ref-type="bibr">20</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Allergic bronchopulmonary aspergillosis (ABPA)</td><td align="left" valign="top" rowspan="1" colspan="1">74,658</td><td align="left" valign="top" rowspan="1" colspan="1">77.6</td><td align="left" valign="top" rowspan="1" colspan="1">2.5% of adult asthmatics</td><td align="left" valign="top" rowspan="1" colspan="1">
+<xref rid="myc13559-bib-0038" ref-type="bibr">38</xref>, <xref rid="myc13559-bib-0039" ref-type="bibr">39</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Severe asthma with fungal sensitisation (SAFS)</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>98,549</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>102.4</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">33% of the most severe adult asthmatics</td><td align="left" valign="top" rowspan="1" colspan="1">
+<xref rid="myc13559-bib-0040" ref-type="bibr">40</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Invasive aspergillosis (IA)</td><td align="left" valign="top" rowspan="1" colspan="1">
+<p>23,470</p>
+</td><td align="left" valign="top" rowspan="1" colspan="1">24.4</td><td align="left" valign="top" rowspan="1" colspan="1">10% AML; 10% non‐AML haematological malignancy; 10% allogeneic HSCT; 1% renal transplants; 6% lung transplants; 6% heart transplants; 4% liver transplants; 2.6% lung cancer; 3.9% COPD hospitalisation; 4% AIDS‐related death</td><td align="left" valign="top" rowspan="1" colspan="1">
+<xref rid="myc13559-bib-0001" ref-type="bibr">1</xref>, <xref rid="myc13559-bib-0042" ref-type="bibr">42</xref>, <xref rid="myc13559-bib-0043" ref-type="bibr">43</xref>, <xref rid="myc13559-bib-0044" ref-type="bibr">44</xref>, <xref rid="myc13559-bib-0045" ref-type="bibr">45</xref>, <xref rid="myc13559-bib-0046" ref-type="bibr">46</xref>, <xref rid="myc13559-bib-0047" ref-type="bibr">47</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Candidaemia</td><td align="left" valign="top" rowspan="1" colspan="1">11,291</td><td align="left" valign="top" rowspan="1" colspan="1">11.7</td><td align="left" valign="top" rowspan="1" colspan="1">0.74/1000 hospital admissions; 23.1% of cases occurred in the ICUs</td><td align="left" valign="top" rowspan="1" colspan="1">
+<xref rid="myc13559-bib-0010" ref-type="bibr">10</xref>, <xref rid="myc13559-bib-0011" ref-type="bibr">11</xref>, <xref rid="myc13559-bib-0012" ref-type="bibr">12</xref>, <xref rid="myc13559-bib-0013" ref-type="bibr">13</xref>, <xref rid="myc13559-bib-0014" ref-type="bibr">14</xref>, <xref rid="myc13559-bib-0015" ref-type="bibr">15</xref>, <xref rid="myc13559-bib-0049" ref-type="bibr">49</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Candida peritonitis</td><td align="left" valign="top" rowspan="1" colspan="1">1305</td><td align="left" valign="top" rowspan="1" colspan="1">1.4</td><td align="left" valign="top" rowspan="1" colspan="1">50% of candidaemia cases in ICU</td><td align="left" valign="top" rowspan="1" colspan="1">
+<xref rid="myc13559-bib-0050" ref-type="bibr">50</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Recurrent vaginal candidiasis &gt;4/times/year</td><td align="left" valign="top" rowspan="1" colspan="1">1,946,708</td><td align="left" valign="top" rowspan="1" colspan="1">4047</td><td align="left" valign="top" rowspan="1" colspan="1">7% of women 15–54 years old</td><td align="left" valign="top" rowspan="1" colspan="1">
+<xref rid="myc13559-bib-0051" ref-type="bibr">51</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Mucormycosis</td><td align="left" valign="top" rowspan="1" colspan="1">192</td><td align="left" valign="top" rowspan="1" colspan="1">0.20</td><td align="left" valign="top" rowspan="1" colspan="1">2 cases per 1000,000 population</td><td align="left" valign="top" rowspan="1" colspan="1">
+<xref rid="myc13559-bib-0052" ref-type="bibr">52</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Fungal keratitis</td><td align="left" valign="top" rowspan="1" colspan="1">14,431</td><td align="left" valign="top" rowspan="1" colspan="1">15</td><td align="left" valign="top" rowspan="1" colspan="1">15 cases per 100,000 population</td><td align="left" valign="top" rowspan="1" colspan="1">
+<xref rid="myc13559-bib-0052" ref-type="bibr">52</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Tinea capitis</td><td align="left" valign="top" rowspan="1" colspan="1">201</td><td align="left" valign="top" rowspan="1" colspan="1">0.21</td><td align="left" valign="top" rowspan="1" colspan="1">0.86 per 100,000 children &lt;15 years old</td><td align="left" valign="top" rowspan="1" colspan="1">
+<xref rid="myc13559-bib-0053" ref-type="bibr">53</xref>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Total estimated cases</td><td align="left" valign="top" rowspan="1" colspan="1">2,389,661</td><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/><td align="left" valign="top" rowspan="1" colspan="1"/></tr></tbody></table><table-wrap-foot id="myc13559-ntgp-0001"><fn id="myc13559-note-0001"><p>Abbreviations: AIDS, acquired immune deficiency syndrome; AML, acute myeloid leukaemia; ART, antiretroviral therapy; COPD, chronic obstructive pulmonary disease; CM, cryptococcal meningitis; CPA, chronic pulmonary aspergillosis; CrAg, cryptococcal antigenaemia; HIV, human immunodeficiency virus; HSCT, haematopoietic stem cell transplantation; ICU, intensive care unit; TB, tuberculosis.</p></fn></table-wrap-foot></table-wrap></sec><sec id="myc13559-sec-0010"><label>3.2</label><title>
+<styled-content style="fixed-case" toggle="no">HIV</styled-content>‐related fungal infections</title><p>In the Vietnam Administration of HIV/AIDS Control report, the total number of people living with HIV cumulative to 2020 was 213,724 with 13,955 new HIV/AIDS cases; 73% of patients were on antiretroviral therapy or ART (<italic toggle="yes">n</italic> = 155,973). There were 2160 deaths, almost all in adults.<xref rid="myc13559-bib-0025" ref-type="bibr">
+<sup>25</sup>
+</xref>
+</p><p>According to two different reports from Vietnam, 38.6% of newly diagnosed HIV patients would have a CD4 count ≤100 cells/μl and 7.2% of patients on ART would develop drug resistance, we expected about 5387 new AIDS cases and 11,230 cases with virologic failure in 2020.<xref rid="myc13559-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>, <xref rid="myc13559-bib-0027" ref-type="bibr">
+<sup>27</sup>
+</xref> Therefore, the total population at risk used to estimate the burdens of CM, PCP and histoplasmosis was 16,617 cases.</p><p>Cryptococcal meningitis infection occurred in both HIV and non‐HIV groups at a ratio of 4:1.<xref rid="myc13559-bib-0028" ref-type="bibr">
+<sup>28</sup>
+</xref> In the HIV population, 3.1% were found to be positive for cryptococcal antigenaemia (CrAg), and 70% of CrAg‐positive cases would develop cryptococcal diseases.<xref rid="myc13559-bib-0026" ref-type="bibr">
+<sup>26</sup>
+</xref>, <xref rid="myc13559-bib-0029" ref-type="bibr">
+<sup>29</sup>
+</xref> Based on these reported figures, we estimated approximately 451 cases of CM (0.5/100,000 annually), with 361 in the HIV group and 90 in the non‐HIV group. PCP was expected to affect 1030 cases (1.1/100,000) and disseminated histoplasmosis 166 cases (0.2/100,000).<xref rid="myc13559-bib-0030" ref-type="bibr">
+<sup>30</sup>
+</xref>, <xref rid="myc13559-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>
+</p><p>Talaromycosis was assumed to occur in the HIV population at risk for new infection and drug resistance (<italic toggle="yes">n</italic> = 25,185); we predicted 1612 cases (1.7/100,000).<xref rid="myc13559-bib-0032" ref-type="bibr">
+<sup>32</sup>
+</xref>
+</p><p>Oral candidiasis occurred in 37.7% of HIV‐infected patients, whereas oesophageal candidiasis affected 20% of HIV patients not on ART and 5% of those on ART.<xref rid="myc13559-bib-0033" ref-type="bibr">
+<sup>33</sup>
+</xref>, <xref rid="myc13559-bib-0034" ref-type="bibr">
+<sup>34</sup>
+</xref> As a result, oral candidiasis and oesophageal candidiasis were estimated in 83.7/100,000 and 20.1/100,000 population, respectively. Due to a lack of information, we were unable to estimate incidences in other non‐HIV populations, such as those with cancer, neonates and taking steroid inhalers.</p></sec><sec id="myc13559-sec-0011"><label>3.3</label><title>Fungal infections in patients with respiratory diseases</title><p>Vietnam is a high TB burden country, with 172,000 cases occurring annually in the population.<xref rid="myc13559-bib-0035" ref-type="bibr">
+<sup>35</sup>
+</xref> Of which, 137,600 cases were PTB, including 4480 having HIV positive and 133,120 having HIV negative [personal communication with the Vietnam National TB Programme]. According to a study from Vietnam, COPD admissions to hospital per year were 574,162.<xref rid="myc13559-bib-0036" ref-type="bibr">
+<sup>36</sup>
+</xref> More men smoke cigarettes than women in Vietnam, but smoke exposure is common (passive smoking). Asthma was found to affect 4.1% of adults (<italic toggle="yes">n</italic> = 2,986,321), whereas cystic fibrosis is rare.<xref rid="myc13559-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>
+</p><p>Among PTB survivors, we estimated approximately 17,702 cases of CPA occurred each year. The CPA 5‐year prevalence was about 77,502 cases after taking into account the annual expected deaths among those survivors over the course of 5 years. The total prevalence of CPA was anticipated to be 115,675 cases by adding the 33% of cases that are unrelated to TB.<xref rid="myc13559-bib-0016" ref-type="bibr">
+<sup>16</sup>
+</xref>, <xref rid="myc13559-bib-0017" ref-type="bibr">
+<sup>17</sup>
+</xref>, <xref rid="myc13559-bib-0018" ref-type="bibr">
+<sup>18</sup>
+</xref>, <xref rid="myc13559-bib-0019" ref-type="bibr">
+<sup>19</sup>
+</xref>, <xref rid="myc13559-bib-0020" ref-type="bibr">
+<sup>20</sup>
+</xref>
+</p><p>Allergic bronchopulmonary aspergillosis was first described in Vietnam in 2016.<xref rid="myc13559-bib-0037" ref-type="bibr">
+<sup>37</sup>
+</xref> Using international data, indicating that typically around 2.5% of adult asthmatics have ABPA, we estimated 74,658 cases per year.<xref rid="myc13559-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="myc13559-bib-0038" ref-type="bibr">
+<sup>38</sup>
+</xref>, <xref rid="myc13559-bib-0039" ref-type="bibr">
+<sup>39</sup>
+</xref> Assuming that fungal sensitisation occurs in 33% of the worst 10% adult asthmatics, SAFS was anticipated to affect 98,549 cases annually (102.4/100,000).<xref rid="myc13559-bib-0022" ref-type="bibr">
+<sup>22</sup>
+</xref>, <xref rid="myc13559-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref>
+</p></sec></sec><sec id="myc13559-sec-0012"><label>4</label><title>FUNGAL INFECTIONS ASSOCIATED WITH HAEMATOLOGICAL AND TRANSPLANTATION RISK FACTORS</title><p>The incidence of acute myeloid leukaemia (AML) was approximately 1.54 per 100,000 population.<xref rid="myc13559-bib-0040" ref-type="bibr">
+<sup>40</sup>
+</xref> Over a 15‐year period (2006–2020), there were an estimated 1127 cases of HSCT and 58.74% were allogeneic HSCTs—approximately 44 cases per year. From 2013 to 2021, 553 kidneys, 5 hearts, 1 lung and 35 livers were transplanted annually, but with no national registry. These HSCTs and solid organ transplantation figures were collected from the 20 major national hospitals [personal communication Dr. Nguyen Thi Bich Ngoc, Respiratory dept, National Lung Hospital in Hanoi]. Vietnam had 26,262 new cases (14.4% of all cancers) of lung cancer diagnosed in 2020, with men affected three times as commonly as women.<xref rid="myc13559-bib-0041" ref-type="bibr">
+<sup>41</sup>
+</xref>
+</p><p>We estimated that IA might occur in 10% of AML patients, 10% of patients with non‐AML haematological malignancies, 10% of allogenic HSCT transplants, 1% of renal transplants, 6% of lung transplants, 6% of heart transplants, 4% of liver transplants and 2.6% lung cancer patients. IA was also anticipated to be present in 4% of AIDS‐related deaths and 3.9% of COPD hospitalisations.<xref rid="myc13559-bib-0001" ref-type="bibr">
+<sup>1</sup>
+</xref>, <xref rid="myc13559-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref>, <xref rid="myc13559-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref>, <xref rid="myc13559-bib-0045" ref-type="bibr">
+<sup>45</sup>
+</xref>, <xref rid="myc13559-bib-0046" ref-type="bibr">
+<sup>46</sup>
+</xref>, <xref rid="myc13559-bib-0047" ref-type="bibr">
+<sup>47</sup>
+</xref>, <xref rid="myc13559-bib-0048" ref-type="bibr">
+<sup>48</sup>
+</xref> Overall, IA was expected to occur in 991 immunocompromised and transplant patients, 22,392 COPD hospitalisations and 86 AIDS‐related deaths. The total annual incidence of IA was 23,470 cases (24.4/100,000).</p></sec><sec id="myc13559-sec-0013"><label>5</label><title>OTHER FUNGAL INFECTIONS</title><p>Using a regional median incidence of 0.74/1000 hospital admissions, we estimated approximately 11,291 cases of candidaemia in Vietnam.<xref rid="myc13559-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="myc13559-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="myc13559-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="myc13559-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="myc13559-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="myc13559-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> Assuming that 23.1% of episodes occurred in intensive care unit (ICU) and half of those might develop <italic toggle="yes">Candida</italic> peritonitis, we therefore calculated approximately 1305 cases of <italic toggle="yes">Candida</italic> peritonitis.<xref rid="myc13559-bib-0049" ref-type="bibr">
+<sup>49</sup>
+</xref>, <xref rid="myc13559-bib-0050" ref-type="bibr">
+<sup>50</sup>
+</xref>
+</p><p>Based on 7% of the female population 15–54 years of age being affected, we found RVVC was the most prevalent fungal infection, with an annual case rate of 4047 per 100,000.<xref rid="myc13559-bib-0051" ref-type="bibr">
+<sup>51</sup>
+</xref>
+</p><p>According to some regional studies, mucormycosis and fungal keratitis were expected to occur in 2/1000,000 and 15/100,000 of the population, respectively.<xref rid="myc13559-bib-0052" ref-type="bibr">
+<sup>52</sup>
+</xref>, <xref rid="myc13559-bib-0053" ref-type="bibr">
+<sup>53</sup>
+</xref> Tinea capitis, instead, affected only children at a rate of 0.86/100,000.<xref rid="myc13559-bib-0054" ref-type="bibr">
+<sup>54</sup>
+</xref> We estimated that there were 192 cases of mucormycosis, 14,431 of fungal keratitis and 201 of tinea capitis in 2020.</p><p>Very few cases of mycetoma and chromoblastomycosis are described in Vietnam and none of sporotrichosis.<xref rid="myc13559-bib-0055" ref-type="bibr">
+<sup>55</sup>
+</xref>, <xref rid="myc13559-bib-0056" ref-type="bibr">
+<sup>56</sup>
+</xref>
+</p></sec><sec sec-type="discussion" id="myc13559-sec-0014"><label>6</label><title>DISCUSSION</title><p>We estimated that 2,389,661 people were affected by serious mycoses in Vietnam in 2020, approximately 2.48% of the population. This infection rate is comparable to those reported previously in Indonesia (2.89%), Thailand (1.93%), Malaysia (1.93%) and the Philippines (1.9%).<xref rid="myc13559-bib-0031" ref-type="bibr">
+<sup>31</sup>
+</xref>, <xref rid="myc13559-bib-0053" ref-type="bibr">
+<sup>53</sup>
+</xref>, <xref rid="myc13559-bib-0054" ref-type="bibr">
+<sup>54</sup>
+</xref>, <xref rid="myc13559-bib-0057" ref-type="bibr">
+<sup>57</sup>
+</xref> Compared with 2015 estimates, the total number of infections has risen by 1.57% in 2020; yet, the incidences of aspergillosis, candidaemia and HIV‐related fungal diseases have significantly increased, driven by changes in the at‐risk populations.<xref rid="myc13559-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref> In Vietnam, the high prevalence of TB and HIV/AIDS remains key risk factors for the most serious mycoses, and opportunistic fungal infections remain a topic of public concern.</p><p>There were some updates and modifications in the 2020 methodology calculation of the fungal disease burden (Table <xref rid="myc13559-tbl-0002" ref-type="table">2</xref>). For HIV‐associated fungal diseases, in 2015 the incidences were estimated based on new HIV/AIDS cases only, but in this study, we included an additional HIV group of drug resistance with a consideration that drug‐resistant patients would also be at higher risk of invasive fungal infections. The proportion of IA in the renal transplant group increased from 0.5% to 1%, and new risk factors of HSCT, lung cancer and HIV/AIDS were added in the 2020 calculation of IA incidence.<xref rid="myc13559-bib-0043" ref-type="bibr">
+<sup>43</sup>
+</xref>, <xref rid="myc13559-bib-0045" ref-type="bibr">
+<sup>45</sup>
+</xref>, <xref rid="myc13559-bib-0046" ref-type="bibr">
+<sup>46</sup>
+</xref>, <xref rid="myc13559-bib-0048" ref-type="bibr">
+<sup>48</sup>
+</xref> The burden of candidaemia was estimated based on a regional median incidence of 0.74/1000 hospital admissions, instead of using a global reference rate of 5/100,000 population as before.<xref rid="myc13559-bib-0009" ref-type="bibr">
+<sup>9</sup>
+</xref>, <xref rid="myc13559-bib-0010" ref-type="bibr">
+<sup>10</sup>
+</xref>, <xref rid="myc13559-bib-0011" ref-type="bibr">
+<sup>11</sup>
+</xref>, <xref rid="myc13559-bib-0012" ref-type="bibr">
+<sup>12</sup>
+</xref>, <xref rid="myc13559-bib-0013" ref-type="bibr">
+<sup>13</sup>
+</xref>, <xref rid="myc13559-bib-0014" ref-type="bibr">
+<sup>14</sup>
+</xref>, <xref rid="myc13559-bib-0015" ref-type="bibr">
+<sup>15</sup>
+</xref> These changes make the current estimate much more realistic and reflective of the situation in Vietnam, suggesting an increasing burden of most serious fungal diseases over time.</p><table-wrap position="float" id="myc13559-tbl-0002" content-type="TABLE" orientation="portrait"><label>TABLE 2</label><caption><p>Difference in estimation method of fungal diseases in Vietnam between 2015 and 2020 studies</p></caption><table frame="hsides" rules="groups"><col align="left" span="1"/><col align="left" span="1"/><col align="left" span="1"/><thead valign="bottom"><tr style="border-bottom:solid 1px #000000"><th align="left" rowspan="2" style="border-bottom:solid 1px #000000" valign="bottom" colspan="1">Fungal infection</th><th align="left" colspan="2" style="border-bottom:solid 1px #000000" valign="bottom" rowspan="1">Estimation method</th></tr><tr style="border-bottom:solid 1px #000000"><th align="left" valign="bottom" rowspan="1" colspan="1">2015 study</th><th align="left" valign="bottom" rowspan="1" colspan="1">2020 study</th></tr></thead><tbody valign="top"><tr><td align="left" valign="top" rowspan="1" colspan="1">Cryptococcal meningitis</td><td rowspan="2" align="left" valign="top" colspan="1">
+<p>Population at risk for newly diagnosed AIDS</p>
+</td><td rowspan="2" align="left" valign="top" colspan="1">
+<p>Population at risk for both newly diagnosed AIDS and HIV drug resistance</p>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Pneumocystis pneumonia</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Talaromycosis</td><td align="left" valign="top" rowspan="1" colspan="1">Population at risk for newly diagnosed AIDS</td><td align="left" valign="top" rowspan="1" colspan="1">Population at risk for both newly diagnosed HIV/AIDS and HIV drug resistance</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Histoplasmosis</td><td rowspan="2" align="left" valign="top" colspan="1">‐</td><td rowspan="2" align="left" valign="top" colspan="1">Added in this study</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Oral candidiasis</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Chronic pulmonary aspergillosis</td><td align="left" valign="top" rowspan="1" colspan="1">Population at risk: survivors of pulmonary tuberculosis with and without cavities</td><td align="left" valign="top" rowspan="1" colspan="1">Refined method for estimating population at risk among survivors of pulmonary tuberculosis</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Invasive aspergillosis</td><td align="left" valign="top" rowspan="1" colspan="1">Population at risk for leukaemia, organ transplant and COPD hospitalisation</td><td align="left" valign="top" rowspan="1" colspan="1">At‐risk population similar to that in 2015 study with some changes:
+<list list-type="bullet" id="myc13559-list-0001"><list-item id="myc13559-li-0001"><p>Increased rate for renal transplant patient from 0.5% to 1%</p></list-item><list-item id="myc13559-li-0002"><p>Adding patients with HSCT, lung cancer patients and AIDS deaths into the at‐risk population</p></list-item></list>
+</td></tr><tr><td align="left" valign="top" rowspan="1" colspan="1">Candidaemia</td><td align="left" valign="top" rowspan="1" colspan="1">Calculation was based on the occurrence rate in ICU and non‐ICU population (global rate)</td><td align="left" valign="top" rowspan="1" colspan="1">Calculation was based on the occurrence rate in hospital admission population (Asian rate)</td></tr></tbody></table><table-wrap-foot id="myc13559-ntgp-0002"><fn id="myc13559-note-0002"><p>Abbreviations: AIDS, acquired immune deficiency syndrome; COPD, chronic obstructive pulmonary disease; HIV, human immunodeficiency virus; HSCT, haematopoietic stem cell transplantation; ICU, intensive care unit; PTB, pulmonary tuberculosis.</p></fn></table-wrap-foot></table-wrap><p>High levels of air pollution and smoking habits increase the risk and the severity of respiratory diseases like asthma, COPD, lung cancer and tuberculosis, which will lead to increased <italic toggle="yes">Aspergillus</italic> infections due to expanded susceptible populations.<xref rid="myc13559-bib-0058" ref-type="bibr">
+<sup>58</sup>
+</xref>, <xref rid="myc13559-bib-0059" ref-type="bibr">
+<sup>59</sup>
+</xref>, <xref rid="myc13559-bib-0060" ref-type="bibr">
+<sup>60</sup>
+</xref>, <xref rid="myc13559-bib-0061" ref-type="bibr">
+<sup>61</sup>
+</xref> A high proportion of our estimated <italic toggle="yes">Aspergillus</italic> cases are related to COPD—we note that there is considerable debate on diagnostic criteria for invasive aspergillosis in this patient group and further work is needed to narrow the range of incidence rates. Although we used a moderate rate from a large Chinese study, an overestimate is possible.<xref rid="myc13559-bib-0044" ref-type="bibr">
+<sup>44</sup>
+</xref> Rates of other fungal infections, such as RVCC, fungal keratitis and tinea capitis, are likely to be underestimated because infected patients often feel embarrassed and refuse to get medical care, which makes it difficult for the healthcare system to evaluate local fungal burden.</p><p>All these estimates indicate a growing threat of serious mycoses to the Vietnamese population. Early diagnosis and timely treatment of fungal infections are essential for improving clinical outcomes; however, this is still a big challenge in Vietnam because of limited diagnostic capacity, drug unavailability and unaffordable medication costs. In addition, empiric therapy is frequently favoured by physicians, increasing the risk of inappropriate drug use. Reports from Greece and Thailand showed that hospitals have been overusing antifungals at worrisome rates of 25% and 74%, respectively.<xref rid="myc13559-bib-0061" ref-type="bibr">
+<sup>61</sup>
+</xref>, <xref rid="myc13559-bib-0062" ref-type="bibr">
+<sup>62</sup>
+</xref> Abuse of antifungal drugs in either clinical or agricultural settings is major contributors to the development of drug‐resistant fungal pathogens, which may complicate treatment outcome. Our environmental studies conducted in Vietnam have identified an unprecedented rate of azole‐resistant <italic toggle="yes">Aspergillus fumigatus</italic>, which raises concerns for underappreciated threat of antifungal‐resistant infections in clinical practice.<xref rid="myc13559-bib-0063" ref-type="bibr">
+<sup>63</sup>
+</xref>, <xref rid="myc13559-bib-0064" ref-type="bibr">
+<sup>64</sup>
+</xref>
+</p><p>The 2015 burden of fungal disease estimates for Vietnam attracted the interest and attention of the Vietnamese community and the government, and the first official set of guidelines on diagnosis and treatment of invasive fungal infections in clinical practice was released in 2021 by the Vietnamese Ministry of Health.<xref rid="myc13559-bib-0066" ref-type="bibr">
+<sup>66</sup>
+</xref> It is important that policies guidelines are informed by regularly updated data.</p><p>Our report has some limitations. First, reports on fungal diseases are limited to only a few regions of the country and updated sporadically. We had to use the latest regional or global epidemiological data for most of our estimations since national epidemiological data were lacking; only the estimates of CM, PCP, and talaromycosis were based on local rates. Second, not all CrAg‐positive patients would develop CM, the burden of CM calculated using CrAg prevalence might be overestimated. Finally, our analyses of CM, PCP, and histoplasmosis were restricted to those with very advanced disease (CD4 count &lt; 100 cells/μl) and did not extend to those with CD4 count 100–200 cells/μl.</p><p>In conclusion, our study provides an updated and improved estimate of the burden of serious fungal infections in Vietnam. Reducing the populations at risk, improving diagnostic capacity and updating national epidemiological data are essential steps towards mitigating this significant burden of disease.</p></sec><sec sec-type="COI-statement" id="myc13559-sec-0016"><title>CONFLICT OF INTEREST</title><p>Dr Denning and family hold founder shares in F2G Ltd, a University of Manchester spin‐out antifungal discovery company and share options in TFF Pharma. He acts or has recently acted as a consultant to Pulmatrix, Pulmocide, Biosergen, TFF Pharmaceuticals, Pfizer, Omega, Novacyt and Cipla. He sat on the DSMB for a SARS CoV2 vaccine trial. In the last 3 years, he has been paid for talks on behalf of Hikma, Gilead, BioRad, Basilea, Mylan and Pfizer. He is a longstanding member of the Infectious Disease Society of America Aspergillosis Guidelines group and the European Society for Clinical Microbiology and Infectious Diseases Aspergillosis Guidelines group and recently joined the One World Guideline for Aspergillosis. Dr Justin Beardsley is supported by an NHMRC Australia Fellowship and has received Honoraria from Gilead Life Sciences for hosting meetings. All other authors declare no conflicts of interest.</p></sec></body><back><ack id="myc13559-sec-0015"><title>ACKNOWLEDGEMENTS</title><p>We thank the National Lung Hospital, Vietnam, for providing data on pulmonary tuberculosis, haematopoietic stem cell transplantation and organ transplantation in Vietnam. Open access publishing facilitated by The University of Sydney, Australia as part of the Wiley – The University of Sydney, Australia agreement via the Council of Australian University Librarians.</p></ack><sec sec-type="data-availability" id="myc13559-sec-0018"><title>DATA AVAILABILITY STATEMENT</title><p>The data that support the findings of this study are available from the corresponding author upon reasonable request.</p></sec><ref-list content-type="cited-references" id="myc13559-bibl-0001"><title>REFERENCES</title><ref id="myc13559-bib-0001"><label>1</label><mixed-citation publication-type="journal" id="myc13559-cit-0001">
+<string-name name-style="western">
+<surname>Bongomin</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gago</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Oladele</surname>
+<given-names>RO</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Denning</surname>
+<given-names>DW</given-names>
+</string-name>. <article-title>Global and multi‐national prevalence of fungal diseases‐estimate precision</article-title>. <source>J Fungi (Basel)</source>. <year>2017</year>;<volume>3</volume>(<issue>4</issue>):<fpage>57</fpage>.<pub-id pub-id-type="pmid">29371573</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/jof3040057</pub-id><pub-id pub-id-type="pmcid">PMC5753159</pub-id></mixed-citation></ref><ref id="myc13559-bib-0002"><label>2</label><mixed-citation publication-type="journal" id="myc13559-cit-0002">
+<string-name name-style="western">
+<surname>Narayanan</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chua</surname>
+<given-names>JV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Baddley</surname>
+<given-names>JW</given-names>
+</string-name>. <article-title>COVID‐19 associated mucormycosis (CAM): risk factors and mechanisms of disease</article-title>. <source>Clin Infect Dis</source>. <year>2021</year>;<volume>74</volume>(<issue>7</issue>):<fpage>1279</fpage>‐<lpage>1283</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.1093/cid/ciab726</pub-id><pub-id pub-id-type="pmcid">PMC8499811</pub-id><pub-id pub-id-type="pmid">34420052</pub-id></mixed-citation></ref><ref id="myc13559-bib-0003"><label>3</label><mixed-citation publication-type="journal" id="myc13559-cit-0003">
+<string-name name-style="western">
+<surname>Patel</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Agarwal</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rudramurthy</surname>
+<given-names>SM</given-names>
+</string-name>, et al. <article-title>Multicenter epidemiologic study of coronavirus disease‐associated Mucormycosis, India</article-title>. <source>Emerg Infect Dis</source>. <year>2021</year>;<volume>27</volume>(<issue>9</issue>):<fpage>2349</fpage>‐<lpage>2359</lpage>.<pub-id pub-id-type="pmid">34087089</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3201/eid2709.210934</pub-id><pub-id pub-id-type="pmcid">PMC8386807</pub-id></mixed-citation></ref><ref id="myc13559-bib-0004"><label>4</label><mixed-citation publication-type="journal" id="myc13559-cit-0004">
+<string-name name-style="western">
+<surname>van Arkel</surname>
+<given-names>ALE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rijpstra</surname>
+<given-names>TA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Belderbos</surname>
+<given-names>HNA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>van Wijngaarden</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Verweij</surname>
+<given-names>PE</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bentvelsen</surname>
+<given-names>RG</given-names>
+</string-name>. <article-title>COVID‐19‐associated pulmonary aspergillosis</article-title>. <source>Am J Respir Crit Care Med</source>. <year>2020</year>;<volume>202</volume>(<issue>1</issue>):<fpage>132</fpage>‐<lpage>135</lpage>.<pub-id pub-id-type="pmid">32396381</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1164/rccm.202004-1038LE</pub-id><pub-id pub-id-type="pmcid">PMC7328331</pub-id></mixed-citation></ref><ref id="myc13559-bib-0005"><label>5</label><mixed-citation publication-type="journal" id="myc13559-cit-0005">
+<string-name name-style="western">
+<surname>Rutsaert</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Steinfort</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Van Hunsel</surname>
+<given-names>T</given-names>
+</string-name>, et al. <article-title>COVID‐19‐associated invasive pulmonary aspergillosis</article-title>. <source>Ann Intensive Care</source>. <year>2020</year>;<volume>10</volume>(<issue>1</issue>):<fpage>71</fpage>.<pub-id pub-id-type="pmid">32488446</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13613-020-00686-4</pub-id><pub-id pub-id-type="pmcid">PMC7265874</pub-id></mixed-citation></ref><ref id="myc13559-bib-0006"><label>6</label><mixed-citation publication-type="journal" id="myc13559-cit-0006">
+<string-name name-style="western">
+<surname>Zhu</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ge</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu</surname>
+<given-names>T</given-names>
+</string-name>, et al. <article-title>Co‐infection with respiratory pathogens among COVID‐2019 cases</article-title>. <source>Virus Res</source>. <year>2020</year>;<volume>285</volume>:<elocation-id>198005</elocation-id>.<pub-id pub-id-type="pmid">32408156</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.virusres.2020.198005</pub-id><pub-id pub-id-type="pmcid">PMC7213959</pub-id></mixed-citation></ref><ref id="myc13559-bib-0007"><label>7</label><mixed-citation publication-type="journal" id="myc13559-cit-0007">
+<string-name name-style="western">
+<surname>Alanio</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Delliere</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fodil</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bretagne</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Megarbane</surname>
+<given-names>B</given-names>
+</string-name>. <article-title>Prevalence of putative invasive pulmonary aspergillosis in critically ill patients with COVID‐19</article-title>. <source>Lancet Respir Med</source>. <year>2020</year>;<volume>8</volume>(<issue>6</issue>):<fpage>e48</fpage>‐<lpage>e49</lpage>.<pub-id pub-id-type="pmid">32445626</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S2213-2600(20)30237-X</pub-id><pub-id pub-id-type="pmcid">PMC7239617</pub-id></mixed-citation></ref><ref id="myc13559-bib-0008"><label>8</label><mixed-citation publication-type="miscellaneous" id="myc13559-cit-0008">
+<collab collab-type="authors">Vietnam General Statistics Office</collab>
+. <article-title>Vietnamese Population and Housing Census 2019</article-title>. Accessed December 10, 2021. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://www.gso.gov.vn/wp-content/uploads/2019/12/Ket-qua-toan-bo-Tong-dieu-tra-dan-so-va-nha-o-2019.pdf" ext-link-type="uri">https://www.gso.gov.vn/wp‐content/uploads/2019/12/Ket‐qua‐toan‐bo‐Tong‐dieu‐tra‐dan‐so‐va‐nha‐o‐2019.pdf</ext-link>
+</mixed-citation></ref><ref id="myc13559-bib-0009"><label>9</label><mixed-citation publication-type="journal" id="myc13559-cit-0009">
+<string-name name-style="western">
+<surname>Beardsley</surname>
+<given-names>J</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Denning</surname>
+<given-names>DW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chau</surname>
+<given-names>NV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yen</surname>
+<given-names>NT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Crump</surname>
+<given-names>JA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Day</surname>
+<given-names>JN</given-names>
+</string-name>. <article-title>Estimating the burden of fungal disease in Vietnam</article-title>. <source>Mycoses</source>. <year>2015</year>;<volume>58</volume>(<issue>Suppl 5</issue>):<fpage>101</fpage>‐<lpage>106</lpage>.<pub-id pub-id-type="pmid">26449514</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/myc.12382</pub-id><pub-id pub-id-type="pmcid">PMC4606745</pub-id></mixed-citation></ref><ref id="myc13559-bib-0010"><label>10</label><mixed-citation publication-type="journal" id="myc13559-cit-0010">
+<string-name name-style="western">
+<surname>Alobaid</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Khan</surname>
+<given-names>Z</given-names>
+</string-name>. <article-title>Epidemiologic characteristics of adult candidemic patients in a secondary hospital in Kuwait: a retrospective study</article-title>. <source>J Mycol Med</source>. <year>2019</year>;<volume>29</volume>(<issue>1</issue>):<fpage>35</fpage>‐<lpage>38</lpage>.<pub-id pub-id-type="pmid">30578148</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.mycmed.2018.12.001</pub-id></mixed-citation></ref><ref id="myc13559-bib-0011"><label>11</label><mixed-citation publication-type="journal" id="myc13559-cit-0011">
+<string-name name-style="western">
+<surname>Chaiwarith</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ounbang</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Khamwan</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nuntachit</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sirisanthana</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Supparatpinyo</surname>
+<given-names>K</given-names>
+</string-name>. <article-title>Epidemiology of adult candidemia at Chiang Mai University Hospital</article-title>. <source>Southeast Asian J Trop Med Public Health</source>. <year>2011</year>;<volume>42</volume>(<issue>6</issue>):<fpage>1505</fpage>.<pub-id pub-id-type="pmid">22299422</pub-id>
+</mixed-citation></ref><ref id="myc13559-bib-0012"><label>12</label><mixed-citation publication-type="journal" id="myc13559-cit-0012">
+<string-name name-style="western">
+<surname>Chen</surname>
+<given-names>P‐Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chuang</surname>
+<given-names>Y‐C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>J‐T</given-names>
+</string-name>, et al. <article-title>Comparison of epidemiology and treatment outcome of patients with candidemia at a teaching hospital in northern Taiwan, in 2002 and 2010</article-title>. <source>J Microbiol Immunol Infect</source>. <year>2014</year>;<volume>47</volume>(<issue>2</issue>):<fpage>95</fpage>‐<lpage>103</lpage>.<pub-id pub-id-type="pmid">23063082</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.jmii.2012.08.025</pub-id></mixed-citation></ref><ref id="myc13559-bib-0013"><label>13</label><mixed-citation publication-type="journal" id="myc13559-cit-0013">
+<string-name name-style="western">
+<surname>Ishikane</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hayakawa</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kutsuna</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Takeshita</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ohmagari</surname>
+<given-names>NJPO</given-names>
+</string-name>. <article-title>The impact of infectious disease consultation in candidemia in a tertiary care hospital in Japan over 12 years</article-title>. <source>PLoS One</source>. <year>2019</year>;<volume>14</volume>(<issue>4</issue>):<elocation-id>e0215996</elocation-id>.<pub-id pub-id-type="pmid">31022251</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1371/journal.pone.0215996</pub-id><pub-id pub-id-type="pmcid">PMC6483235</pub-id></mixed-citation></ref><ref id="myc13559-bib-0014"><label>14</label><mixed-citation publication-type="journal" id="myc13559-cit-0014">
+<string-name name-style="western">
+<surname>Yang</surname>
+<given-names>Z‐T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wu</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Liu</surname>
+<given-names>X‐Y</given-names>
+</string-name>, et al. <article-title>Epidemiology, species distribution and outcome of nosocomial Candida spp. bloodstream infection in Shanghai</article-title>. <source>BMC Infect Dis</source>. <year>2014</year>;<volume>14</volume>(<issue>1</issue>):<fpage>1</fpage>‐<lpage>10</lpage>.<pub-id pub-id-type="pmid">24886130</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/1471-2334-14-241</pub-id><pub-id pub-id-type="pmcid">PMC4033490</pub-id></mixed-citation></ref><ref id="myc13559-bib-0015"><label>15</label><mixed-citation publication-type="journal" id="myc13559-cit-0015">
+<string-name name-style="western">
+<surname>Zeng</surname>
+<given-names>Z</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ding</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tian</surname>
+<given-names>G</given-names>
+</string-name>, et al. <article-title>A seven‐year surveillance study of the epidemiology, antifungal susceptibility, risk factors and mortality of candidaemia among paediatric and adult inpatients in a tertiary teaching hospital in China</article-title>. <source>Antimicrob Resist Infect Control</source>. <year>2020</year>;<volume>9</volume>(<issue>1</issue>):<fpage>1</fpage>‐<lpage>12</lpage>.<pub-id pub-id-type="pmid">32799915</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s13756-020-00798-3</pub-id><pub-id pub-id-type="pmcid">PMC7429891</pub-id></mixed-citation></ref><ref id="myc13559-bib-0016"><label>16</label><mixed-citation publication-type="journal" id="myc13559-cit-0016">
+<string-name name-style="western">
+<surname>Denning</surname>
+<given-names>DW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cole</surname>
+<given-names>DC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ray</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>New estimation of the prevalence of chronic pulmonary aspergillosis (CPA) related to pulmonary TB–a revised burden for India</article-title>. <source>IJID regions</source>. <year>2023</year>;<volume>6</volume>:<fpage>7</fpage>‐<lpage>14</lpage>.<pub-id pub-id-type="pmid">36568568</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.ijregi.2022.11.005</pub-id><pub-id pub-id-type="pmcid">PMC9772841</pub-id></mixed-citation></ref><ref id="myc13559-bib-0017"><label>17</label><mixed-citation publication-type="journal" id="myc13559-cit-0017">
+<string-name name-style="western">
+<surname>Oladele</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Irurhe</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Foden</surname>
+<given-names>P</given-names>
+</string-name>, et al. <article-title>Chronic pulmonary aspergillosis as a cause of smear‐negative TB and/or TB treatment failure in Nigerians</article-title>. <source>Int J Tuberc Lung Dis</source>. <year>2017</year>;<volume>21</volume>(<issue>9</issue>):<fpage>1056</fpage>‐<lpage>1061</lpage>.<pub-id pub-id-type="pmid">28826456</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.5588/ijtld.17.0060</pub-id></mixed-citation></ref><ref id="myc13559-bib-0018"><label>18</label><mixed-citation publication-type="journal" id="myc13559-cit-0018">
+<string-name name-style="western">
+<surname>Setianingrum</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rozaliyani</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Adawiyah</surname>
+<given-names>R</given-names>
+</string-name>, et al. <article-title>A prospective longitudinal study of chronic pulmonary aspergillosis in pulmonary tuberculosis in Indonesia (APICAL)</article-title>. <source>Thorax</source>. <year>2021</year>;<volume>77</volume>(<issue>8</issue>):<fpage>821</fpage>‐<lpage>828</lpage>.<pub-id pub-id-type="pmid">34848556</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/thoraxjnl-2020-216464</pub-id><pub-id pub-id-type="pmcid">PMC9340040</pub-id></mixed-citation></ref><ref id="myc13559-bib-0019"><label>19</label><mixed-citation publication-type="journal" id="myc13559-cit-0019">
+<string-name name-style="western">
+<surname>Ohba</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Miwa</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shirai</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Clinical characteristics and prognosis of chronic pulmonary aspergillosis</article-title>. <source>Respir Med</source>. <year>2012</year>;<volume>106</volume>(<issue>5</issue>):<fpage>724</fpage>‐<lpage>729</lpage>.<pub-id pub-id-type="pmid">22349065</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.rmed.2012.01.014</pub-id></mixed-citation></ref><ref id="myc13559-bib-0020"><label>20</label><mixed-citation publication-type="journal" id="myc13559-cit-0020">
+<string-name name-style="western">
+<surname>Page</surname>
+<given-names>ID</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Byanyima</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hosmane</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>Chronic pulmonary aspergillosis commonly complicates treated pulmonary tuberculosis with residual cavitation</article-title>. <source>Eur Respir J</source>. <year>2019</year>;<volume>53</volume>(<issue>3</issue>):<fpage>1801184</fpage>.<pub-id pub-id-type="pmid">30705126</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/13993003.01184-2018</pub-id><pub-id pub-id-type="pmcid">PMC6422837</pub-id></mixed-citation></ref><ref id="myc13559-bib-0021"><label>21</label><mixed-citation publication-type="journal" id="myc13559-cit-0021">
+<string-name name-style="western">
+<surname>Smith</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Denning</surname>
+<given-names>DJERJ</given-names>
+</string-name>. <article-title>Underlying conditions in chronic pulmonary aspergillosis including simple aspergilloma</article-title>. <source>Eur Respir J</source>. <year>2011</year>;<volume>37</volume>(<issue>4</issue>):<fpage>865</fpage>‐<lpage>872</lpage>.<pub-id pub-id-type="pmid">20595150</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1183/09031936.00054810</pub-id></mixed-citation></ref><ref id="myc13559-bib-0022"><label>22</label><mixed-citation publication-type="miscellaneous" id="myc13559-cit-0022">
+<string-name name-style="western">
+<surname>Tran</surname>
+<given-names>HT</given-names>
+</string-name>, <string-name name-style="western">
+<given-names>Doan</given-names>
+<surname>Van Nguyen</surname>
+</string-name> et al. <article-title>Epidemiology and control status of bronchial asthma in Vietnamese adults</article-title>. Accessed December 10, 2021. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://bachmai.edu.vn/detail/5650/dich-te-hoc-va-tinh-hinh-kiem-soat--hen-phe-quan-o-nguoi-truong-thanh-viet-nam.html" ext-link-type="uri">https://bachmai.edu.vn/detail/5650/dich‐te‐hoc‐va‐tinh‐hinh‐kiem‐soat‐‐hen‐phe‐quan‐o‐nguoi‐truong‐thanh‐viet‐nam.html</ext-link>
+</mixed-citation></ref><ref id="myc13559-bib-0023"><label>23</label><mixed-citation publication-type="miscellaneous" id="myc13559-cit-0023">
+<collab collab-type="authors">Vietnam Ministry of Health</collab>
+. <article-title>Health statistics yearbook</article-title>; <year>2018</year>. Accessed May 02, 2021. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://moh.gov.vn/documents/176127/0/NGTK%2B2018%2Bfinal_2018.pdf/29980c9e-d21d-41dc-889a-fb0e005c2ce9" ext-link-type="uri">https://moh.gov.vn/documents/176127/0/NGTK+2018+final_2018.pdf/29980c9e‐d21d‐41dc‐889a‐fb0e005c2ce9</ext-link>
+</mixed-citation></ref><ref id="myc13559-bib-0024"><label>24</label><mixed-citation publication-type="miscellaneous" id="myc13559-cit-0024">
+<collab collab-type="authors">United Nations</collab>
+. <article-title>Population data by age and sex in Vietnam</article-title>. Accessed December 10, 2021. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://population.un.org/wpp/Download/Standard/CSV/" ext-link-type="uri">https://population.un.org/wpp/Download/Standard/CSV/</ext-link>
+</mixed-citation></ref><ref id="myc13559-bib-0025"><label>25</label><mixed-citation publication-type="miscellaneous" id="myc13559-cit-0025">
+<collab collab-type="authors">Vietnam Adminstration of HIV/AIDS Control</collab>
+. <article-title>Summary report on HIV/AIDS prevention and control in 2020</article-title>. Accessed December 10, 2021. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://vaac.gov.vn/bao-cao-tinh-hinh-dich-hiv-aids-nam-2020.html" ext-link-type="uri">https://vaac.gov.vn/bao‐cao‐tinh‐hinh‐dich‐hiv‐aids‐nam‐2020.html</ext-link>
+</mixed-citation></ref><ref id="myc13559-bib-0026"><label>26</label><mixed-citation publication-type="journal" id="myc13559-cit-0026">
+<string-name name-style="western">
+<surname>Dat</surname>
+<given-names>VQ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lyss</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dung</surname>
+<given-names>NTH</given-names>
+</string-name>, et al. <article-title>Prevalence of advanced HIV disease, cryptococcal antigenemia, and suboptimal clinical outcomes among those enrolled in Care in Vietnam</article-title>. <source>J Acquir Immune Defic Syndr</source>. <year>2021</year>;<volume>88</volume>(<issue>5</issue>):<fpage>487</fpage>‐<lpage>496</lpage>.<pub-id pub-id-type="pmid">34446679</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1097/QAI.0000000000002786</pub-id><pub-id pub-id-type="pmcid">PMC8575167</pub-id></mixed-citation></ref><ref id="myc13559-bib-0027"><label>27</label><mixed-citation publication-type="journal" id="myc13559-cit-0027">
+<string-name name-style="western">
+<surname>Cuong</surname>
+<given-names>DD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sönnerborg</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Van Tam</surname>
+<given-names>V</given-names>
+</string-name>, et al. <article-title>Impact of peer support on virologic failure in HIV‐infected patients on antiretroviral therapy‐a cluster randomized controlled trial in Vietnam</article-title>. <source>BMC Infect Dis</source>. <year>2016</year>;<volume>16</volume>(<issue>1</issue>):<fpage>1</fpage>‐<lpage>14</lpage>.<pub-id pub-id-type="pmid">27986077</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12879-016-2017-x</pub-id><pub-id pub-id-type="pmcid">PMC5162085</pub-id></mixed-citation></ref><ref id="myc13559-bib-0028"><label>28</label><mixed-citation publication-type="journal" id="myc13559-cit-0028">
+<string-name name-style="western">
+<surname>Ngan</surname>
+<given-names>NTT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thanh Hoang Le</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vi Vi</surname>
+<given-names>NN</given-names>
+</string-name>, et al. <article-title>An open label randomized controlled trial of tamoxifen combined with amphotericin B and fluconazole for cryptococcal meningitis</article-title>. <source>Elife</source>. <year>2021</year>;<volume>10</volume>:<fpage>10</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.7554/eLife.68929</pub-id><pub-id pub-id-type="pmcid">PMC8547950</pub-id><pub-id pub-id-type="pmid">34581270</pub-id></mixed-citation></ref><ref id="myc13559-bib-0029"><label>29</label><mixed-citation publication-type="journal" id="myc13559-cit-0029">
+<string-name name-style="western">
+<surname>Rajasingham</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Smith</surname>
+<given-names>RM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Park</surname>
+<given-names>BJ</given-names>
+</string-name>, et al. <article-title>Global burden of disease of HIV‐associated cryptococcal meningitis: an updated analysis</article-title>. <source>Lancet Infect Dis</source>. <year>2017</year>;<volume>17</volume>(<issue>8</issue>):<fpage>873</fpage>‐<lpage>881</lpage>.<pub-id pub-id-type="pmid">28483415</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S1473-3099(17)30243-8</pub-id><pub-id pub-id-type="pmcid">PMC5818156</pub-id></mixed-citation></ref><ref id="myc13559-bib-0030"><label>30</label><mixed-citation publication-type="journal" id="myc13559-cit-0030">
+<string-name name-style="western">
+<surname>Gangcuangco</surname>
+<given-names>LMA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sawada</surname>
+<given-names>I</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tsuchiya</surname>
+<given-names>N</given-names>
+</string-name>, et al. <article-title>Regional differences in the prevalence of major opportunistic infections among antiretroviral‐naive human immunodeficiency virus patients in Japan, northern Thailand, northern Vietnam, and The Philippines</article-title>. <source>Am J Trop Med Hyg</source>. <year>2017</year>;<volume>97</volume>(<issue>1</issue>):<fpage>49</fpage>‐<lpage>56</lpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.4269/ajtmh.16-0783</pub-id><pub-id pub-id-type="pmcid">PMC5508895</pub-id><pub-id pub-id-type="pmid">28719295</pub-id></mixed-citation></ref><ref id="myc13559-bib-0031"><label>31</label><mixed-citation publication-type="journal" id="myc13559-cit-0031">
+<string-name name-style="western">
+<surname>Wahyuningsih</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Adawiyah</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sjam</surname>
+<given-names>R</given-names>
+</string-name>, et al. <article-title>Serious fungal disease incidence and prevalence in Indonesia</article-title>. <source>Mycoses</source>. <year>2021</year>;<volume>64</volume>(<issue>10</issue>):<fpage>1203</fpage>‐<lpage>1212</lpage>.<pub-id pub-id-type="pmid">33971053</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/myc.13304</pub-id></mixed-citation></ref><ref id="myc13559-bib-0032"><label>32</label><mixed-citation publication-type="journal" id="myc13559-cit-0032">
+<string-name name-style="western">
+<surname>Qin</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huang</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>H</given-names>
+</string-name>, et al. <article-title>Burden of Talaromyces marneffei infection in people living with HIV/AIDS in Asia during ART era: a systematic review and meta‐analysis</article-title>. <source>BMC Infect Dis</source>. <year>2020</year>;<volume>20</volume>(<issue>1</issue>):<fpage>551</fpage>.<pub-id pub-id-type="pmid">32727383</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s12879-020-05260-8</pub-id><pub-id pub-id-type="pmcid">PMC7392840</pub-id></mixed-citation></ref><ref id="myc13559-bib-0033"><label>33</label><mixed-citation publication-type="journal" id="myc13559-cit-0033">
+<string-name name-style="western">
+<surname>Sharma</surname>
+<given-names>G</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Oberoi</surname>
+<given-names>SS</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vohra</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nagpal</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Oral manifestations of HIV/AIDS in Asia: systematic review and future research guidelines</article-title>. <source>J Clin Exp Dent</source>. <year>2015</year>;<volume>7</volume>(<issue>3</issue>):<fpage>e419</fpage>‐<lpage>e427</lpage>.<pub-id pub-id-type="pmid">26330942</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.4317/jced.52127</pub-id><pub-id pub-id-type="pmcid">PMC4554245</pub-id></mixed-citation></ref><ref id="myc13559-bib-0034"><label>34</label><mixed-citation publication-type="journal" id="myc13559-cit-0034">
+<string-name name-style="western">
+<surname>Smith</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Orholm</surname>
+<given-names>M</given-names>
+</string-name>. <article-title>Trends and patterns of opportunistic diseases in Danish AIDS patients 1980‐1990</article-title>. <source>Scand J Infect Dis</source>. <year>1990</year>;<volume>22</volume>(<issue>6</issue>):<fpage>665</fpage>‐<lpage>672</lpage>.<pub-id pub-id-type="pmid">2135639</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3109/00365549009027119</pub-id></mixed-citation></ref><ref id="myc13559-bib-0035"><label>35</label><mixed-citation publication-type="miscellaneous" id="myc13559-cit-0035">
+<collab collab-type="authors">WHO</collab>
+. <article-title>WHO database of tuberculosis in Vietnam in 2020</article-title>. Accessed December 10, 2021. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://www.who.int/tb/country/data/profiles/en/index.html" ext-link-type="uri">http://www.who.int/tb/country/data/profiles/en/index.html</ext-link>
+</mixed-citation></ref><ref id="myc13559-bib-0036"><label>36</label><mixed-citation publication-type="journal" id="myc13559-cit-0036">
+<string-name name-style="western">
+<surname>Hoang Anh</surname>
+<given-names>PT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Thu le</surname>
+<given-names>T</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ross</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Quynh Anh</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Linh</surname>
+<given-names>BN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Minh</surname>
+<given-names>NT</given-names>
+</string-name>. <article-title>Direct and indirect costs of smoking in Vietnam</article-title>. <source>Tob Control</source>. <year>2016</year>;<volume>25</volume>(<issue>1</issue>):<fpage>96</fpage>‐<lpage>100</lpage>.<pub-id pub-id-type="pmid">25512430</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1136/tobaccocontrol-2014-051821</pub-id><pub-id pub-id-type="pmcid">PMC4717360</pub-id></mixed-citation></ref><ref id="myc13559-bib-0037"><label>37</label><mixed-citation publication-type="journal" id="myc13559-cit-0037">
+<string-name name-style="western">
+<surname>Le Thuong</surname>
+<given-names>V</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nguyen Ho</surname>
+<given-names>LN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tran Van</surname>
+<given-names>N</given-names>
+</string-name>. <article-title>Allergic bronchopulmonary Aspergillosis masquerading as recurrent bacterial pneumonia</article-title>. <source>Med Mycol Case Rep</source>. <year>2016</year>;<volume>12</volume>:<fpage>11</fpage>‐<lpage>13</lpage>.<pub-id pub-id-type="pmid">27453814</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.mmcr.2016.06.004</pub-id><pub-id pub-id-type="pmcid">PMC4943088</pub-id></mixed-citation></ref><ref id="myc13559-bib-0038"><label>38</label><mixed-citation publication-type="journal" id="myc13559-cit-0038">
+<string-name name-style="western">
+<surname>Ma</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zhang</surname>
+<given-names>W</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yu</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chen</surname>
+<given-names>YW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mu</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cui</surname>
+<given-names>YL</given-names>
+</string-name>. <article-title>Prevalence of allergic bronchopulmonary aspergillosis in Chinese patients with bronchial asthma</article-title>. <source>Zhonghua Jie He He Hu Xi Za Zhi</source>. <year>2011</year>;<volume>34</volume>(<issue>12</issue>):<fpage>909</fpage>‐<lpage>913</lpage>.<pub-id pub-id-type="pmid">22333503</pub-id>
+</mixed-citation></ref><ref id="myc13559-bib-0039"><label>39</label><mixed-citation publication-type="journal" id="myc13559-cit-0039">
+<string-name name-style="western">
+<surname>Denning</surname>
+<given-names>DW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pleuvry</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Cole</surname>
+<given-names>DC</given-names>
+</string-name>. <article-title>Global burden of allergic bronchopulmonary aspergillosis with asthma and its complication chronic pulmonary aspergillosis in adults</article-title>. <source>Med Mycol</source>. <year>2013</year>;<volume>51</volume>(<issue>4</issue>):<fpage>361</fpage>‐<lpage>370</lpage>.<pub-id pub-id-type="pmid">23210682</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3109/13693786.2012.738312</pub-id></mixed-citation></ref><ref id="myc13559-bib-0040"><label>40</label><mixed-citation publication-type="journal" id="myc13559-cit-0040">
+<string-name name-style="western">
+<surname>Denning</surname>
+<given-names>DW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pashley</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Hartl</surname>
+<given-names>D</given-names>
+</string-name>, et al. <article-title>Fungal allergy in asthma‐state of the art and research needs</article-title>. <source>Clin Transl Allergy</source>. <year>2014</year>;<volume>4</volume>:<fpage>14</fpage>.<pub-id pub-id-type="pmid">24735832</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/2045-7022-4-14</pub-id><pub-id pub-id-type="pmcid">PMC4005466</pub-id></mixed-citation></ref><ref id="myc13559-bib-0041"><label>41</label><mixed-citation publication-type="journal" id="myc13559-cit-0041">
+<string-name name-style="western">
+<surname>Dong</surname>
+<given-names>Y</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shi</surname>
+<given-names>O</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zeng</surname>
+<given-names>Q</given-names>
+</string-name>, et al. <article-title>Leukemia incidence trends at the global, regional, and national level between 1990 and 2017</article-title>. <source>Exp Hematol Oncol</source>. <year>2020</year>;<volume>9</volume>(<issue>1</issue>):<fpage>1</fpage>‐<lpage>11</lpage>.<pub-id pub-id-type="pmid">32577323</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1186/s40164-020-00170-6</pub-id><pub-id pub-id-type="pmcid">PMC7304189</pub-id></mixed-citation></ref><ref id="myc13559-bib-0042"><label>42</label><mixed-citation publication-type="miscellaneous" id="myc13559-cit-0042">
+<collab collab-type="authors">Observatory Global Cancer</collab>
+. <article-title>Vietnam Cancer Factsheet 2020</article-title>. Accessed December 10, 2021. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="https://gco.iarc.fr/today/data/factsheets/populations/704-viet-nam-fact-sheets.pdf" ext-link-type="uri">https://gco.iarc.fr/today/data/factsheets/populations/704‐viet‐nam‐fact‐sheets.pdf</ext-link>
+</mixed-citation></ref><ref id="myc13559-bib-0043"><label>43</label><mixed-citation publication-type="journal" id="myc13559-cit-0043">
+<string-name name-style="western">
+<surname>Antinori</surname>
+<given-names>S</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nebuloni</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Magni</surname>
+<given-names>C</given-names>
+</string-name>, et al. <article-title>Trends in the postmortem diagnosis of opportunistic invasive fungal infections in patients with AIDS: a retrospective study of 1,630 autopsies performed between 1984 and 2002</article-title>. <source>Am J Clin Pathol</source>. <year>2009</year>;<volume>132</volume>(<issue>2</issue>):<fpage>221</fpage>‐<lpage>227</lpage>.<pub-id pub-id-type="pmid">19605816</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1309/AJCPRAAE8LZ7DTNE</pub-id></mixed-citation></ref><ref id="myc13559-bib-0044"><label>44</label><mixed-citation publication-type="journal" id="myc13559-cit-0044">
+<string-name name-style="western">
+<surname>Xu</surname>
+<given-names>H</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Huang</surname>
+<given-names>WJ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Wang</surname>
+<given-names>LX</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>WF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yuan</surname>
+<given-names>WF</given-names>
+</string-name>. <article-title>Invasive pulmonary aspergillosis in patients with chronic obstructive pulmonary disease: a case control study from China</article-title>. <source>Clin Microbiol Infect</source>. <year>2012</year>;<volume>18</volume>(<issue>4</issue>):<fpage>403</fpage>‐<lpage>408</lpage>.<pub-id pub-id-type="pmid">22023558</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1469-0691.2011.03503.x</pub-id></mixed-citation></ref><ref id="myc13559-bib-0045"><label>45</label><mixed-citation publication-type="journal" id="myc13559-cit-0045">
+<string-name name-style="western">
+<surname>Iversen</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Burton</surname>
+<given-names>CM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vand</surname>
+<given-names>S</given-names>
+</string-name>, et al. <article-title>Aspergillus infection in lung transplant patients: incidence and prognosis</article-title>. <source>Eur J Clin Microbiol Infect Dis</source>. <year>2007</year>;<volume>26</volume>(<issue>12</issue>):<fpage>879</fpage>‐<lpage>886</lpage>.<pub-id pub-id-type="pmid">17874329</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s10096-007-0376-3</pub-id></mixed-citation></ref><ref id="myc13559-bib-0046"><label>46</label><mixed-citation publication-type="journal" id="myc13559-cit-0046">
+<string-name name-style="western">
+<surname>Herbrecht</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Bories</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Moulin</surname>
+<given-names>JC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ledoux</surname>
+<given-names>MP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Letscher‐Bru</surname>
+<given-names>V</given-names>
+</string-name>. <article-title>Risk stratification for invasive aspergillosis in immunocompromised patients</article-title>. <source>Ann N Y Acad Sci</source>. <year>2012</year>;<volume>1272</volume>:<fpage>23</fpage>‐<lpage>30</lpage>.<pub-id pub-id-type="pmid">23231711</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1749-6632.2012.06829.x</pub-id></mixed-citation></ref><ref id="myc13559-bib-0047"><label>47</label><mixed-citation publication-type="journal" id="myc13559-cit-0047">
+<string-name name-style="western">
+<surname>Lortholary</surname>
+<given-names>O</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gangneux</surname>
+<given-names>JP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sitbon</surname>
+<given-names>K</given-names>
+</string-name>, et al. <article-title>Epidemiological trends in invasive aspergillosis in France: the SAIF network (2005‐2007)</article-title>. <source>Clin Microbiol Infect</source>. <year>2011</year>;<volume>17</volume>(<issue>12</issue>):<fpage>1882</fpage>‐<lpage>1889</lpage>.<pub-id pub-id-type="pmid">21668573</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1469-0691.2011.03548.x</pub-id></mixed-citation></ref><ref id="myc13559-bib-0048"><label>48</label><mixed-citation publication-type="journal" id="myc13559-cit-0048">
+<string-name name-style="western">
+<surname>Yan</surname>
+<given-names>X</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jiang</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Zou</surname>
+<given-names>LQ</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Luo</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Jiang</surname>
+<given-names>Y</given-names>
+</string-name>. <article-title>Clinical characteristics of 45 patients with invasive pulmonary aspergillosis: retrospective analysis of 1711 lung cancer cases</article-title>. <source>Cancer</source>. <year>2009</year>;<volume>115</volume>(<issue>21</issue>):<fpage>5018</fpage>‐<lpage>5025</lpage>.<pub-id pub-id-type="pmid">19637340</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1002/cncr.24559</pub-id></mixed-citation></ref><ref id="myc13559-bib-0049"><label>49</label><mixed-citation publication-type="journal" id="myc13559-cit-0049">
+<string-name name-style="western">
+<surname>Tan</surname>
+<given-names>BH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chakrabarti</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Li</surname>
+<given-names>RY</given-names>
+</string-name>, et al. <article-title>Incidence and species distribution of candidaemia in Asia: a laboratory‐based surveillance study</article-title>. <source>Clin Microbiol Infect</source>. <year>2015</year>;<volume>21</volume>(<issue>10</issue>):<fpage>946</fpage>‐<lpage>953</lpage>.<pub-id pub-id-type="pmid">26100373</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.cmi.2015.06.010</pub-id></mixed-citation></ref><ref id="myc13559-bib-0050"><label>50</label><mixed-citation publication-type="journal" id="myc13559-cit-0050">
+<string-name name-style="western">
+<surname>Montravers</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mira</surname>
+<given-names>JP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Gangneux</surname>
+<given-names>JP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Leroy</surname>
+<given-names>O</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lortholary</surname>
+<given-names>O</given-names>
+</string-name>, <collab collab-type="authors">AmarCand Study Group</collab>
+. <article-title>A multicentre study of antifungal strategies and outcome of Candida spp. peritonitis in intensive‐care units</article-title>. <source>Clin Microbiol Infect</source>. <year>2011</year>;<volume>17</volume>(<issue>7</issue>):<fpage>1061</fpage>‐<lpage>1067</lpage>.<pub-id pub-id-type="pmid">20825438</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/j.1469-0691.2010.03360.x</pub-id></mixed-citation></ref><ref id="myc13559-bib-0051"><label>51</label><mixed-citation publication-type="journal" id="myc13559-cit-0051">
+<string-name name-style="western">
+<surname>Denning</surname>
+<given-names>DW</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kneale</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Sobel</surname>
+<given-names>JD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rautemaa‐Richardson</surname>
+<given-names>R</given-names>
+</string-name>. <article-title>Global burden of recurrent vulvovaginal candidiasis: a systematic review</article-title>. <source>Lancet Infect Dis</source>. <year>2018</year>;<volume>18</volume>(<issue>11</issue>):<fpage>e339</fpage>‐<lpage>e347</lpage>.<pub-id pub-id-type="pmid">30078662</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/S1473-3099(18)30103-8</pub-id></mixed-citation></ref><ref id="myc13559-bib-0052"><label>52</label><mixed-citation publication-type="journal" id="myc13559-cit-0052">
+<string-name name-style="western">
+<surname>Singh</surname>
+<given-names>AK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Singh</surname>
+<given-names>R</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Joshi</surname>
+<given-names>SR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Misra</surname>
+<given-names>A</given-names>
+</string-name>. <article-title>Mucormycosis in COVID‐19: a systematic review of cases reported worldwide and in India</article-title>. <source>Diabetes Metab Syndr</source>. <year>2021</year>;<volume>15</volume>(<issue>4</issue>):<elocation-id>102146</elocation-id>.<pub-id pub-id-type="pmid">34192610</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.dsx.2021.05.019</pub-id><pub-id pub-id-type="pmcid">PMC8137376</pub-id></mixed-citation></ref><ref id="myc13559-bib-0053"><label>53</label><mixed-citation publication-type="journal" id="myc13559-cit-0053">
+<string-name name-style="western">
+<surname>Chayakulkeeree</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Denning</surname>
+<given-names>DW</given-names>
+</string-name>. <article-title>Serious fungal infections in Thailand</article-title>. <source>Eur J Clin Microbiol Infect Dis</source>. <year>2017</year>;<volume>36</volume>(<issue>6</issue>):<fpage>931</fpage>‐<lpage>935</lpage>.<pub-id pub-id-type="pmid">28161742</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s10096-017-2927-6</pub-id></mixed-citation></ref><ref id="myc13559-bib-0054"><label>54</label><mixed-citation publication-type="journal" id="myc13559-cit-0054">
+<string-name name-style="western">
+<surname>Batac</surname>
+<given-names>MCR</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Denning</surname>
+<given-names>D</given-names>
+</string-name>. <article-title>Serious fungal infections in The Philippines</article-title>. <source>Eur J Clin Microbiol Infect Dis</source>. <year>2017</year>;<volume>36</volume>(<issue>6</issue>):<fpage>937</fpage>‐<lpage>941</lpage>.<pub-id pub-id-type="pmid">28220322</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s10096-017-2918-7</pub-id><pub-id pub-id-type="pmcid">PMC5442224</pub-id></mixed-citation></ref><ref id="myc13559-bib-0055"><label>55</label><mixed-citation publication-type="journal" id="myc13559-cit-0055">
+<string-name name-style="western">
+<surname>Freland</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fur</surname>
+<given-names>JL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nemirovsky‐Trebucq</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lelong</surname>
+<given-names>P</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Boiron</surname>
+<given-names>P</given-names>
+</string-name>. <article-title>Primary cutaneous nocardiosis caused by nocardia otitidiscaviarum: two cases and a review of the literature</article-title>. <source>J Trop Med Hyg</source>. <year>1995</year>;<volume>98</volume>(<issue>6</issue>):<fpage>395</fpage>‐<lpage>403</lpage>.<pub-id pub-id-type="pmid">8544221</pub-id>
+</mixed-citation></ref><ref id="myc13559-bib-0056"><label>56</label><mixed-citation publication-type="journal" id="myc13559-cit-0056">
+<string-name name-style="western">
+<surname>Le</surname>
+<given-names>TA</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nguyen</surname>
+<given-names>KL</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Pham</surname>
+<given-names>MH</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Vi</surname>
+<given-names>TT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Do</surname>
+<given-names>NA</given-names>
+</string-name>. <article-title>Case report: a case of chromoblastomycosis caused by Fonsecaea pedrosoi in Vietnam</article-title>. <source>Mycopathologia</source>. <year>2019</year>;<volume>184</volume>(<issue>1</issue>):<fpage>115</fpage>‐<lpage>119</lpage>.<pub-id pub-id-type="pmid">29974323</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s11046-018-0284-3</pub-id></mixed-citation></ref><ref id="myc13559-bib-0057"><label>57</label><mixed-citation publication-type="journal" id="myc13559-cit-0057">
+<string-name name-style="western">
+<surname>Velayuthan</surname>
+<given-names>RD</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Samudi</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lakhbeer Singh</surname>
+<given-names>HK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ng</surname>
+<given-names>KP</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Shankar</surname>
+<given-names>EM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Denning</surname>
+<given-names>DW</given-names>
+</string-name>. <article-title>Estimation of the burden of serious human fungal infections in Malaysia</article-title>. <source>J Fungi (Basel).</source>
+<year>2018</year>;<volume>4</volume>(<issue>1</issue>):<fpage>38</fpage>.<pub-id pub-id-type="pmid">29562712</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/jof4010038</pub-id><pub-id pub-id-type="pmcid">PMC5872341</pub-id></mixed-citation></ref><ref id="myc13559-bib-0058"><label>58</label><mixed-citation publication-type="journal" id="myc13559-cit-0058">
+<string-name name-style="western">
+<surname>Nhung</surname>
+<given-names>NTT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Schindler</surname>
+<given-names>C</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Dien</surname>
+<given-names>TM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Probst‐Hensch</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Perez</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Kunzli</surname>
+<given-names>N</given-names>
+</string-name>. <article-title>Acute effects of ambient air pollution on lower respiratory infections in Hanoi children: an eight‐year time series study</article-title>. <source>Environ Int</source>. <year>2018</year>;<volume>110</volume>:<fpage>139</fpage>‐<lpage>148</lpage>.<pub-id pub-id-type="pmid">29128032</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.envint.2017.10.024</pub-id></mixed-citation></ref><ref id="myc13559-bib-0059"><label>59</label><mixed-citation publication-type="journal" id="myc13559-cit-0059">
+<string-name name-style="western">
+<surname>Lâm</surname>
+<given-names>HT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rönmark</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tường</surname>
+<given-names>NV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ekerljung</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Chúc</surname>
+<given-names>NTK</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lundbäck</surname>
+<given-names>B</given-names>
+</string-name>. <article-title>Increase in asthma and a high prevalence of bronchitis: results from a population study among adults in urban and rural Vietnam</article-title>. <source>Respir Med</source>. <year>2011</year>;<volume>105</volume>(<issue>2</issue>):<fpage>177</fpage>‐<lpage>185</lpage>.<pub-id pub-id-type="pmid">21030231</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1016/j.rmed.2010.10.001</pub-id></mixed-citation></ref><ref id="myc13559-bib-0060"><label>60</label><mixed-citation publication-type="journal" id="myc13559-cit-0060">
+<string-name name-style="western">
+<surname>Nguyen Viet</surname>
+<given-names>N</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Yunus</surname>
+<given-names>F</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nguyen Thi Phuong</surname>
+<given-names>A</given-names>
+</string-name>, et al. <article-title>The prevalence and patient characteristics of chronic obstructive pulmonary disease in non‐smokers in Vietnam and Indonesia: an observational survey</article-title>. <source>Respirology</source>. <year>2015</year>;<volume>20</volume>(<issue>4</issue>):<fpage>602</fpage>‐<lpage>611</lpage>.<pub-id pub-id-type="pmid">25781616</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/resp.12507</pub-id></mixed-citation></ref><ref id="myc13559-bib-0061"><label>61</label><mixed-citation publication-type="journal" id="myc13559-cit-0061">
+<string-name name-style="western">
+<surname>Lam</surname>
+<given-names>HT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ekerljung</surname>
+<given-names>L</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Ng</surname>
+<given-names>NF</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Rönmark</surname>
+<given-names>E</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Larsson</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Lundbäck</surname>
+<given-names>B</given-names>
+</string-name>. <article-title>Prevalence of COPD by disease severity in men and women in northern Vietnam</article-title>. <source>COPD</source>. <year>2014</year>;<volume>11</volume>(<issue>5</issue>):<fpage>575</fpage>‐<lpage>581</lpage>.<pub-id pub-id-type="pmid">24867392</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.3109/15412555.2014.898039</pub-id></mixed-citation></ref><ref id="myc13559-bib-0062"><label>62</label><mixed-citation publication-type="journal" id="myc13559-cit-0062">
+<string-name name-style="western">
+<surname>Papadimitriou‐Olivgeris</surname>
+<given-names>M</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Andrianaki</surname>
+<given-names>AM</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Marangos</surname>
+<given-names>M</given-names>
+</string-name>, et al. <article-title>Hospital‐wide antifungal prescription in Greek hospitals: a multicenter repeated point‐prevalence study</article-title>. <source>Eur J Clin Microbiol Infect Dis</source>. <year>2020</year>;<volume>39</volume>(<issue>2</issue>):<fpage>243</fpage>‐<lpage>248</lpage>.<pub-id pub-id-type="pmid">31705340</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1007/s10096-019-03713-w</pub-id></mixed-citation></ref><ref id="myc13559-bib-0063"><label>63</label><mixed-citation publication-type="journal" id="myc13559-cit-0063">
+<string-name name-style="western">
+<surname>Sutepvarnon</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Apisarnthanarak</surname>
+<given-names>A</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Camins</surname>
+<given-names>B</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Mondy</surname>
+<given-names>K</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Fraser</surname>
+<given-names>VJJIC</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Epidemiology</surname>
+<given-names>H</given-names>
+</string-name>. <article-title>Inappropriate use of antifungal medications in a tertiary care center in Thailand: a prospective study</article-title>. <source>Infect Control Hosp Epidemiol</source>. <year>2008</year>;<volume>29</volume>(<issue>4</issue>):<fpage>370</fpage>‐<lpage>373</lpage>.<pub-id pub-id-type="pmid">18462151</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1086/587633</pub-id></mixed-citation></ref><ref id="myc13559-bib-0064"><label>64</label><mixed-citation publication-type="journal" id="myc13559-cit-0064">
+<string-name name-style="western">
+<surname>Duong</surname>
+<given-names>TMN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Le</surname>
+<given-names>TV</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Tran</surname>
+<given-names>KLH</given-names>
+</string-name>, et al. <article-title>Azole‐resistant aspergillus fumigatus is highly prevalent in the environment of Vietnam, with marked variability by land use type</article-title>. <source>Environ Microbiol</source>. <year>2021</year>;<volume>23</volume>:<fpage>7632</fpage>‐<lpage>7642</lpage>.<pub-id pub-id-type="pmid">34232541</pub-id>
+<pub-id pub-id-type="doi" assigning-authority="pmc">10.1111/1462-2920.15660</pub-id></mixed-citation></ref><ref id="myc13559-bib-0065"><label>65</label><mixed-citation publication-type="journal" id="myc13559-cit-0065">
+<string-name name-style="western">
+<surname>Duong</surname>
+<given-names>TMN</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Nguyen</surname>
+<given-names>PT</given-names>
+</string-name>, <string-name name-style="western">
+<surname>Le</surname>
+<given-names>TV</given-names>
+</string-name>, et al. <article-title>Drug‐resistant aspergillus flavus is highly prevalent in the environment of Vietnam: a new challenge for the management of aspergillosis?</article-title>
+<source>J Fungi</source>. <year>2020</year>;<volume>6</volume>(<issue>4</issue>):<fpage>296</fpage>.<pub-id pub-id-type="doi" assigning-authority="pmc">10.3390/jof6040296</pub-id><pub-id pub-id-type="pmcid">PMC7711995</pub-id><pub-id pub-id-type="pmid">33217930</pub-id></mixed-citation></ref><ref id="myc13559-bib-0066"><label>66</label><mixed-citation publication-type="miscellaneous" id="myc13559-cit-0066">
+<collab collab-type="authors">Vietnam Ministry of Health</collab>
+. <article-title>DECREE 3429/QD‐BYT on the issuance of "Guidelines for diagnosis and treatment of invasive fungal infections"</article-title>. Accessed December 10, 2021. <ext-link xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="http://kcb.vn/van-ban/quyet-dinh-so-3429-qd-byt-ngay-14-7-2021-ve-viec-ban-hanh-tai-lieu-chuyen-mon-huong-dan-chan-doan-va-dieu-tri-nhiem-nam-.html" ext-link-type="uri">http://kcb.vn/van‐ban/quyet‐dinh‐so‐3429‐qd‐byt‐ngay‐14‐7‐2021‐ve‐viec‐ban‐hanh‐tai‐lieu‐chuyen‐mon‐huong‐dan‐chan‐doan‐va‐dieu‐tri‐nhiem‐nam‐.html</ext-link>
+</mixed-citation></ref></ref-list></back></article>

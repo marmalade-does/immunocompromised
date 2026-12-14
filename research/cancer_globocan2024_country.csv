@@ -1,0 +1,1429 @@
+globocan_pop_code,is_aggregate,iso3,country,globocan_income_group,cancer_code,cancer,year,population,incidence,incidence_ui_low,incidence_ui_high,prev_1y,prev_3y,prev_5y
+4,0,AFG,Afghanistan,Low income,33,Hodgkin lymphoma,2024,42647496,541,81,3621,247,691,1085
+4,0,AFG,Afghanistan,Low income,34,Non-Hodgkin lymphoma,2024,42647496,833,453,1532,366,993,1509
+4,0,AFG,Afghanistan,Low income,35,Multiple myeloma,2024,42647496,216,50,942,94,236,335
+4,0,AFG,Afghanistan,Low income,36,Leukaemia,2024,42647496,1333,466,3811,606,1692,2696
+4,0,AFG,Afghanistan,Low income,39,All cancers,2024,42647496,26268,23780,29016,12169,30061,43539
+4,0,AFG,Afghanistan,Low income,40,All cancers excl. non-melanoma skin cancer,2024,42647496,25780,23333,28483,11944,29482,42693
+24,0,AGO,Angola,Lower middle income,33,Hodgkin lymphoma,2024,37885853,157,77,319,93,242,360
+24,0,AGO,Angola,Lower middle income,34,Non-Hodgkin lymphoma,2024,37885853,981,755,1274,568,1559,2405
+24,0,AGO,Angola,Lower middle income,35,Multiple myeloma,2024,37885853,198,105,373,110,282,405
+24,0,AGO,Angola,Lower middle income,36,Leukaemia,2024,37885853,1159,889,1511,684,2004,3361
+24,0,AGO,Angola,Lower middle income,39,All cancers,2024,37885853,27511,26081,29020,15497,39769,59105
+24,0,AGO,Angola,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,37885853,26493,25079,27987,14905,38201,56795
+8,0,ALB,Albania,Upper middle income,33,Hodgkin lymphoma,2024,2791771,56,40,79,50,131,203
+8,0,ALB,Albania,Upper middle income,34,Non-Hodgkin lymphoma,2024,2791771,154,126,189,118,304,463
+8,0,ALB,Albania,Upper middle income,35,Multiple myeloma,2024,2791771,85,64,112,65,166,235
+8,0,ALB,Albania,Upper middle income,36,Leukaemia,2024,2791771,227,191,270,169,441,675
+8,0,ALB,Albania,Upper middle income,39,All cancers,2024,2791771,9176,8935,9424,6357,15704,22833
+8,0,ALB,Albania,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,2791771,8688,8453,8929,5973,14722,21423
+784,0,ARE,United Arab Emirates,High income,33,Hodgkin lymphoma,2024,11027133,110,65,187,107,298,486
+784,0,ARE,United Arab Emirates,High income,34,Non-Hodgkin lymphoma,2024,11027133,368,259,523,330,883,1339
+784,0,ARE,United Arab Emirates,High income,35,Multiple myeloma,2024,11027133,154,96,247,138,352,502
+784,0,ARE,United Arab Emirates,High income,36,Leukaemia,2024,11027133,423,315,568,384,1036,1601
+784,0,ARE,United Arab Emirates,High income,39,All cancers,2024,11027133,8815,8201,9476,7632,19863,29704
+784,0,ARE,United Arab Emirates,High income,40,All cancers excl. non-melanoma skin cancer,2024,11027133,8647,8039,9301,7475,19469,29139
+32,0,ARG,Argentina,Upper middle income,33,Hodgkin lymphoma,2024,45696164,694,362,1331,589,1688,2710
+32,0,ARG,Argentina,Upper middle income,34,Non-Hodgkin lymphoma,2024,45696164,4333,3129,6000,3457,9270,14125
+32,0,ARG,Argentina,Upper middle income,35,Multiple myeloma,2024,45696164,992,550,1791,781,2000,2880
+32,0,ARG,Argentina,Upper middle income,36,Leukaemia,2024,45696164,3303,2324,4695,2582,7014,10928
+32,0,ARG,Argentina,Upper middle income,39,All cancers,2024,45696164,139470,132108,147243,104071,269169,404124
+32,0,ARG,Argentina,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,45696164,133448,126290,141012,98992,256048,385176
+51,0,ARM,Armenia,Upper middle income,33,Hodgkin lymphoma,2024,2973846,60,26,141,55,138,224
+51,0,ARM,Armenia,Upper middle income,34,Non-Hodgkin lymphoma,2024,2973846,141,68,294,105,280,424
+51,0,ARM,Armenia,Upper middle income,35,Multiple myeloma,2024,2973846,37,19,70,28,73,102
+51,0,ARM,Armenia,Upper middle income,36,Leukaemia,2024,2973846,141,28,701,105,278,424
+51,0,ARM,Armenia,Upper middle income,39,All cancers,2024,2973846,10718,9980,11511,7215,17930,26260
+51,0,ARM,Armenia,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,2973846,10547,9819,11329,7080,17578,25750
+36,0,AUS,Australia,High income,33,Hodgkin lymphoma,2024,26713209,788,622,998,742,2120,3404
+36,0,AUS,Australia,High income,34,Non-Hodgkin lymphoma,2024,26713209,6935,6539,7355,5971,15893,24255
+36,0,AUS,Australia,High income,35,Multiple myeloma,2024,26713209,2513,2268,2784,2177,5606,8057
+36,0,AUS,Australia,High income,36,Leukaemia,2024,26713209,5490,5133,5872,4576,12082,18352
+36,0,AUS,Australia,High income,39,All cancers,2024,26713209,224864,222195,227565,194054,506986,756841
+36,0,AUS,Australia,High income,40,All cancers excl. non-melanoma skin cancer,2024,26713209,160961,159046,162899,134416,353689,536048
+40,0,AUT,Austria,High income,33,Hodgkin lymphoma,2024,9120818,142,101,200,131,361,580
+40,0,AUT,Austria,High income,34,Non-Hodgkin lymphoma,2024,9120818,2690,2403,3012,2266,6026,9181
+40,0,AUT,Austria,High income,35,Multiple myeloma,2024,9120818,511,422,619,437,1115,1602
+40,0,AUT,Austria,High income,36,Leukaemia,2024,9120818,1190,998,1419,967,2557,3887
+40,0,AUT,Austria,High income,39,All cancers,2024,9120818,46684,45707,47682,37338,96965,146171
+40,0,AUT,Austria,High income,40,All cancers excl. non-melanoma skin cancer,2024,9120818,46684,45707,47682,37338,96965,146171
+31,0,AZE,Azerbaijan,Upper middle income,33,Hodgkin lymphoma,2024,10336581,341,178,654,264,765,1236
+31,0,AZE,Azerbaijan,Upper middle income,34,Non-Hodgkin lymphoma,2024,10336581,330,166,657,242,648,982
+31,0,AZE,Azerbaijan,Upper middle income,35,Multiple myeloma,2024,10336581,40,14,114,30,74,104
+31,0,AZE,Azerbaijan,Upper middle income,36,Leukaemia,2024,10336581,344,218,544,255,689,1070
+31,0,AZE,Azerbaijan,Upper middle income,39,All cancers,2024,10336581,15251,14174,16409,9636,23426,33968
+31,0,AZE,Azerbaijan,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,10336581,15040,13977,16184,9479,23020,33385
+108,0,BDI,Burundi,Low income,33,Hodgkin lymphoma,2024,14047790,75,33,170,29,90,142
+108,0,BDI,Burundi,Low income,34,Non-Hodgkin lymphoma,2024,14047790,301,167,541,121,330,495
+108,0,BDI,Burundi,Low income,35,Multiple myeloma,2024,14047790,84,41,171,31,85,123
+108,0,BDI,Burundi,Low income,36,Leukaemia,2024,14047790,315,158,626,131,356,565
+108,0,BDI,Burundi,Low income,39,All cancers,2024,14047790,7992,6729,9492,3469,8650,12623
+108,0,BDI,Burundi,Low income,40,All cancers excl. non-melanoma skin cancer,2024,14047790,7888,6633,9381,3426,8542,12458
+56,0,BEL,Belgium,High income,33,Hodgkin lymphoma,2024,11738768,361,285,458,342,975,1571
+56,0,BEL,Belgium,High income,34,Non-Hodgkin lymphoma,2024,11738768,2656,2427,2907,2271,6055,9247
+56,0,BEL,Belgium,High income,35,Multiple myeloma,2024,11738768,1065,924,1228,918,2360,3392
+56,0,BEL,Belgium,High income,36,Leukaemia,2024,11738768,2033,1772,2332,1698,4485,6822
+56,0,BEL,Belgium,High income,39,All cancers,2024,11738768,80019,78746,81313,66890,175096,264005
+56,0,BEL,Belgium,High income,40,All cancers excl. non-melanoma skin cancer,2024,11738768,71630,70435,72845,58968,154528,234210
+204,0,BEN,Benin,Lower middle income,33,Hodgkin lymphoma,2024,14462730,60,14,250,28,82,123
+204,0,BEN,Benin,Lower middle income,34,Non-Hodgkin lymphoma,2024,14462730,132,62,282,65,172,263
+204,0,BEN,Benin,Lower middle income,35,Multiple myeloma,2024,14462730,6,0,0,3,8,12
+204,0,BEN,Benin,Lower middle income,36,Leukaemia,2024,14462730,321,211,488,157,452,731
+204,0,BEN,Benin,Lower middle income,39,All cancers,2024,14462730,9193,7708,10965,4516,11198,16121
+204,0,BEN,Benin,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,14462730,9096,7619,10860,4470,11075,15943
+854,0,BFA,Burkina Faso,Low income,33,Hodgkin lymphoma,2024,23548786,10,0,0,4,8,10
+854,0,BFA,Burkina Faso,Low income,34,Non-Hodgkin lymphoma,2024,23548786,292,193,442,127,341,525
+854,0,BFA,Burkina Faso,Low income,35,Multiple myeloma,2024,23548786,42,13,136,17,44,62
+854,0,BFA,Burkina Faso,Low income,36,Leukaemia,2024,23548786,186,103,336,80,241,396
+854,0,BFA,Burkina Faso,Low income,39,All cancers,2024,23548786,13631,12829,14483,6194,15056,21639
+854,0,BFA,Burkina Faso,Low income,40,All cancers excl. non-melanoma skin cancer,2024,23548786,13329,12536,14172,6064,14721,21149
+50,0,BGD,Bangladesh,Lower middle income,33,Hodgkin lymphoma,2024,173562369,330,170,639,223,629,1005
+50,0,BGD,Bangladesh,Lower middle income,34,Non-Hodgkin lymphoma,2024,173562369,3050,1745,5330,1947,5220,7944
+50,0,BGD,Bangladesh,Lower middle income,35,Multiple myeloma,2024,173562369,577,328,1014,367,938,1343
+50,0,BGD,Bangladesh,Lower middle income,36,Leukaemia,2024,173562369,3487,2126,5720,2247,6135,9577
+50,0,BGD,Bangladesh,Lower middle income,39,All cancers,2024,173562369,187263,173956,201588,110676,255135,358818
+50,0,BGD,Bangladesh,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,173562369,185910,172651,200188,109780,252815,355462
+100,0,BGR,Bulgaria,Upper middle income,33,Hodgkin lymphoma,2024,6757693,95,62,146,77,222,360
+100,0,BGR,Bulgaria,Upper middle income,34,Non-Hodgkin lymphoma,2024,6757693,470,401,551,350,931,1420
+100,0,BGR,Bulgaria,Upper middle income,35,Multiple myeloma,2024,6757693,206,180,236,157,400,575
+100,0,BGR,Bulgaria,Upper middle income,36,Leukaemia,2024,6757693,584,518,658,421,1121,1706
+100,0,BGR,Bulgaria,Upper middle income,39,All cancers,2024,6757693,31876,31085,32687,21952,54640,79557
+100,0,BGR,Bulgaria,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,6757693,30664,29889,31459,20985,52137,75937
+48,0,BHR,Bahrain,High income,33,Hodgkin lymphoma,2024,1607053,67,33,135,65,179,288
+48,0,BHR,Bahrain,High income,34,Non-Hodgkin lymphoma,2024,1607053,102,54,191,91,232,352
+48,0,BHR,Bahrain,High income,35,Multiple myeloma,2024,1607053,19,9,41,18,39,57
+48,0,BHR,Bahrain,High income,36,Leukaemia,2024,1607053,70,45,110,64,165,258
+48,0,BHR,Bahrain,High income,39,All cancers,2024,1607053,2103,1754,2521,1767,4484,6745
+48,0,BHR,Bahrain,High income,40,All cancers excl. non-melanoma skin cancer,2024,1607053,2090,1742,2508,1754,4457,6703
+44,0,BHS,Bahamas,High income,33,Hodgkin lymphoma,2024,401287,0,0,0,0,0,0
+44,0,BHS,Bahamas,High income,34,Non-Hodgkin lymphoma,2024,401287,51,22,119,40,103,158
+44,0,BHS,Bahamas,High income,35,Multiple myeloma,2024,401287,24,10,56,20,48,70
+44,0,BHS,Bahamas,High income,36,Leukaemia,2024,401287,24,10,57,23,48,74
+44,0,BHS,Bahamas,High income,39,All cancers,2024,401287,1116,867,1437,884,2259,3494
+44,0,BHS,Bahamas,High income,40,All cancers excl. non-melanoma skin cancer,2024,401287,1116,866,1438,884,2259,3494
+70,0,BIH,Bosnia Herzegovina,Upper middle income,33,Hodgkin lymphoma,2024,3164258,125,80,194,95,278,445
+70,0,BIH,Bosnia Herzegovina,Upper middle income,34,Non-Hodgkin lymphoma,2024,3164258,339,203,567,250,663,1009
+70,0,BIH,Bosnia Herzegovina,Upper middle income,35,Multiple myeloma,2024,3164258,113,69,184,84,214,308
+70,0,BIH,Bosnia Herzegovina,Upper middle income,36,Leukaemia,2024,3164258,298,165,539,210,561,858
+70,0,BIH,Bosnia Herzegovina,Upper middle income,39,All cancers,2024,3164258,15108,14037,16260,10067,24745,35957
+70,0,BIH,Bosnia Herzegovina,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,3164258,14517,13465,15651,9608,23557,34235
+112,0,BLR,Belarus,Upper middle income,33,Hodgkin lymphoma,2024,9056699,231,175,306,188,544,884
+112,0,BLR,Belarus,Upper middle income,34,Non-Hodgkin lymphoma,2024,9056699,1043,809,1344,780,2092,3193
+112,0,BLR,Belarus,Upper middle income,35,Multiple myeloma,2024,9056699,375,250,563,283,728,1049
+112,0,BLR,Belarus,Upper middle income,36,Leukaemia,2024,9056699,1156,966,1384,849,2255,3436
+112,0,BLR,Belarus,Upper middle income,39,All cancers,2024,9056699,46420,45436,47425,33302,85439,127422
+112,0,BLR,Belarus,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,9056699,45087,44117,46078,32235,82680,123431
+84,0,BLZ,Belize,Lower middle income,33,Hodgkin lymphoma,2024,417076,0,0,0,0,0,0
+84,0,BLZ,Belize,Lower middle income,34,Non-Hodgkin lymphoma,2024,417076,2,1,5,1,4,5
+84,0,BLZ,Belize,Lower middle income,35,Multiple myeloma,2024,417076,0,0,0,0,0,0
+84,0,BLZ,Belize,Lower middle income,36,Leukaemia,2024,417076,13,5,32,10,24,37
+84,0,BLZ,Belize,Lower middle income,39,All cancers,2024,417076,415,281,613,269,622,893
+84,0,BLZ,Belize,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,417076,415,280,614,269,622,893
+68,0,BOL,Bolivia (Plurinational State of),Lower middle income,33,Hodgkin lymphoma,2024,12413318,226,96,534,152,413,646
+68,0,BOL,Bolivia (Plurinational State of),Lower middle income,34,Non-Hodgkin lymphoma,2024,12413318,361,187,695,242,648,988
+68,0,BOL,Bolivia (Plurinational State of),Lower middle income,35,Multiple myeloma,2024,12413318,62,24,161,42,107,150
+68,0,BOL,Bolivia (Plurinational State of),Lower middle income,36,Leukaemia,2024,12413318,722,409,1274,483,1351,2141
+68,0,BOL,Bolivia (Plurinational State of),Lower middle income,39,All cancers,2024,12413318,16995,15263,18923,10379,25744,37693
+68,0,BOL,Bolivia (Plurinational State of),Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,12413318,16455,14771,18331,10000,24765,36268
+76,0,BRA,Brazil,Upper middle income,33,Hodgkin lymphoma,2024,211998578,2991,2179,4106,2270,6490,10377
+76,0,BRA,Brazil,Upper middle income,34,Non-Hodgkin lymphoma,2024,211998578,12914,11122,14995,9167,24538,37378
+76,0,BRA,Brazil,Upper middle income,35,Multiple myeloma,2024,211998578,6727,5379,8412,4766,12258,17616
+76,0,BRA,Brazil,Upper middle income,36,Leukaemia,2024,211998578,12899,11044,15066,8925,23954,36905
+76,0,BRA,Brazil,Upper middle income,39,All cancers,2024,211998578,640575,625287,656237,433524,1086881,1580419
+76,0,BRA,Brazil,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,211998578,591293,576766,606186,396051,989641,1439630
+52,0,BRB,Barbados,High income,33,Hodgkin lymphoma,2024,282469,1,0,4,1,2,4
+52,0,BRB,Barbados,High income,34,Non-Hodgkin lymphoma,2024,282469,22,12,40,20,44,67
+52,0,BRB,Barbados,High income,35,Multiple myeloma,2024,282469,30,17,53,25,60,85
+52,0,BRB,Barbados,High income,36,Leukaemia,2024,282469,26,14,50,25,53,84
+52,0,BRB,Barbados,High income,39,All cancers,2024,282469,1053,898,1235,822,2058,3119
+52,0,BRB,Barbados,High income,40,All cancers excl. non-melanoma skin cancer,2024,282469,1053,898,1235,822,2058,3119
+96,0,BRN,Brunei Darussalam,High income,33,Hodgkin lymphoma,2024,462727,7,3,15,7,18,27
+96,0,BRN,Brunei Darussalam,High income,34,Non-Hodgkin lymphoma,2024,462727,46,30,71,37,93,147
+96,0,BRN,Brunei Darussalam,High income,35,Multiple myeloma,2024,462727,6,3,13,6,12,18
+96,0,BRN,Brunei Darussalam,High income,36,Leukaemia,2024,462727,27,15,47,25,55,90
+96,0,BRN,Brunei Darussalam,High income,39,All cancers,2024,462727,849,714,1009,666,1607,2403
+96,0,BRN,Brunei Darussalam,High income,40,All cancers excl. non-melanoma skin cancer,2024,462727,837,703,996,654,1583,2367
+64,0,BTN,Bhutan,Lower middle income,33,Hodgkin lymphoma,2024,791528,2,0,8,2,4,7
+64,0,BTN,Bhutan,Lower middle income,34,Non-Hodgkin lymphoma,2024,791528,7,3,16,7,14,19
+64,0,BTN,Bhutan,Lower middle income,35,Multiple myeloma,2024,791528,4,1,13,4,8,9
+64,0,BTN,Bhutan,Lower middle income,36,Leukaemia,2024,791528,23,14,39,19,46,73
+64,0,BTN,Bhutan,Lower middle income,39,All cancers,2024,791528,644,529,783,441,979,1410
+64,0,BTN,Bhutan,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,791528,640,526,779,438,972,1400
+72,0,BWA,Botswana,Upper middle income,33,Hodgkin lymphoma,2024,2521143,30,10,93,23,64,105
+72,0,BWA,Botswana,Upper middle income,34,Non-Hodgkin lymphoma,2024,2521143,91,51,164,63,167,254
+72,0,BWA,Botswana,Upper middle income,35,Multiple myeloma,2024,2521143,10,2,61,9,18,24
+72,0,BWA,Botswana,Upper middle income,36,Leukaemia,2024,2521143,22,7,71,18,44,75
+72,0,BWA,Botswana,Upper middle income,39,All cancers,2024,2521143,2900,2773,3032,1932,4835,7142
+72,0,BWA,Botswana,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,2521143,2793,2668,2924,1856,4642,6863
+140,0,CAF,Central African Republic,Low income,33,Hodgkin lymphoma,2024,5330693,29,3,298,8,29,46
+140,0,CAF,Central African Republic,Low income,34,Non-Hodgkin lymphoma,2024,5330693,119,38,369,42,119,180
+140,0,CAF,Central African Republic,Low income,35,Multiple myeloma,2024,5330693,24,6,102,7,24,30
+140,0,CAF,Central African Republic,Low income,36,Leukaemia,2024,5330693,141,67,297,51,143,222
+140,0,CAF,Central African Republic,Low income,39,All cancers,2024,5330693,2635,2220,3127,1029,2617,3770
+140,0,CAF,Central African Republic,Low income,40,All cancers excl. non-melanoma skin cancer,2024,5330693,2610,2197,3100,1020,2590,3731
+124,0,CAN,Canada,High income,33,Hodgkin lymphoma,2024,39742436,1064,894,1266,995,2854,4599
+124,0,CAN,Canada,High income,34,Non-Hodgkin lymphoma,2024,39742436,11062,10181,12019,9413,25097,38308
+124,0,CAN,Canada,High income,35,Multiple myeloma,2024,39742436,3634,3273,4035,3118,8029,11540
+124,0,CAN,Canada,High income,36,Leukaemia,2024,39742436,8135,7597,8712,6710,17718,26908
+124,0,CAN,Canada,High income,39,All cancers,2024,39742436,301741,298174,305350,252307,658312,985661
+124,0,CAN,Canada,High income,40,All cancers excl. non-melanoma skin cancer,2024,39742436,241978,239086,244905,196480,513860,777022
+756,0,CHE,Switzerland,High income,33,Hodgkin lymphoma,2024,8921987,313,188,522,301,863,1394
+756,0,CHE,Switzerland,High income,34,Non-Hodgkin lymphoma,2024,8921987,2225,1699,2914,1944,5171,7893
+756,0,CHE,Switzerland,High income,35,Multiple myeloma,2024,8921987,711,587,862,626,1605,2306
+756,0,CHE,Switzerland,High income,36,Leukaemia,2024,8921987,1243,1073,1440,1064,2817,4305
+756,0,CHE,Switzerland,High income,39,All cancers,2024,8921987,56828,55576,58108,48715,127642,192415
+756,0,CHE,Switzerland,High income,40,All cancers excl. non-melanoma skin cancer,2024,8921987,49411,48268,50581,41535,108999,165421
+152,0,CHL,Chile,High income,33,Hodgkin lymphoma,2024,19764777,303,159,577,255,731,1175
+152,0,CHL,Chile,High income,34,Non-Hodgkin lymphoma,2024,19764777,1586,1302,1931,1244,3325,5091
+152,0,CHL,Chile,High income,35,Multiple myeloma,2024,19764777,756,603,948,595,1531,2199
+152,0,CHL,Chile,High income,36,Leukaemia,2024,19764777,1226,1017,1478,935,2502,3840
+152,0,CHL,Chile,High income,39,All cancers,2024,19764777,59887,58056,61776,43850,113824,172913
+152,0,CHL,Chile,High income,40,All cancers excl. non-melanoma skin cancer,2024,19764777,57974,56192,59812,42196,109486,166581
+156,0,CHN,China,Upper middle income,33,Hodgkin lymphoma,2024,1405058871,4764,4311,5264,3703,10525,16801
+156,0,CHN,China,Upper middle income,34,Non-Hodgkin lymphoma,2024,1405058871,86798,84632,89020,63966,170950,260233
+156,0,CHN,China,Upper middle income,35,Multiple myeloma,2024,1405058871,34836,33310,36431,25709,66109,95090
+156,0,CHN,China,Upper middle income,36,Leukaemia,2024,1405058871,86478,84448,88556,63256,169615,260741
+156,0,CHN,China,Upper middle income,39,All cancers,2024,1405058871,5150572,5133523,5167678,3379001,8183642,11799186
+156,0,CHN,China,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,1405058871,5096895,5079973,5113873,3336953,8074949,11642209
+384,0,CIV,Côte d'Ivoire,Lower middle income,33,Hodgkin lymphoma,2024,31934234,89,47,169,49,128,206
+384,0,CIV,Côte d'Ivoire,Lower middle income,34,Non-Hodgkin lymphoma,2024,31934234,770,621,954,402,1105,1706
+384,0,CIV,Côte d'Ivoire,Lower middle income,35,Multiple myeloma,2024,31934234,200,131,306,103,259,370
+384,0,CIV,Côte d'Ivoire,Lower middle income,36,Leukaemia,2024,31934234,239,165,346,124,328,502
+384,0,CIV,Côte d'Ivoire,Lower middle income,39,All cancers,2024,31934234,20402,19570,21270,10535,26111,37794
+384,0,CIV,Côte d'Ivoire,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,31934234,20185,19357,21049,10419,25809,37353
+120,0,CMR,Cameroon,Lower middle income,33,Hodgkin lymphoma,2024,29123749,73,27,194,44,118,185
+120,0,CMR,Cameroon,Lower middle income,34,Non-Hodgkin lymphoma,2024,29123749,1262,1009,1578,716,1930,2940
+120,0,CMR,Cameroon,Lower middle income,35,Multiple myeloma,2024,29123749,86,29,258,46,121,174
+120,0,CMR,Cameroon,Lower middle income,36,Leukaemia,2024,29123749,112,50,251,62,164,261
+120,0,CMR,Cameroon,Lower middle income,39,All cancers,2024,29123749,16087,14789,17499,8950,22823,33625
+120,0,CMR,Cameroon,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,29123749,15675,14392,17072,8709,22199,32721
+180,0,COD,"Congo, Democratic Republic of",Low income,33,Hodgkin lymphoma,2024,109276270,624,61,6403,303,825,1294
+180,0,COD,"Congo, Democratic Republic of",Low income,34,Non-Hodgkin lymphoma,2024,109276270,2522,814,7814,1164,3112,4698
+180,0,COD,"Congo, Democratic Republic of",Low income,35,Multiple myeloma,2024,109276270,610,143,2601,280,714,1019
+180,0,COD,"Congo, Democratic Republic of",Low income,36,Leukaemia,2024,109276270,2387,1134,5026,1102,2993,4618
+180,0,COD,"Congo, Democratic Republic of",Low income,39,All cancers,2024,109276270,69739,58759,82771,32595,81415,118745
+180,0,COD,"Congo, Democratic Republic of",Low income,40,All cancers excl. non-melanoma skin cancer,2024,109276270,68866,57976,81801,32177,80324,117139
+178,0,COG,"Congo, Republic of",Lower middle income,33,Hodgkin lymphoma,2024,6332966,11,2,76,6,18,31
+178,0,COG,"Congo, Republic of",Lower middle income,34,Non-Hodgkin lymphoma,2024,6332966,36,14,92,21,53,84
+178,0,COG,"Congo, Republic of",Lower middle income,35,Multiple myeloma,2024,6332966,50,22,116,28,72,103
+178,0,COG,"Congo, Republic of",Lower middle income,36,Leukaemia,2024,6332966,132,71,245,77,215,343
+178,0,COG,"Congo, Republic of",Lower middle income,39,All cancers,2024,6332966,3575,3102,4120,2045,5179,7605
+178,0,COG,"Congo, Republic of",Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,6332966,3546,3075,4090,2028,5133,7537
+170,0,COL,Colombia,Upper middle income,33,Hodgkin lymphoma,2024,52886369,765,481,1216,562,1596,2539
+170,0,COL,Colombia,Upper middle income,34,Non-Hodgkin lymphoma,2024,52886369,3845,2521,5864,2749,7369,11211
+170,0,COL,Colombia,Upper middle income,35,Multiple myeloma,2024,52886369,1624,1069,2466,1152,2974,4285
+170,0,COL,Colombia,Upper middle income,36,Leukaemia,2024,52886369,3742,2152,6506,2691,7330,11434
+170,0,COL,Colombia,Upper middle income,39,All cancers,2024,52886369,123053,116673,129782,82853,210273,309071
+170,0,COL,Colombia,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,52886369,119772,113458,126437,80378,203886,299854
+174,0,COM,Comoros,Lower middle income,33,Hodgkin lymphoma,2024,866633,0,0,0,0,0,0
+174,0,COM,Comoros,Lower middle income,34,Non-Hodgkin lymphoma,2024,866633,18,8,39,18,28,37
+174,0,COM,Comoros,Lower middle income,35,Multiple myeloma,2024,866633,0,0,0,0,0,0
+174,0,COM,Comoros,Lower middle income,36,Leukaemia,2024,866633,6,3,11,6,9,17
+174,0,COM,Comoros,Lower middle income,39,All cancers,2024,866633,576,494,672,338,681,1003
+174,0,COM,Comoros,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,866633,565,483,661,327,666,981
+132,0,CPV,Cape Verde,Lower middle income,33,Hodgkin lymphoma,2024,524880,1,0,5,1,2,3
+132,0,CPV,Cape Verde,Lower middle income,34,Non-Hodgkin lymphoma,2024,524880,8,4,17,7,15,20
+132,0,CPV,Cape Verde,Lower middle income,35,Multiple myeloma,2024,524880,8,4,18,6,14,19
+132,0,CPV,Cape Verde,Lower middle income,36,Leukaemia,2024,524880,8,4,17,8,16,22
+132,0,CPV,Cape Verde,Lower middle income,39,All cancers,2024,524880,448,371,541,310,683,951
+132,0,CPV,Cape Verde,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,524880,445,368,538,307,677,944
+188,0,CRI,Costa Rica,Upper middle income,33,Hodgkin lymphoma,2024,5129915,104,65,166,82,236,377
+188,0,CRI,Costa Rica,Upper middle income,34,Non-Hodgkin lymphoma,2024,5129915,425,325,555,323,855,1302
+188,0,CRI,Costa Rica,Upper middle income,35,Multiple myeloma,2024,5129915,122,85,175,93,239,340
+188,0,CRI,Costa Rica,Upper middle income,36,Leukaemia,2024,5129915,398,306,518,289,781,1206
+188,0,CRI,Costa Rica,Upper middle income,39,All cancers,2024,5129915,13604,12971,14268,9965,25864,38799
+188,0,CRI,Costa Rica,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,5129915,11983,11395,12601,8661,22496,33935
+192,0,CUB,Cuba,Upper middle income,33,Hodgkin lymphoma,2024,10979788,525,329,838,389,1107,1774
+192,0,CUB,Cuba,Upper middle income,34,Non-Hodgkin lymphoma,2024,10979788,1053,826,1343,745,1995,3044
+192,0,CUB,Cuba,Upper middle income,35,Multiple myeloma,2024,10979788,480,361,638,340,880,1267
+192,0,CUB,Cuba,Upper middle income,36,Leukaemia,2024,10979788,890,717,1105,614,1630,2499
+192,0,CUB,Cuba,Upper middle income,39,All cancers,2024,10979788,49702,48111,51345,33078,82703,120872
+192,0,CUB,Cuba,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,10979788,47217,45694,48791,31175,77740,113648
+531,0,CUW,Curaçao,High income,33,Hodgkin lymphoma,2024,185486,2,0,26,2,6,9
+531,0,CUW,Curaçao,High income,34,Non-Hodgkin lymphoma,2024,185486,20,10,38,17,40,61
+531,0,CUW,Curaçao,High income,35,Multiple myeloma,2024,185486,12,5,29,12,24,36
+531,0,CUW,Curaçao,High income,36,Leukaemia,2024,185486,17,8,37,14,34,51
+531,0,CUW,Curaçao,High income,39,All cancers,2024,185486,658,548,791,520,1252,1887
+531,0,CUW,Curaçao,High income,40,All cancers excl. non-melanoma skin cancer,2024,185486,657,547,790,519,1250,1884
+196,0,CYP,Cyprus,High income,33,Hodgkin lymphoma,2024,1358289,40,25,64,40,108,176
+196,0,CYP,Cyprus,High income,34,Non-Hodgkin lymphoma,2024,1358289,246,170,355,208,564,850
+196,0,CYP,Cyprus,High income,35,Multiple myeloma,2024,1358289,79,42,149,67,171,250
+196,0,CYP,Cyprus,High income,36,Leukaemia,2024,1358289,219,117,410,177,470,715
+196,0,CYP,Cyprus,High income,39,All cancers,2024,1358289,6015,5586,6477,4934,12954,19697
+196,0,CYP,Cyprus,High income,40,All cancers excl. non-melanoma skin cancer,2024,1358289,6015,5586,6477,4934,12954,19697
+203,0,CZE,Czechia,High income,33,Hodgkin lymphoma,2024,10735864,282,216,368,252,729,1179
+203,0,CZE,Czechia,High income,34,Non-Hodgkin lymphoma,2024,10735864,1870,1636,2137,1544,4117,6271
+203,0,CZE,Czechia,High income,35,Multiple myeloma,2024,10735864,601,456,793,501,1289,1854
+203,0,CZE,Czechia,High income,36,Leukaemia,2024,10735864,1527,1218,1915,1206,3178,4827
+203,0,CZE,Czechia,High income,39,All cancers,2024,10735864,65308,64186,66450,51749,134508,202007
+203,0,CZE,Czechia,High income,40,All cancers excl. non-melanoma skin cancer,2024,10735864,60831,59754,61928,47736,124105,186962
+276,0,DEU,Germany,High income,33,Hodgkin lymphoma,2024,84552248,2457,2137,2825,2311,6616,10658
+276,0,DEU,Germany,High income,34,Non-Hodgkin lymphoma,2024,84552248,20102,19094,21163,17176,45711,69883
+276,0,DEU,Germany,High income,35,Multiple myeloma,2024,84552248,7126,6284,8081,6179,15913,22868
+276,0,DEU,Germany,High income,36,Leukaemia,2024,84552248,16011,14376,17832,13048,34239,51812
+276,0,DEU,Germany,High income,39,All cancers,2024,84552248,566587,562429,570776,463685,1208547,1824757
+276,0,DEU,Germany,High income,40,All cancers excl. non-melanoma skin cancer,2024,84552248,528069,524070,532098,426998,1113172,1686478
+262,0,DJI,Djibouti,Lower middle income,33,Hodgkin lymphoma,2024,1168727,8,2,31,7,12,17
+262,0,DJI,Djibouti,Lower middle income,34,Non-Hodgkin lymphoma,2024,1168727,51,25,102,25,65,103
+262,0,DJI,Djibouti,Lower middle income,35,Multiple myeloma,2024,1168727,4,1,17,1,4,8
+262,0,DJI,Djibouti,Lower middle income,36,Leukaemia,2024,1168727,49,26,91,24,63,100
+262,0,DJI,Djibouti,Lower middle income,39,All cancers,2024,1168727,1072,955,1203,545,1296,1942
+262,0,DJI,Djibouti,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,1168727,1051,935,1182,531,1271,1900
+208,0,DNK,Denmark,High income,33,Hodgkin lymphoma,2024,5977417,174,125,243,164,461,732
+208,0,DNK,Denmark,High income,34,Non-Hodgkin lymphoma,2024,5977417,1613,1423,1829,1393,3712,5666
+208,0,DNK,Denmark,High income,35,Multiple myeloma,2024,5977417,661,558,783,582,1492,2144
+208,0,DNK,Denmark,High income,36,Leukaemia,2024,5977417,1106,970,1261,931,2451,3720
+208,0,DNK,Denmark,High income,39,All cancers,2024,5977417,46512,45579,47464,39061,102063,153718
+208,0,DNK,Denmark,High income,40,All cancers excl. non-melanoma skin cancer,2024,5977417,41305,40427,42202,34091,89164,135057
+214,0,DOM,Dominican Republic,Upper middle income,33,Hodgkin lymphoma,2024,11427562,223,156,320,171,474,755
+214,0,DOM,Dominican Republic,Upper middle income,34,Non-Hodgkin lymphoma,2024,11427562,347,175,687,250,677,1031
+214,0,DOM,Dominican Republic,Upper middle income,35,Multiple myeloma,2024,11427562,226,111,459,162,418,602
+214,0,DOM,Dominican Republic,Upper middle income,36,Leukaemia,2024,11427562,623,414,937,441,1189,1832
+214,0,DOM,Dominican Republic,Upper middle income,39,All cancers,2024,11427562,21060,19311,22968,14069,35030,50802
+214,0,DOM,Dominican Republic,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,11427562,20540,18825,22412,13672,34002,49308
+12,0,DZA,Algeria,Lower middle income,33,Hodgkin lymphoma,2024,46814314,1156,882,1515,870,2498,4001
+12,0,DZA,Algeria,Lower middle income,34,Non-Hodgkin lymphoma,2024,46814314,2351,1916,2885,1662,4463,6778
+12,0,DZA,Algeria,Lower middle income,35,Multiple myeloma,2024,46814314,897,641,1256,630,1621,2331
+12,0,DZA,Algeria,Lower middle income,36,Leukaemia,2024,46814314,1662,1304,2118,1176,3211,4997
+12,0,DZA,Algeria,Lower middle income,39,All cancers,2024,46814314,72825,70150,75602,49833,126272,184478
+12,0,DZA,Algeria,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,46814314,71500,68846,74256,48859,123758,180848
+218,0,ECU,Ecuador,Upper middle income,33,Hodgkin lymphoma,2024,18135482,350,197,622,266,751,1207
+218,0,ECU,Ecuador,Upper middle income,34,Non-Hodgkin lymphoma,2024,18135482,1211,927,1582,855,2294,3503
+218,0,ECU,Ecuador,Upper middle income,35,Multiple myeloma,2024,18135482,259,145,462,184,470,677
+218,0,ECU,Ecuador,Upper middle income,36,Leukaemia,2024,18135482,1047,799,1371,746,2034,3181
+218,0,ECU,Ecuador,Upper middle income,39,All cancers,2024,18135482,31204,29887,32579,20804,52567,77512
+218,0,ECU,Ecuador,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,18135482,29876,28606,31202,19784,49897,73613
+818,0,EGY,Egypt,Lower middle income,33,Hodgkin lymphoma,2024,116538262,1877,1080,3263,1321,3654,5696
+818,0,EGY,Egypt,Lower middle income,34,Non-Hodgkin lymphoma,2024,116538262,11677,9358,14571,8127,21719,32910
+818,0,EGY,Egypt,Lower middle income,35,Multiple myeloma,2024,116538262,1017,583,1774,703,1794,2575
+818,0,EGY,Egypt,Lower middle income,36,Leukaemia,2024,116538262,5195,3767,7164,3643,9966,15593
+818,0,EGY,Egypt,Lower middle income,39,All cancers,2024,116538262,137390,128774,146582,89659,221216,319423
+818,0,EGY,Egypt,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,116538262,135938,127370,145082,88625,218555,315593
+232,0,ERI,Eritrea,Low income,33,Hodgkin lymphoma,2024,3535609,23,6,90,12,31,49
+232,0,ERI,Eritrea,Low income,34,Non-Hodgkin lymphoma,2024,3535609,125,62,250,54,158,243
+232,0,ERI,Eritrea,Low income,35,Multiple myeloma,2024,3535609,8,2,34,4,8,14
+232,0,ERI,Eritrea,Low income,36,Leukaemia,2024,3535609,129,69,239,60,165,258
+232,0,ERI,Eritrea,Low income,39,All cancers,2024,3535609,2689,2396,3018,1247,3204,4679
+232,0,ERI,Eritrea,Low income,40,All cancers excl. non-melanoma skin cancer,2024,3535609,2633,2342,2961,1225,3134,4575
+724,0,ESP,Spain,High income,33,Hodgkin lymphoma,2024,47910532,1310,1004,1710,1186,3376,5398
+724,0,ESP,Spain,High income,34,Non-Hodgkin lymphoma,2024,47910532,9183,8286,10177,7679,20486,31251
+724,0,ESP,Spain,High income,35,Multiple myeloma,2024,47910532,3075,2565,3687,2543,6540,9388
+724,0,ESP,Spain,High income,36,Leukaemia,2024,47910532,5701,4994,6508,4510,11931,18183
+724,0,ESP,Spain,High income,39,All cancers,2024,47910532,271898,266552,277351,214986,558539,840452
+724,0,ESP,Spain,High income,40,All cancers excl. non-melanoma skin cancer,2024,47910532,261994,256761,267333,205939,534980,806256
+233,0,EST,Estonia,High income,33,Hodgkin lymphoma,2024,1360549,38,25,58,37,100,161
+233,0,EST,Estonia,High income,34,Non-Hodgkin lymphoma,2024,1360549,247,185,330,200,543,827
+233,0,EST,Estonia,High income,35,Multiple myeloma,2024,1360549,126,83,191,103,268,387
+233,0,EST,Estonia,High income,36,Leukaemia,2024,1360549,227,167,308,183,474,718
+233,0,EST,Estonia,High income,39,All cancers,2024,1360549,8363,7953,8794,6540,16901,25470
+233,0,EST,Estonia,High income,40,All cancers excl. non-melanoma skin cancer,2024,1360549,8128,7724,8553,6327,16348,24667
+231,0,ETH,Ethiopia,Low income,33,Hodgkin lymphoma,2024,132059772,196,61,631,92,258,405
+231,0,ETH,Ethiopia,Low income,34,Non-Hodgkin lymphoma,2024,132059772,2018,1111,3664,962,2614,3999
+231,0,ETH,Ethiopia,Low income,35,Multiple myeloma,2024,132059772,125,46,336,61,150,216
+231,0,ETH,Ethiopia,Low income,36,Leukaemia,2024,132059772,2967,1743,5050,1442,4061,6510
+231,0,ETH,Ethiopia,Low income,39,All cancers,2024,132059772,79239,72161,87011,38490,97211,142431
+231,0,ETH,Ethiopia,Low income,40,All cancers excl. non-melanoma skin cancer,2024,132059772,76635,69655,84314,37237,93925,137664
+246,0,FIN,Finland,High income,33,Hodgkin lymphoma,2024,5617316,175,125,244,166,471,763
+246,0,FIN,Finland,High income,34,Non-Hodgkin lymphoma,2024,5617316,1593,1431,1773,1351,3599,5508
+246,0,FIN,Finland,High income,35,Multiple myeloma,2024,5617316,442,359,544,377,977,1404
+246,0,FIN,Finland,High income,36,Leukaemia,2024,5617316,733,620,867,607,1600,2446
+246,0,FIN,Finland,High income,39,All cancers,2024,5617316,36289,35489,37107,30411,80498,122681
+246,0,FIN,Finland,High income,40,All cancers excl. non-melanoma skin cancer,2024,5617316,33930,33158,34720,28176,74677,114227
+242,0,FJI,Fiji,Upper middle income,33,Hodgkin lymphoma,2024,928788,12,8,18,10,26,45
+242,0,FJI,Fiji,Upper middle income,34,Non-Hodgkin lymphoma,2024,928788,53,44,64,39,107,159
+242,0,FJI,Fiji,Upper middle income,35,Multiple myeloma,2024,928788,17,13,22,13,33,46
+242,0,FJI,Fiji,Upper middle income,36,Leukaemia,2024,928788,70,57,86,51,133,210
+242,0,FJI,Fiji,Upper middle income,39,All cancers,2024,928788,1731,1672,1793,1178,2943,4298
+242,0,FJI,Fiji,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,928788,1731,1671,1793,1178,2943,4298
+250,0,FRA,France (metropolitan),High income,33,Hodgkin lymphoma,2024,66548536,1726,1353,2202,1553,4392,6920
+250,0,FRA,France (metropolitan),High income,34,Non-Hodgkin lymphoma,2024,66548536,15283,14003,16681,12502,33299,50933
+250,0,FRA,France (metropolitan),High income,35,Multiple myeloma,2024,66548536,5427,4659,6321,4467,11441,16324
+250,0,FRA,France (metropolitan),High income,36,Leukaemia,2024,66548536,13328,12057,14734,10532,27810,42309
+250,0,FRA,France (metropolitan),High income,39,All cancers,2024,66548536,421655,414191,429253,331667,865221,1307800
+250,0,FRA,France (metropolitan),High income,40,All cancers excl. non-melanoma skin cancer,2024,66548536,418158,410730,425720,328485,856956,1295806
+266,0,GAB,Gabon,Upper middle income,33,Hodgkin lymphoma,2024,2538956,6,0,0,6,12,18
+266,0,GAB,Gabon,Upper middle income,34,Non-Hodgkin lymphoma,2024,2538956,51,27,96,35,95,145
+266,0,GAB,Gabon,Upper middle income,35,Multiple myeloma,2024,2538956,18,6,52,11,30,43
+266,0,GAB,Gabon,Upper middle income,36,Leukaemia,2024,2538956,44,22,87,34,86,134
+266,0,GAB,Gabon,Upper middle income,39,All cancers,2024,2538956,1573,1289,1919,1068,2557,3700
+266,0,GAB,Gabon,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,2538956,1562,1279,1907,1058,2535,3668
+826,0,GBR,United Kingdom,High income,33,Hodgkin lymphoma,2024,69138196,2321,1933,2787,2159,6164,9889
+826,0,GBR,United Kingdom,High income,34,Non-Hodgkin lymphoma,2024,69138196,17331,16149,18600,14776,39340,60057
+826,0,GBR,United Kingdom,High income,35,Multiple myeloma,2024,69138196,6706,5889,7636,5759,14818,21289
+826,0,GBR,United Kingdom,High income,36,Leukaemia,2024,69138196,10525,9159,12094,8675,22926,34903
+826,0,GBR,United Kingdom,High income,39,All cancers,2024,69138196,458379,455205,461576,376955,986275,1488979
+826,0,GBR,United Kingdom,High income,40,All cancers excl. non-melanoma skin cancer,2024,69138196,415194,412182,418228,336214,880409,1335603
+268,0,GEO,Georgia,Upper middle income,33,Hodgkin lymphoma,2024,3807673,227,110,468,177,500,808
+268,0,GEO,Georgia,Upper middle income,34,Non-Hodgkin lymphoma,2024,3807673,326,197,539,248,659,1007
+268,0,GEO,Georgia,Upper middle income,35,Multiple myeloma,2024,3807673,120,66,219,92,237,340
+268,0,GEO,Georgia,Upper middle income,36,Leukaemia,2024,3807673,434,297,635,316,836,1272
+268,0,GEO,Georgia,Upper middle income,39,All cancers,2024,3807673,16063,15169,17009,11622,30265,45921
+268,0,GEO,Georgia,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,3807673,15261,14403,16170,10965,28542,43401
+288,0,GHA,Ghana,Lower middle income,33,Hodgkin lymphoma,2024,34427415,174,69,440,107,306,490
+288,0,GHA,Ghana,Lower middle income,34,Non-Hodgkin lymphoma,2024,34427415,1115,780,1594,654,1768,2716
+288,0,GHA,Ghana,Lower middle income,35,Multiple myeloma,2024,34427415,151,65,350,85,217,313
+288,0,GHA,Ghana,Lower middle income,36,Leukaemia,2024,34427415,338,175,652,196,518,780
+288,0,GHA,Ghana,Lower middle income,39,All cancers,2024,34427415,27260,25361,29301,15557,38748,56295
+288,0,GHA,Ghana,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,34427415,26964,25076,28994,15382,38294,55639
+324,0,GIN,Guinea,Low income,33,Hodgkin lymphoma,2024,14754791,21,5,87,10,24,36
+324,0,GIN,Guinea,Low income,34,Non-Hodgkin lymphoma,2024,14754791,291,166,511,133,361,541
+324,0,GIN,Guinea,Low income,35,Multiple myeloma,2024,14754791,0,0,,0,0,0
+324,0,GIN,Guinea,Low income,36,Leukaemia,2024,14754791,517,292,916,233,643,1018
+324,0,GIN,Guinea,Low income,39,All cancers,2024,14754791,11592,10167,13217,5245,13150,19129
+324,0,GIN,Guinea,Low income,40,All cancers excl. non-melanoma skin cancer,2024,14754791,11459,10041,13077,5184,12988,18891
+312,0,GLP,"France, Guadeloupe",,33,Hodgkin lymphoma,2024,375111,1,0,2,1,3,4
+312,0,GLP,"France, Guadeloupe",,34,Non-Hodgkin lymphoma,2024,375111,32,18,56,26,63,100
+312,0,GLP,"France, Guadeloupe",,35,Multiple myeloma,2024,375111,52,30,91,41,104,150
+312,0,GLP,"France, Guadeloupe",,36,Leukaemia,2024,375111,48,24,95,38,94,144
+312,0,GLP,"France, Guadeloupe",,39,All cancers,2024,375111,1876,1669,2108,1477,3791,5774
+312,0,GLP,"France, Guadeloupe",,40,All cancers excl. non-melanoma skin cancer,2024,375111,1872,1665,2104,1473,3783,5762
+270,0,GMB,The Republic of the Gambia,Low income,33,Hodgkin lymphoma,2024,2759991,2,0,0,1,2,3
+270,0,GMB,The Republic of the Gambia,Low income,34,Non-Hodgkin lymphoma,2024,2759991,29,10,84,12,36,59
+270,0,GMB,The Republic of the Gambia,Low income,35,Multiple myeloma,2024,2759991,1,0,0,0,1,2
+270,0,GMB,The Republic of the Gambia,Low income,36,Leukaemia,2024,2759991,33,11,100,14,42,71
+270,0,GMB,The Republic of the Gambia,Low income,39,All cancers,2024,2759991,1921,1677,2201,942,2306,3313
+270,0,GMB,The Republic of the Gambia,Low income,40,All cancers excl. non-melanoma skin cancer,2024,2759991,1915,1671,2194,940,2299,3301
+624,0,GNB,Guinea-Bissau,Low income,33,Hodgkin lymphoma,2024,2201356,1,0,0,0,1,2
+624,0,GNB,Guinea-Bissau,Low income,34,Non-Hodgkin lymphoma,2024,2201356,35,16,76,8,39,69
+624,0,GNB,Guinea-Bissau,Low income,35,Multiple myeloma,2024,2201356,0,0,,0,0,0
+624,0,GNB,Guinea-Bissau,Low income,36,Leukaemia,2024,2201356,35,17,74,9,41,74
+624,0,GNB,Guinea-Bissau,Low income,39,All cancers,2024,2201356,1584,1354,1853,701,1821,2709
+624,0,GNB,Guinea-Bissau,Low income,40,All cancers excl. non-melanoma skin cancer,2024,2201356,1568,1339,1836,699,1805,2678
+226,0,GNQ,Equatorial Guinea,Upper middle income,33,Hodgkin lymphoma,2024,1892520,6,0,0,6,11,16
+226,0,GNQ,Equatorial Guinea,Upper middle income,34,Non-Hodgkin lymphoma,2024,1892520,43,20,91,28,73,114
+226,0,GNQ,Equatorial Guinea,Upper middle income,35,Multiple myeloma,2024,1892520,13,4,47,10,22,29
+226,0,GNQ,Equatorial Guinea,Upper middle income,36,Leukaemia,2024,1892520,38,17,86,28,71,102
+226,0,GNQ,Equatorial Guinea,Upper middle income,39,All cancers,2024,1892520,1191,938,1512,792,1825,2606
+226,0,GNQ,Equatorial Guinea,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,1892520,1180,929,1499,782,1804,2579
+300,0,GRC,Greece,High income,33,Hodgkin lymphoma,2024,10047819,266,175,405,238,690,1116
+300,0,GRC,Greece,High income,34,Non-Hodgkin lymphoma,2024,10047819,1502,1436,1571,1227,3278,4999
+300,0,GRC,Greece,High income,35,Multiple myeloma,2024,10047819,838,779,902,681,1751,2511
+300,0,GRC,Greece,High income,36,Leukaemia,2024,10047819,1899,1795,2009,1453,3837,5846
+300,0,GRC,Greece,High income,39,All cancers,2024,10047819,63549,63015,64088,48367,125868,190312
+300,0,GRC,Greece,High income,40,All cancers excl. non-melanoma skin cancer,2024,10047819,62234,61699,62774,47189,122772,185790
+320,0,GTM,Guatemala,Upper middle income,33,Hodgkin lymphoma,2024,18406362,183,96,350,113,316,502
+320,0,GTM,Guatemala,Upper middle income,34,Non-Hodgkin lymphoma,2024,18406362,491,250,964,297,786,1200
+320,0,GTM,Guatemala,Upper middle income,35,Multiple myeloma,2024,18406362,81,38,173,46,122,175
+320,0,GTM,Guatemala,Upper middle income,36,Leukaemia,2024,18406362,1164,949,1428,709,1956,3094
+320,0,GTM,Guatemala,Upper middle income,39,All cancers,2024,18406362,20882,19823,21998,11924,29368,42751
+320,0,GTM,Guatemala,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,18406362,20078,19052,21159,11419,28045,40812
+254,0,GUF,French Guyana,,33,Hodgkin lymphoma,2024,308526,0,0,,0,0,0
+254,0,GUF,French Guyana,,34,Non-Hodgkin lymphoma,2024,308526,17,7,40,15,34,52
+254,0,GUF,French Guyana,,35,Multiple myeloma,2024,308526,11,5,26,11,22,33
+254,0,GUF,French Guyana,,36,Leukaemia,2024,308526,10,4,26,10,20,29
+254,0,GUF,French Guyana,,39,All cancers,2024,308526,568,399,808,452,1077,1635
+254,0,GUF,French Guyana,,40,All cancers excl. non-melanoma skin cancer,2024,308526,568,399,809,452,1077,1635
+316,0,GUM,Guam,High income,33,Hodgkin lymphoma,2024,167782,0,0,0,0,0,0
+316,0,GUM,Guam,High income,34,Non-Hodgkin lymphoma,2024,167782,20,18,22,20,40,60
+316,0,GUM,Guam,High income,35,Multiple myeloma,2024,167782,5,1,38,5,10,15
+316,0,GUM,Guam,High income,36,Leukaemia,2024,167782,9,8,10,9,18,26
+316,0,GUM,Guam,High income,39,All cancers,2024,167782,451,442,461,361,799,1193
+316,0,GUM,Guam,High income,40,All cancers excl. non-melanoma skin cancer,2024,167782,451,442,461,361,799,1193
+328,0,GUY,Guyana,Upper middle income,33,Hodgkin lymphoma,2024,831091,0,0,0,0,0,0
+328,0,GUY,Guyana,Upper middle income,34,Non-Hodgkin lymphoma,2024,831091,50,21,118,33,102,152
+328,0,GUY,Guyana,Upper middle income,35,Multiple myeloma,2024,831091,1,0,2,1,2,2
+328,0,GUY,Guyana,Upper middle income,36,Leukaemia,2024,831091,40,20,79,31,82,130
+328,0,GUY,Guyana,Upper middle income,39,All cancers,2024,831091,1350,1094,1666,914,2309,3387
+328,0,GUY,Guyana,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,831091,1350,1094,1666,914,2309,3387
+340,0,HND,Honduras,Lower middle income,33,Hodgkin lymphoma,2024,10825708,167,92,304,100,267,408
+340,0,HND,Honduras,Lower middle income,34,Non-Hodgkin lymphoma,2024,10825708,437,231,828,260,705,1073
+340,0,HND,Honduras,Lower middle income,35,Multiple myeloma,2024,10825708,85,36,203,49,130,186
+340,0,HND,Honduras,Lower middle income,36,Leukaemia,2024,10825708,848,536,1342,514,1420,2232
+340,0,HND,Honduras,Lower middle income,39,All cancers,2024,10825708,10722,9395,12237,6285,15987,23613
+340,0,HND,Honduras,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,10825708,10615,9294,12124,6219,15816,23368
+191,0,HRV,Croatia,High income,33,Hodgkin lymphoma,2024,3875329,90,60,135,87,231,379
+191,0,HRV,Croatia,High income,34,Non-Hodgkin lymphoma,2024,3875329,743,593,931,604,1607,2452
+191,0,HRV,Croatia,High income,35,Multiple myeloma,2024,3875329,380,262,552,308,795,1147
+191,0,HRV,Croatia,High income,36,Leukaemia,2024,3875329,636,486,832,495,1298,1976
+191,0,HRV,Croatia,High income,39,All cancers,2024,3875329,26955,26242,27687,20498,52852,79382
+191,0,HRV,Croatia,High income,40,All cancers excl. non-melanoma skin cancer,2024,3875329,26695,25989,27420,20270,52271,78549
+332,0,HTI,Haiti,Lower middle income,33,Hodgkin lymphoma,2024,11772562,127,13,1222,74,212,338
+332,0,HTI,Haiti,Lower middle income,34,Non-Hodgkin lymphoma,2024,11772562,331,112,976,174,465,709
+332,0,HTI,Haiti,Lower middle income,35,Multiple myeloma,2024,11772562,269,72,1005,140,360,523
+332,0,HTI,Haiti,Lower middle income,36,Leukaemia,2024,11772562,478,233,980,248,671,1041
+332,0,HTI,Haiti,Lower middle income,39,All cancers,2024,11772562,14703,13076,16532,7565,18370,26463
+332,0,HTI,Haiti,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,11772562,14523,12914,16332,7463,18119,26105
+348,0,HUN,Hungary,High income,33,Hodgkin lymphoma,2024,9676139,209,162,269,177,520,851
+348,0,HUN,Hungary,High income,34,Non-Hodgkin lymphoma,2024,9676139,1227,1116,1350,971,2602,3967
+348,0,HUN,Hungary,High income,35,Multiple myeloma,2024,9676139,378,320,446,299,770,1107
+348,0,HUN,Hungary,High income,36,Leukaemia,2024,9676139,1163,1048,1291,879,2334,3549
+348,0,HUN,Hungary,High income,39,All cancers,2024,9676139,66090,65023,67174,49769,128023,190983
+348,0,HUN,Hungary,High income,40,All cancers excl. non-melanoma skin cancer,2024,9676139,60335,59344,61343,44921,115617,173189
+360,0,IDN,Indonesia,Lower middle income,33,Hodgkin lymphoma,2024,283487935,1855,1410,2441,1291,3678,5898
+360,0,IDN,Indonesia,Lower middle income,34,Non-Hodgkin lymphoma,2024,283487935,19826,18175,21627,13330,35638,54110
+360,0,IDN,Indonesia,Lower middle income,35,Multiple myeloma,2024,283487935,3695,2989,4568,2460,6327,9102
+360,0,IDN,Indonesia,Lower middle income,36,Leukaemia,2024,283487935,21912,20239,23723,14792,39979,61806
+360,0,IDN,Indonesia,Lower middle income,39,All cancers,2024,283487935,474083,465813,482499,305724,770698,1130213
+360,0,IDN,Indonesia,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,283487935,466849,458641,475204,300620,757556,1111254
+356,0,IND,India,Lower middle income,33,Hodgkin lymphoma,2024,1450935796,9973,8821,11275,6386,17916,28272
+356,0,IND,India,Lower middle income,34,Non-Hodgkin lymphoma,2024,1450935796,41973,39448,44660,25683,68910,104927
+356,0,IND,India,Lower middle income,35,Multiple myeloma,2024,1450935796,17529,15935,19283,10668,27367,39313
+356,0,IND,India,Lower middle income,36,Leukaemia,2024,1450935796,49542,46941,52287,30704,84043,131383
+356,0,IND,India,Lower middle income,39,All cancers,2024,1450935796,1562581,1547189,1578126,926075,2288882,3324140
+356,0,IND,India,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,1450935796,1548902,1533574,1564383,917410,2266513,3291811
+372,0,IRL,Ireland,High income,33,Hodgkin lymphoma,2024,5255020,171,121,241,161,462,739
+372,0,IRL,Ireland,High income,34,Non-Hodgkin lymphoma,2024,5255020,1002,864,1162,872,2321,3534
+372,0,IRL,Ireland,High income,35,Multiple myeloma,2024,5255020,440,348,556,388,988,1424
+372,0,IRL,Ireland,High income,36,Leukaemia,2024,5255020,588,490,706,500,1321,2015
+372,0,IRL,Ireland,High income,39,All cancers,2024,5255020,30752,29943,31583,26117,67934,101605
+372,0,IRL,Ireland,High income,40,All cancers excl. non-melanoma skin cancer,2024,5255020,26172,25437,26929,21771,56697,85390
+364,0,IRN,"Iran, Islamic Republic of",Lower middle income,33,Hodgkin lymphoma,2024,91567741,1420,1248,1615,1119,3212,5150
+364,0,IRN,"Iran, Islamic Republic of",Lower middle income,34,Non-Hodgkin lymphoma,2024,91567741,4563,4224,4929,3381,9053,13769
+364,0,IRN,"Iran, Islamic Republic of",Lower middle income,35,Multiple myeloma,2024,91567741,2264,2018,2539,1667,4271,6137
+364,0,IRN,"Iran, Islamic Republic of",Lower middle income,36,Leukaemia,2024,91567741,7009,6594,7450,5134,13868,21440
+364,0,IRN,"Iran, Islamic Republic of",Lower middle income,39,All cancers,2024,91567741,156467,154423,158539,107475,267906,389466
+364,0,IRN,"Iran, Islamic Republic of",Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,91567741,152225,150209,154269,104207,259489,377329
+368,0,IRQ,Iraq,Upper middle income,33,Hodgkin lymphoma,2024,46042020,844,703,1013,566,1593,2523
+368,0,IRQ,Iraq,Upper middle income,34,Non-Hodgkin lymphoma,2024,46042020,1613,1411,1844,1043,2790,4235
+368,0,IRQ,Iraq,Upper middle income,35,Multiple myeloma,2024,46042020,433,332,564,276,702,1007
+368,0,IRQ,Iraq,Upper middle income,36,Leukaemia,2024,46042020,2252,2014,2518,1463,3996,6250
+368,0,IRQ,Iraq,Upper middle income,39,All cancers,2024,46042020,34279,33280,35308,21520,54686,80298
+368,0,IRQ,Iraq,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,46042020,33657,32666,34678,21105,53619,78749
+352,0,ISL,Iceland,High income,33,Hodgkin lymphoma,2024,393400,8,4,16,8,24,38
+352,0,ISL,Iceland,High income,34,Non-Hodgkin lymphoma,2024,393400,72,43,122,64,169,258
+352,0,ISL,Iceland,High income,35,Multiple myeloma,2024,393400,28,17,46,27,62,89
+352,0,ISL,Iceland,High income,36,Leukaemia,2024,393400,49,29,82,44,109,168
+352,0,ISL,Iceland,High income,39,All cancers,2024,393400,2025,1831,2240,1757,4508,6832
+352,0,ISL,Iceland,High income,40,All cancers excl. non-melanoma skin cancer,2024,393400,1850,1665,2055,1589,4072,6199
+376,0,ISR,Israel,High income,33,Hodgkin lymphoma,2024,9387026,323,250,418,295,847,1351
+376,0,ISR,Israel,High income,34,Non-Hodgkin lymphoma,2024,9387026,1957,1762,2173,1654,4421,6741
+376,0,ISR,Israel,High income,35,Multiple myeloma,2024,9387026,602,496,730,509,1312,1883
+376,0,ISR,Israel,High income,36,Leukaemia,2024,9387026,845,719,994,690,1843,2822
+376,0,ISR,Israel,High income,39,All cancers,2024,9387026,30468,29684,31273,24350,63639,96165
+376,0,ISR,Israel,High income,40,All cancers excl. non-melanoma skin cancer,2024,9387026,30292,29511,31094,24187,63222,95562
+380,0,ITA,Italy,High income,33,Hodgkin lymphoma,2024,59342871,2152,1902,2435,1946,5588,8998
+380,0,ITA,Italy,High income,34,Non-Hodgkin lymphoma,2024,59342871,14269,13613,14956,11804,31485,48048
+380,0,ITA,Italy,High income,35,Multiple myeloma,2024,59342871,5634,5228,6072,4624,11880,17025
+380,0,ITA,Italy,High income,36,Leukaemia,2024,59342871,9809,9247,10405,7640,20164,30712
+380,0,ITA,Italy,High income,39,All cancers,2024,59342871,429695,425933,433490,338993,884309,1333713
+380,0,ITA,Italy,High income,40,All cancers excl. non-melanoma skin cancer,2024,59342871,400997,397391,404636,312923,816135,1234491
+388,0,JAM,Jamaica,Upper middle income,33,Hodgkin lymphoma,2024,2839180,17,7,41,13,36,59
+388,0,JAM,Jamaica,Upper middle income,34,Non-Hodgkin lymphoma,2024,2839180,324,194,542,218,584,887
+388,0,JAM,Jamaica,Upper middle income,35,Multiple myeloma,2024,2839180,139,80,240,92,234,336
+388,0,JAM,Jamaica,Upper middle income,36,Leukaemia,2024,2839180,194,116,325,126,340,520
+388,0,JAM,Jamaica,Upper middle income,39,All cancers,2024,2839180,7552,6883,8286,4807,11985,17404
+388,0,JAM,Jamaica,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,2839180,7483,6819,8211,4757,11861,17226
+400,0,JOR,Jordan,Upper middle income,33,Hodgkin lymphoma,2024,11552882,6,2,18,5,12,20
+400,0,JOR,Jordan,Upper middle income,34,Non-Hodgkin lymphoma,2024,11552882,550,354,855,383,1035,1580
+400,0,JOR,Jordan,Upper middle income,35,Multiple myeloma,2024,11552882,50,26,98,36,87,127
+400,0,JOR,Jordan,Upper middle income,36,Leukaemia,2024,11552882,489,344,694,335,892,1377
+400,0,JOR,Jordan,Upper middle income,39,All cancers,2024,11552882,9975,9098,10936,6542,16489,24228
+400,0,JOR,Jordan,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,11552882,9828,8962,10777,6437,16205,23819
+392,0,JPN,Japan,High income,33,Hodgkin lymphoma,2024,123753045,1463,1285,1666,1278,3577,5692
+392,0,JPN,Japan,High income,34,Non-Hodgkin lymphoma,2024,123753045,35969,35037,36925,29487,78430,120107
+392,0,JPN,Japan,High income,35,Multiple myeloma,2024,123753045,7952,7517,8412,6576,16935,24301
+392,0,JPN,Japan,High income,36,Leukaemia,2024,123753045,14998,14397,15624,12080,32020,48883
+392,0,JPN,Japan,High income,39,All cancers,2024,123753045,1066842,1061643,1072067,806069,2047514,3111312
+392,0,JPN,Japan,High income,40,All cancers excl. non-melanoma skin cancer,2024,123753045,1054679,1049512,1059872,794800,2017979,3068216
+398,0,KAZ,Kazakhstan,Upper middle income,33,Hodgkin lymphoma,2024,20592577,277,133,579,228,657,1069
+398,0,KAZ,Kazakhstan,Upper middle income,34,Non-Hodgkin lymphoma,2024,20592577,501,347,723,382,1021,1561
+398,0,KAZ,Kazakhstan,Upper middle income,35,Multiple myeloma,2024,20592577,167,102,273,129,328,470
+398,0,KAZ,Kazakhstan,Upper middle income,36,Leukaemia,2024,20592577,723,568,921,552,1507,2347
+398,0,KAZ,Kazakhstan,Upper middle income,39,All cancers,2024,20592577,29851,28607,31149,21157,53558,79521
+398,0,KAZ,Kazakhstan,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,20592577,29249,28026,30525,20677,52308,77703
+404,0,KEN,Kenya,Lower middle income,33,Hodgkin lymphoma,2024,56432950,286,191,429,171,460,703
+404,0,KEN,Kenya,Lower middle income,34,Non-Hodgkin lymphoma,2024,56432950,879,539,1434,507,1368,2079
+404,0,KEN,Kenya,Lower middle income,35,Multiple myeloma,2024,56432950,859,496,1487,488,1255,1807
+404,0,KEN,Kenya,Lower middle income,36,Leukaemia,2024,56432950,1287,860,1926,748,2087,3336
+404,0,KEN,Kenya,Lower middle income,39,All cancers,2024,56432950,35867,33018,38962,20630,51908,76165
+404,0,KEN,Kenya,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,56432950,35428,32595,38507,20367,51222,75157
+417,0,KGZ,Kyrgyzstan,Lower middle income,33,Hodgkin lymphoma,2024,7186016,62,27,140,42,127,202
+417,0,KGZ,Kyrgyzstan,Lower middle income,34,Non-Hodgkin lymphoma,2024,7186016,153,75,311,104,276,421
+417,0,KGZ,Kyrgyzstan,Lower middle income,35,Multiple myeloma,2024,7186016,34,16,73,25,62,83
+417,0,KGZ,Kyrgyzstan,Lower middle income,36,Leukaemia,2024,7186016,258,164,406,177,488,776
+417,0,KGZ,Kyrgyzstan,Lower middle income,39,All cancers,2024,7186016,8902,8189,9677,5634,13867,20130
+417,0,KGZ,Kyrgyzstan,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,7186016,8660,7963,9418,5465,13426,19489
+116,0,KHM,Cambodia,Lower middle income,33,Hodgkin lymphoma,2024,17638807,48,30,76,30,80,123
+116,0,KHM,Cambodia,Lower middle income,34,Non-Hodgkin lymphoma,2024,17638807,511,373,700,291,781,1185
+116,0,KHM,Cambodia,Lower middle income,35,Multiple myeloma,2024,17638807,75,40,139,43,111,159
+116,0,KHM,Cambodia,Lower middle income,36,Leukaemia,2024,17638807,607,446,825,352,972,1530
+116,0,KHM,Cambodia,Lower middle income,39,All cancers,2024,17638807,22111,21076,23197,12483,30235,43489
+116,0,KHM,Cambodia,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,17638807,21775,20748,22853,12285,29722,42746
+410,0,KOR,"Korea, Republic of",High income,33,Hodgkin lymphoma,2024,51717594,358,239,537,331,943,1510
+410,0,KOR,"Korea, Republic of",High income,34,Non-Hodgkin lymphoma,2024,51717594,6875,6485,7288,5939,15858,24153
+410,0,KOR,"Korea, Republic of",High income,35,Multiple myeloma,2024,51717594,2200,1947,2486,1904,4905,7062
+410,0,KOR,"Korea, Republic of",High income,36,Leukaemia,2024,51717594,4159,3768,4591,3545,9461,14486
+410,0,KOR,"Korea, Republic of",High income,39,All cancers,2024,51717594,250247,247948,252567,197502,502167,755463
+410,0,KOR,"Korea, Republic of",High income,40,All cancers excl. non-melanoma skin cancer,2024,51717594,246210,243937,248505,193745,492385,741246
+414,0,KWT,Kuwait,High income,33,Hodgkin lymphoma,2024,4934510,92,56,152,81,222,346
+414,0,KWT,Kuwait,High income,34,Non-Hodgkin lymphoma,2024,4934510,197,135,287,160,428,654
+414,0,KWT,Kuwait,High income,35,Multiple myeloma,2024,4934510,76,46,125,61,157,226
+414,0,KWT,Kuwait,High income,36,Leukaemia,2024,4934510,218,154,308,180,482,739
+414,0,KWT,Kuwait,High income,39,All cancers,2024,4934510,4275,3938,4641,3378,8734,13131
+414,0,KWT,Kuwait,High income,40,All cancers excl. non-melanoma skin cancer,2024,4934510,4251,3915,4616,3354,8685,13057
+418,0,LAO,Lao People's Democratic Republic,Lower middle income,33,Hodgkin lymphoma,2024,7769823,23,12,42,18,43,66
+418,0,LAO,Lao People's Democratic Republic,Lower middle income,34,Non-Hodgkin lymphoma,2024,7769823,303,219,419,178,483,735
+418,0,LAO,Lao People's Democratic Republic,Lower middle income,35,Multiple myeloma,2024,7769823,56,29,109,33,85,121
+418,0,LAO,Lao People's Democratic Republic,Lower middle income,36,Leukaemia,2024,7769823,339,239,480,203,567,897
+418,0,LAO,Lao People's Democratic Republic,Lower middle income,39,All cancers,2024,7769823,8400,7928,8900,4857,11586,16509
+418,0,LAO,Lao People's Democratic Republic,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,7769823,8295,7826,8793,4792,11424,16275
+422,0,LBN,Lebanon,Upper middle income,33,Hodgkin lymphoma,2024,5805968,245,186,323,179,514,819
+422,0,LBN,Lebanon,Upper middle income,34,Non-Hodgkin lymphoma,2024,5805968,897,762,1055,609,1623,2477
+422,0,LBN,Lebanon,Upper middle income,35,Multiple myeloma,2024,5805968,251,182,347,174,439,632
+422,0,LBN,Lebanon,Upper middle income,36,Leukaemia,2024,5805968,512,419,626,347,931,1437
+422,0,LBN,Lebanon,Upper middle income,39,All cancers,2024,5805968,17728,17090,18389,11515,29007,42382
+422,0,LBN,Lebanon,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,5805968,17272,16644,17924,11190,28154,41153
+430,0,LBR,Liberia,Low income,33,Hodgkin lymphoma,2024,5612822,10,2,55,5,14,21
+430,0,LBR,Liberia,Low income,34,Non-Hodgkin lymphoma,2024,5612822,116,58,230,50,148,228
+430,0,LBR,Liberia,Low income,35,Multiple myeloma,2024,5612822,14,0,0,1,14,28
+430,0,LBR,Liberia,Low income,36,Leukaemia,2024,5612822,91,44,190,37,116,180
+430,0,LBR,Liberia,Low income,39,All cancers,2024,5612822,4217,3605,4932,1947,4961,7311
+430,0,LBR,Liberia,Low income,40,All cancers excl. non-melanoma skin cancer,2024,5612822,4159,3552,4870,1923,4892,7207
+434,0,LBY,Libya,Upper middle income,33,Hodgkin lymphoma,2024,7381027,135,79,230,105,292,463
+434,0,LBY,Libya,Upper middle income,34,Non-Hodgkin lymphoma,2024,7381027,337,169,671,238,639,974
+434,0,LBY,Libya,Upper middle income,35,Multiple myeloma,2024,7381027,87,38,199,63,158,222
+434,0,LBY,Libya,Upper middle income,36,Leukaemia,2024,7381027,328,173,623,230,627,976
+434,0,LBY,Libya,Upper middle income,39,All cancers,2024,7381027,8070,6976,9335,5347,13285,19366
+434,0,LBY,Libya,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,7381027,8000,6911,9260,5296,13152,19173
+662,0,LCA,Saint Lucia,Upper middle income,33,Hodgkin lymphoma,2024,179747,0,0,0,0,0,0
+662,0,LCA,Saint Lucia,Upper middle income,34,Non-Hodgkin lymphoma,2024,179747,7,2,20,4,14,20
+662,0,LCA,Saint Lucia,Upper middle income,35,Multiple myeloma,2024,179747,6,3,14,6,12,18
+662,0,LCA,Saint Lucia,Upper middle income,36,Leukaemia,2024,179747,9,4,21,8,17,25
+662,0,LCA,Saint Lucia,Upper middle income,39,All cancers,2024,179747,462,327,653,308,730,1065
+662,0,LCA,Saint Lucia,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,179747,462,326,654,308,730,1065
+144,0,LKA,Sri Lanka,Lower middle income,33,Hodgkin lymphoma,2024,23103569,270,156,467,208,598,946
+144,0,LKA,Sri Lanka,Lower middle income,34,Non-Hodgkin lymphoma,2024,23103569,1161,721,1870,852,2278,3465
+144,0,LKA,Sri Lanka,Lower middle income,35,Multiple myeloma,2024,23103569,815,452,1469,603,1554,2239
+144,0,LKA,Sri Lanka,Lower middle income,36,Leukaemia,2024,23103569,2091,1473,2969,1519,4066,6246
+144,0,LKA,Sri Lanka,Lower middle income,39,All cancers,2024,23103569,43428,40159,46963,29855,75250,110552
+144,0,LKA,Sri Lanka,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,23103569,43103,39846,46626,29605,74602,109619
+426,0,LSO,Lesotho,Lower middle income,33,Hodgkin lymphoma,2024,2337428,17,7,40,13,28,44
+426,0,LSO,Lesotho,Lower middle income,34,Non-Hodgkin lymphoma,2024,2337428,62,40,97,28,83,125
+426,0,LSO,Lesotho,Lower middle income,35,Multiple myeloma,2024,2337428,13,4,38,5,13,26
+426,0,LSO,Lesotho,Lower middle income,36,Leukaemia,2024,2337428,54,33,88,25,69,114
+426,0,LSO,Lesotho,Lower middle income,39,All cancers,2024,2337428,2136,1775,2570,1093,2715,4051
+426,0,LSO,Lesotho,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,2337428,2019,1674,2434,1029,2558,3826
+440,0,LTU,Lithuania,High income,33,Hodgkin lymphoma,2024,2859115,34,18,63,34,92,148
+440,0,LTU,Lithuania,High income,34,Non-Hodgkin lymphoma,2024,2859115,391,313,489,319,845,1291
+440,0,LTU,Lithuania,High income,35,Multiple myeloma,2024,2859115,169,119,240,138,355,514
+440,0,LTU,Lithuania,High income,36,Leukaemia,2024,2859115,500,416,601,386,1019,1545
+440,0,LTU,Lithuania,High income,39,All cancers,2024,2859115,16368,15807,16948,12565,32395,48655
+440,0,LTU,Lithuania,High income,40,All cancers excl. non-melanoma skin cancer,2024,2859115,16071,15514,16648,12301,31716,47670
+442,0,LUX,Luxembourg,High income,33,Hodgkin lymphoma,2024,673041,31,25,38,29,93,156
+442,0,LUX,Luxembourg,High income,34,Non-Hodgkin lymphoma,2024,673041,90,84,97,75,199,308
+442,0,LUX,Luxembourg,High income,35,Multiple myeloma,2024,673041,30,29,31,28,65,93
+442,0,LUX,Luxembourg,High income,36,Leukaemia,2024,673041,71,67,76,55,145,221
+442,0,LUX,Luxembourg,High income,39,All cancers,2024,673041,2777,2738,2816,2283,5919,9003
+442,0,LUX,Luxembourg,High income,40,All cancers excl. non-melanoma skin cancer,2024,673041,2731,2692,2771,2240,5809,8846
+428,0,LVA,Latvia,High income,33,Hodgkin lymphoma,2024,1871876,51,28,93,51,134,213
+428,0,LVA,Latvia,High income,34,Non-Hodgkin lymphoma,2024,1871876,266,199,356,216,574,878
+428,0,LVA,Latvia,High income,35,Multiple myeloma,2024,1871876,112,72,174,92,239,339
+428,0,LVA,Latvia,High income,36,Leukaemia,2024,1871876,290,185,454,225,595,901
+428,0,LVA,Latvia,High income,39,All cancers,2024,1871876,11317,10841,11813,8745,22584,33967
+428,0,LVA,Latvia,High income,40,All cancers excl. non-melanoma skin cancer,2024,1871876,10852,10390,11335,8335,21520,32422
+504,0,MAR,Morocco,Lower middle income,33,Hodgkin lymphoma,2024,38081177,630,366,1084,444,1272,2023
+504,0,MAR,Morocco,Lower middle income,34,Non-Hodgkin lymphoma,2024,38081177,1602,1139,2254,1059,2837,4318
+504,0,MAR,Morocco,Lower middle income,35,Multiple myeloma,2024,38081177,684,405,1154,450,1158,1668
+504,0,MAR,Morocco,Lower middle income,36,Leukaemia,2024,38081177,1064,712,1591,707,1913,2984
+504,0,MAR,Morocco,Lower middle income,39,All cancers,2024,38081177,47944,44998,51083,30751,77392,113159
+504,0,MAR,Morocco,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,38081177,47550,44614,50679,30480,76691,112146
+498,0,MDA,Republic of Moldova,Upper middle income,33,Hodgkin lymphoma,2024,3034966,68,57,81,56,146,225
+498,0,MDA,Republic of Moldova,Upper middle income,34,Non-Hodgkin lymphoma,2024,3034966,228,209,248,168,445,682
+498,0,MDA,Republic of Moldova,Upper middle income,35,Multiple myeloma,2024,3034966,52,45,59,39,98,139
+498,0,MDA,Republic of Moldova,Upper middle income,36,Leukaemia,2024,3034966,172,158,187,125,332,512
+498,0,MDA,Republic of Moldova,Upper middle income,39,All cancers,2024,3034966,11349,11240,11459,7760,19354,28151
+498,0,MDA,Republic of Moldova,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,3034966,11024,10916,11133,7513,18716,27233
+450,0,MDG,Madagascar,Low income,33,Hodgkin lymphoma,2024,31964960,144,48,429,71,204,326
+450,0,MDG,Madagascar,Low income,34,Non-Hodgkin lymphoma,2024,31964960,720,335,1546,340,914,1390
+450,0,MDG,Madagascar,Low income,35,Multiple myeloma,2024,31964960,91,21,389,41,107,152
+450,0,MDG,Madagascar,Low income,36,Leukaemia,2024,31964960,379,201,715,178,494,779
+450,0,MDG,Madagascar,Low income,39,All cancers,2024,31964960,21354,18307,24909,9295,22953,33464
+450,0,MDG,Madagascar,Low income,40,All cancers excl. non-melanoma skin cancer,2024,31964960,20897,17873,24432,9078,22376,32612
+462,0,MDV,Maldives,Upper middle income,33,Hodgkin lymphoma,2024,527804,4,2,7,4,8,16
+462,0,MDV,Maldives,Upper middle income,34,Non-Hodgkin lymphoma,2024,527804,17,13,22,16,34,51
+462,0,MDV,Maldives,Upper middle income,35,Multiple myeloma,2024,527804,10,7,14,10,20,29
+462,0,MDV,Maldives,Upper middle income,36,Leukaemia,2024,527804,25,19,32,25,51,80
+462,0,MDV,Maldives,Upper middle income,39,All cancers,2024,527804,525,500,551,415,898,1311
+462,0,MDV,Maldives,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,527804,524,499,550,414,896,1308
+484,0,MEX,Mexico,Upper middle income,33,Hodgkin lymphoma,2024,130861010,2728,2310,3222,2071,5819,9235
+484,0,MEX,Mexico,Upper middle income,34,Non-Hodgkin lymphoma,2024,130861010,6511,6068,6987,4789,12843,19585
+484,0,MEX,Mexico,Upper middle income,35,Multiple myeloma,2024,130861010,2257,2003,2543,1654,4237,6080
+484,0,MEX,Mexico,Upper middle income,36,Leukaemia,2024,130861010,8014,6386,10057,6003,16555,26049
+484,0,MEX,Mexico,Upper middle income,39,All cancers,2024,130861010,201137,195927,206486,141394,358212,524247
+484,0,MEX,Mexico,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,130861010,194661,189169,200312,136350,345119,505276
+807,0,MKD,North Macedonia,Upper middle income,33,Hodgkin lymphoma,2024,1823014,29,20,41,27,62,106
+807,0,MKD,North Macedonia,Upper middle income,34,Non-Hodgkin lymphoma,2024,1823014,101,86,118,75,196,295
+807,0,MKD,North Macedonia,Upper middle income,35,Multiple myeloma,2024,1823014,57,44,73,41,107,152
+807,0,MKD,North Macedonia,Upper middle income,36,Leukaemia,2024,1823014,142,121,167,100,270,419
+807,0,MKD,North Macedonia,Upper middle income,39,All cancers,2024,1823014,7981,7803,8163,5434,13502,19670
+807,0,MKD,North Macedonia,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,1823014,7573,7402,7748,5123,12701,18515
+466,0,MLI,Mali,Low income,33,Hodgkin lymphoma,2024,24478601,64,25,161,28,75,120
+466,0,MLI,Mali,Low income,34,Non-Hodgkin lymphoma,2024,24478601,346,205,584,139,372,575
+466,0,MLI,Mali,Low income,35,Multiple myeloma,2024,24478601,13,2,100,6,13,19
+466,0,MLI,Mali,Low income,36,Leukaemia,2024,24478601,122,64,231,52,137,223
+466,0,MLI,Mali,Low income,39,All cancers,2024,24478601,13942,12506,15543,5919,14725,21555
+466,0,MLI,Mali,Low income,40,All cancers excl. non-melanoma skin cancer,2024,24478601,13686,12262,15275,5817,14457,21164
+470,0,MLT,Malta,High income,33,Hodgkin lymphoma,2024,539613,22,13,37,22,58,89
+470,0,MLT,Malta,High income,34,Non-Hodgkin lymphoma,2024,539613,124,66,232,106,278,421
+470,0,MLT,Malta,High income,35,Multiple myeloma,2024,539613,35,21,57,30,75,106
+470,0,MLT,Malta,High income,36,Leukaemia,2024,539613,62,39,99,53,132,200
+470,0,MLT,Malta,High income,39,All cancers,2024,539613,3499,3189,3839,2908,7495,11288
+470,0,MLT,Malta,High income,40,All cancers excl. non-melanoma skin cancer,2024,539613,2770,2524,3040,2231,5708,8663
+104,0,MMR,Myanmar,Lower middle income,33,Hodgkin lymphoma,2024,54500097,131,30,577,80,231,375
+104,0,MMR,Myanmar,Lower middle income,34,Non-Hodgkin lymphoma,2024,54500097,1612,925,2808,938,2513,3813
+104,0,MMR,Myanmar,Lower middle income,35,Multiple myeloma,2024,54500097,157,32,772,88,227,329
+104,0,MMR,Myanmar,Lower middle income,36,Leukaemia,2024,54500097,2136,1000,4562,1253,3435,5377
+104,0,MMR,Myanmar,Lower middle income,39,All cancers,2024,54500097,74903,64855,86508,42501,100788,143494
+104,0,MMR,Myanmar,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,54500097,73898,63921,85432,41897,99225,141237
+499,0,MNE,Montenegro,Upper middle income,33,Hodgkin lymphoma,2024,638482,19,15,25,18,45,75
+499,0,MNE,Montenegro,Upper middle income,34,Non-Hodgkin lymphoma,2024,638482,83,71,97,66,174,267
+499,0,MNE,Montenegro,Upper middle income,35,Multiple myeloma,2024,638482,32,25,41,28,65,94
+499,0,MNE,Montenegro,Upper middle income,36,Leukaemia,2024,638482,64,55,75,52,127,198
+499,0,MNE,Montenegro,Upper middle income,39,All cancers,2024,638482,3328,3254,3404,2537,6425,9662
+499,0,MNE,Montenegro,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,638482,3007,2939,3076,2265,5725,8649
+496,0,MNG,Mongolia,Lower middle income,33,Hodgkin lymphoma,2024,3475544,40,17,93,35,82,137
+496,0,MNG,Mongolia,Lower middle income,34,Non-Hodgkin lymphoma,2024,3475544,81,47,139,55,155,234
+496,0,MNG,Mongolia,Lower middle income,35,Multiple myeloma,2024,3475544,13,6,30,12,26,35
+496,0,MNG,Mongolia,Lower middle income,36,Leukaemia,2024,3475544,148,77,285,108,297,461
+496,0,MNG,Mongolia,Lower middle income,39,All cancers,2024,3475544,7240,6738,7779,4378,9877,13692
+496,0,MNG,Mongolia,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,3475544,7156,6660,7689,4313,9712,13454
+508,0,MOZ,Mozambique,Low income,33,Hodgkin lymphoma,2024,34631771,159,60,423,73,215,348
+508,0,MOZ,Mozambique,Low income,34,Non-Hodgkin lymphoma,2024,34631771,982,495,1949,440,1181,1786
+508,0,MOZ,Mozambique,Low income,35,Multiple myeloma,2024,34631771,73,20,268,34,78,108
+508,0,MOZ,Mozambique,Low income,36,Leukaemia,2024,34631771,458,269,780,208,582,933
+508,0,MOZ,Mozambique,Low income,39,All cancers,2024,34631771,25058,21826,28769,11785,29640,43688
+508,0,MOZ,Mozambique,Low income,40,All cancers excl. non-melanoma skin cancer,2024,34631771,24401,21209,28073,11484,28845,42508
+478,0,MRT,Mauritania,Lower middle income,33,Hodgkin lymphoma,2024,5169399,12,1,114,9,17,26
+478,0,MRT,Mauritania,Lower middle income,34,Non-Hodgkin lymphoma,2024,5169399,81,31,213,44,113,175
+478,0,MRT,Mauritania,Lower middle income,35,Multiple myeloma,2024,5169399,9,0,0,7,10,18
+478,0,MRT,Mauritania,Lower middle income,36,Leukaemia,2024,5169399,79,37,169,45,113,177
+478,0,MRT,Mauritania,Lower middle income,39,All cancers,2024,5169399,3605,2930,4435,1942,4642,6759
+478,0,MRT,Mauritania,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,5169399,3541,2875,4361,1903,4555,6630
+474,0,MTQ,"France, Martinique",,33,Hodgkin lymphoma,2024,343199,0,0,0,0,0,0
+474,0,MTQ,"France, Martinique",,34,Non-Hodgkin lymphoma,2024,343199,31,22,44,25,64,97
+474,0,MTQ,"France, Martinique",,35,Multiple myeloma,2024,343199,53,30,94,39,105,152
+474,0,MTQ,"France, Martinique",,36,Leukaemia,2024,343199,64,37,110,50,125,189
+474,0,MTQ,"France, Martinique",,39,All cancers,2024,343199,2152,1940,2387,1710,4411,6718
+474,0,MTQ,"France, Martinique",,40,All cancers excl. non-melanoma skin cancer,2024,343199,2062,1855,2292,1633,4215,6433
+480,0,MUS,Mauritius,Upper middle income,33,Hodgkin lymphoma,2024,1271173,19,11,33,19,48,76
+480,0,MUS,Mauritius,Upper middle income,34,Non-Hodgkin lymphoma,2024,1271173,71,42,120,56,142,221
+480,0,MUS,Mauritius,Upper middle income,35,Multiple myeloma,2024,1271173,45,27,76,35,90,123
+480,0,MUS,Mauritius,Upper middle income,36,Leukaemia,2024,1271173,79,49,127,64,152,234
+480,0,MUS,Mauritius,Upper middle income,39,All cancers,2024,1271173,2976,2748,3223,2159,5340,7844
+480,0,MUS,Mauritius,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,1271173,2933,2707,3178,2122,5253,7717
+454,0,MWI,Malawi,Low income,33,Hodgkin lymphoma,2024,21655289,158,68,365,78,208,328
+454,0,MWI,Malawi,Low income,34,Non-Hodgkin lymphoma,2024,21655289,1252,726,2160,627,1715,2688
+454,0,MWI,Malawi,Low income,35,Multiple myeloma,2024,21655289,22,3,173,11,26,36
+454,0,MWI,Malawi,Low income,36,Leukaemia,2024,21655289,152,68,338,75,208,329
+454,0,MWI,Malawi,Low income,39,All cancers,2024,21655289,23246,20119,26859,11859,30168,44968
+454,0,MWI,Malawi,Low income,40,All cancers excl. non-melanoma skin cancer,2024,21655289,22836,19742,26414,11659,29646,44206
+458,0,MYS,Malaysia,Upper middle income,33,Hodgkin lymphoma,2024,35557677,218,110,434,180,507,800
+458,0,MYS,Malaysia,Upper middle income,34,Non-Hodgkin lymphoma,2024,35557677,1989,1145,3456,1524,4086,6213
+458,0,MYS,Malaysia,Upper middle income,35,Multiple myeloma,2024,35557677,296,164,535,227,584,840
+458,0,MYS,Malaysia,Upper middle income,36,Leukaemia,2024,35557677,1847,1054,3236,1436,3945,6191
+458,0,MYS,Malaysia,Upper middle income,39,All cancers,2024,35557677,54586,49112,60670,39109,99777,148153
+458,0,MYS,Malaysia,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,35557677,53995,48551,60049,38635,98554,146386
+516,0,NAM,Namibia,Upper middle income,33,Hodgkin lymphoma,2024,3030136,12,6,25,12,22,34
+516,0,NAM,Namibia,Upper middle income,34,Non-Hodgkin lymphoma,2024,3030136,167,110,253,97,266,398
+516,0,NAM,Namibia,Upper middle income,35,Multiple myeloma,2024,3030136,24,14,41,16,34,50
+516,0,NAM,Namibia,Upper middle income,36,Leukaemia,2024,3030136,76,41,141,45,120,190
+516,0,NAM,Namibia,Upper middle income,39,All cancers,2024,3030136,4205,3871,4568,2480,6208,9089
+516,0,NAM,Namibia,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,3030136,3957,3632,4311,2331,5820,8527
+540,0,NCL,New Caledonia,High income,33,Hodgkin lymphoma,2024,292644,3,1,7,3,8,12
+540,0,NCL,New Caledonia,High income,34,Non-Hodgkin lymphoma,2024,292644,33,20,55,30,67,104
+540,0,NCL,New Caledonia,High income,35,Multiple myeloma,2024,292644,16,8,32,16,32,48
+540,0,NCL,New Caledonia,High income,36,Leukaemia,2024,292644,32,19,55,30,66,101
+540,0,NCL,New Caledonia,High income,39,All cancers,2024,292644,1139,985,1317,897,2156,3265
+540,0,NCL,New Caledonia,High income,40,All cancers excl. non-melanoma skin cancer,2024,292644,1137,983,1315,895,2152,3259
+562,0,NER,Niger,Low income,33,Hodgkin lymphoma,2024,27032419,47,6,355,19,53,83
+562,0,NER,Niger,Low income,34,Non-Hodgkin lymphoma,2024,27032419,332,182,605,125,341,521
+562,0,NER,Niger,Low income,35,Multiple myeloma,2024,27032419,23,0,0,9,22,32
+562,0,NER,Niger,Low income,36,Leukaemia,2024,27032419,279,143,546,105,288,450
+562,0,NER,Niger,Low income,39,All cancers,2024,27032419,16234,14975,17599,6908,16678,23823
+562,0,NER,Niger,Low income,40,All cancers excl. non-melanoma skin cancer,2024,27032419,15572,14333,16918,6651,16008,22847
+566,0,NGA,Nigeria,Lower middle income,33,Hodgkin lymphoma,2024,232679482,1177,624,2221,639,1754,2724
+566,0,NGA,Nigeria,Lower middle income,34,Non-Hodgkin lymphoma,2024,232679482,2998,2072,4337,1577,4249,6491
+566,0,NGA,Nigeria,Lower middle income,35,Multiple myeloma,2024,232679482,1031,528,2013,532,1368,1967
+566,0,NGA,Nigeria,Lower middle income,36,Leukaemia,2024,232679482,1987,1288,3065,1036,2798,4296
+566,0,NGA,Nigeria,Lower middle income,39,All cancers,2024,232679482,152261,144620,160305,79789,201646,292934
+566,0,NGA,Nigeria,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,232679482,149084,141513,157060,78078,197126,286316
+558,0,NIC,Nicaragua,Lower middle income,33,Hodgkin lymphoma,2024,6916144,120,66,218,80,225,360
+558,0,NIC,Nicaragua,Lower middle income,34,Non-Hodgkin lymphoma,2024,6916144,351,205,600,223,600,908
+558,0,NIC,Nicaragua,Lower middle income,35,Multiple myeloma,2024,6916144,72,38,137,49,116,165
+558,0,NIC,Nicaragua,Lower middle income,36,Leukaemia,2024,6916144,482,313,742,311,857,1354
+558,0,NIC,Nicaragua,Lower middle income,39,All cancers,2024,6916144,8919,8251,9641,5500,13804,20303
+558,0,NIC,Nicaragua,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,6916144,8606,7958,9307,5289,13259,19511
+528,0,NLD,The Netherlands,High income,33,Hodgkin lymphoma,2024,18228747,462,378,565,440,1275,2051
+528,0,NLD,The Netherlands,High income,34,Non-Hodgkin lymphoma,2024,18228747,4336,4032,4663,3746,9972,15204
+528,0,NLD,The Netherlands,High income,35,Multiple myeloma,2024,18228747,1489,1321,1678,1301,3352,4819
+528,0,NLD,The Netherlands,High income,36,Leukaemia,2024,18228747,2901,2475,3401,2454,6479,9841
+528,0,NLD,The Netherlands,High income,39,All cancers,2024,18228747,131204,129515,132915,110395,287492,431217
+528,0,NLD,The Netherlands,High income,40,All cancers excl. non-melanoma skin cancer,2024,18228747,112827,111295,114380,92977,242321,365896
+578,0,NOR,Norway,High income,33,Hodgkin lymphoma,2024,5576665,153,107,218,148,422,675
+578,0,NOR,Norway,High income,34,Non-Hodgkin lymphoma,2024,5576665,1231,1084,1397,1082,2889,4405
+578,0,NOR,Norway,High income,35,Multiple myeloma,2024,5576665,614,511,737,545,1401,2011
+578,0,NOR,Norway,High income,36,Leukaemia,2024,5576665,862,720,1032,743,1961,2990
+578,0,NOR,Norway,High income,39,All cancers,2024,5576665,39345,38462,40249,34182,90212,136701
+578,0,NOR,Norway,High income,40,All cancers excl. non-melanoma skin cancer,2024,5576665,35987,35144,36850,30923,81741,124426
+524,0,NPL,Nepal,Lower middle income,33,Hodgkin lymphoma,2024,29651059,56,21,152,34,94,145
+524,0,NPL,Nepal,Lower middle income,34,Non-Hodgkin lymphoma,2024,29651059,402,218,743,228,620,949
+524,0,NPL,Nepal,Lower middle income,35,Multiple myeloma,2024,29651059,169,90,319,98,248,361
+524,0,NPL,Nepal,Lower middle income,36,Leukaemia,2024,29651059,601,309,1170,355,978,1556
+524,0,NPL,Nepal,Lower middle income,39,All cancers,2024,29651059,24499,21987,27298,13900,32837,46747
+524,0,NPL,Nepal,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,29651059,24254,21755,27040,13755,32462,46206
+554,0,NZL,New Zealand,High income,33,Hodgkin lymphoma,2024,5213949,116,75,179,111,307,492
+554,0,NZL,New Zealand,High income,34,Non-Hodgkin lymphoma,2024,5213949,1142,988,1320,978,2604,3974
+554,0,NZL,New Zealand,High income,35,Multiple myeloma,2024,5213949,503,403,628,436,1118,1605
+554,0,NZL,New Zealand,High income,36,Leukaemia,2024,5213949,849,653,1104,713,1879,2859
+554,0,NZL,New Zealand,High income,39,All cancers,2024,5213949,28738,27929,29570,23874,62630,94760
+554,0,NZL,New Zealand,High income,40,All cancers excl. non-melanoma skin cancer,2024,5213949,28500,27696,29328,23647,62052,93923
+512,0,OMN,Oman,High income,33,Hodgkin lymphoma,2024,5281544,128,77,212,109,305,489
+512,0,OMN,Oman,High income,34,Non-Hodgkin lymphoma,2024,5281544,278,182,425,221,589,892
+512,0,OMN,Oman,High income,35,Multiple myeloma,2024,5281544,43,23,79,37,84,123
+512,0,OMN,Oman,High income,36,Leukaemia,2024,5281544,210,132,334,168,461,721
+512,0,OMN,Oman,High income,39,All cancers,2024,5281544,4076,3662,4537,3133,7958,11794
+512,0,OMN,Oman,High income,40,All cancers excl. non-melanoma skin cancer,2024,5281544,4028,3616,4487,3089,7858,11642
+586,0,PAK,Pakistan,Lower middle income,33,Hodgkin lymphoma,2024,251269168,2587,2034,3290,1325,3640,5658
+586,0,PAK,Pakistan,Lower middle income,34,Non-Hodgkin lymphoma,2024,251269168,10066,8860,11437,5173,13876,21118
+586,0,PAK,Pakistan,Lower middle income,35,Multiple myeloma,2024,251269168,1080,731,1596,552,1414,2036
+586,0,PAK,Pakistan,Lower middle income,36,Leukaemia,2024,251269168,5736,4927,6678,3050,8422,13210
+586,0,PAK,Pakistan,Lower middle income,39,All cancers,2024,251269168,190308,185133,195627,97035,243295,354134
+586,0,PAK,Pakistan,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,251269168,186233,181116,191494,94864,237692,346037
+591,0,PAN,Panama,Upper middle income,33,Hodgkin lymphoma,2024,4515581,82,37,182,68,197,314
+591,0,PAN,Panama,Upper middle income,34,Non-Hodgkin lymphoma,2024,4515581,250,149,420,187,509,778
+591,0,PAN,Panama,Upper middle income,35,Multiple myeloma,2024,4515581,104,55,197,78,202,287
+591,0,PAN,Panama,Upper middle income,36,Leukaemia,2024,4515581,296,198,443,221,601,928
+591,0,PAN,Panama,Upper middle income,39,All cancers,2024,4515581,9417,8633,10273,6994,18584,28553
+591,0,PAN,Panama,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,4515581,9135,8371,9969,6763,17984,27679
+604,0,PER,Peru,Upper middle income,33,Hodgkin lymphoma,2024,34217853,514,279,948,392,1107,1784
+604,0,PER,Peru,Upper middle income,34,Non-Hodgkin lymphoma,2024,34217853,3972,3362,4692,2812,7511,11446
+604,0,PER,Peru,Upper middle income,35,Multiple myeloma,2024,34217853,994,676,1461,702,1803,2592
+604,0,PER,Peru,Upper middle income,36,Leukaemia,2024,34217853,2856,2279,3579,2066,5664,8883
+604,0,PER,Peru,Upper middle income,39,All cancers,2024,34217853,77485,74514,80575,52126,131450,193039
+604,0,PER,Peru,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,34217853,74073,71180,77084,49531,124716,183297
+608,0,PHL,Philippines,Lower middle income,33,Hodgkin lymphoma,2024,115843673,582,342,991,420,1207,1943
+608,0,PHL,Philippines,Lower middle income,34,Non-Hodgkin lymphoma,2024,115843673,3574,3202,3989,2419,6497,9908
+608,0,PHL,Philippines,Lower middle income,35,Multiple myeloma,2024,115843673,752,448,1263,507,1310,1888
+608,0,PHL,Philippines,Lower middle income,36,Leukaemia,2024,115843673,4893,4517,5300,3353,9289,14692
+608,0,PHL,Philippines,Lower middle income,39,All cancers,2024,115843673,149852,144500,155402,95897,241146,352713
+608,0,PHL,Philippines,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,115843673,149050,143711,154587,95336,239695,350611
+598,0,PNG,Papua New Guinea,Lower middle income,33,Hodgkin lymphoma,2024,10576506,138,52,368,82,218,336
+598,0,PNG,Papua New Guinea,Lower middle income,34,Non-Hodgkin lymphoma,2024,10576506,244,118,505,132,350,534
+598,0,PNG,Papua New Guinea,Lower middle income,35,Multiple myeloma,2024,10576506,0,0,0,0,0,0
+598,0,PNG,Papua New Guinea,Lower middle income,36,Leukaemia,2024,10576506,526,307,902,284,771,1199
+598,0,PNG,Papua New Guinea,Lower middle income,39,All cancers,2024,10576506,13908,11557,16737,7496,18557,27096
+598,0,PNG,Papua New Guinea,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,10576506,13398,11123,16139,7213,17803,25989
+616,0,POL,Poland,High income,33,Hodgkin lymphoma,2024,38539205,815,656,1013,725,2099,3385
+616,0,POL,Poland,High income,34,Non-Hodgkin lymphoma,2024,38539205,4145,3881,4427,3384,9041,13785
+616,0,POL,Poland,High income,35,Multiple myeloma,2024,38539205,2399,2187,2632,1967,5065,7286
+616,0,POL,Poland,High income,36,Leukaemia,2024,38539205,5038,4727,5370,3947,10465,15946
+616,0,POL,Poland,High income,39,All cancers,2024,38539205,202797,200771,204843,155283,400885,601542
+616,0,POL,Poland,High income,40,All cancers excl. non-melanoma skin cancer,2024,38539205,196176,194193,198179,149449,385746,579613
+630,0,PRI,Puerto Rico,High income,33,Hodgkin lymphoma,2024,3242208,94,61,146,85,231,373
+630,0,PRI,Puerto Rico,High income,34,Non-Hodgkin lymphoma,2024,3242208,734,543,992,583,1548,2366
+630,0,PRI,Puerto Rico,High income,35,Multiple myeloma,2024,3242208,323,249,419,258,666,958
+630,0,PRI,Puerto Rico,High income,36,Leukaemia,2024,3242208,541,377,777,412,1092,1659
+630,0,PRI,Puerto Rico,High income,39,All cancers,2024,3242208,16568,15992,17164,12980,34170,51940
+630,0,PRI,Puerto Rico,High income,40,All cancers excl. non-melanoma skin cancer,2024,3242208,16499,15925,17094,12917,34020,51716
+408,0,PRK,"Korea, Democratic People's Republic of",Low income,33,Hodgkin lymphoma,2024,26498826,76,38,152,46,129,204
+408,0,PRK,"Korea, Democratic People's Republic of",Low income,34,Non-Hodgkin lymphoma,2024,26498826,541,302,970,306,818,1242
+408,0,PRK,"Korea, Democratic People's Republic of",Low income,35,Multiple myeloma,2024,26498826,189,122,292,108,276,391
+408,0,PRK,"Korea, Democratic People's Republic of",Low income,36,Leukaemia,2024,26498826,1423,990,2045,798,2153,3321
+408,0,PRK,"Korea, Democratic People's Republic of",Low income,39,All cancers,2024,26498826,70520,67132,74079,38922,89965,126490
+408,0,PRK,"Korea, Democratic People's Republic of",Low income,40,All cancers excl. non-melanoma skin cancer,2024,26498826,70153,66775,73702,38706,89401,125676
+620,0,PRT,Portugal,High income,33,Hodgkin lymphoma,2024,10425297,346,240,499,300,857,1375
+620,0,PRT,Portugal,High income,34,Non-Hodgkin lymphoma,2024,10425297,2834,2240,3585,2265,6042,9220
+620,0,PRT,Portugal,High income,35,Multiple myeloma,2024,10425297,912,670,1242,729,1871,2689
+620,0,PRT,Portugal,High income,36,Leukaemia,2024,10425297,1482,1153,1904,1131,2986,4553
+620,0,PRT,Portugal,High income,39,All cancers,2024,10425297,69439,67042,71921,52963,137161,206156
+620,0,PRT,Portugal,High income,40,All cancers excl. non-melanoma skin cancer,2024,10425297,66705,64397,69096,50565,130911,197078
+600,0,PRY,Paraguay,Upper middle income,33,Hodgkin lymphoma,2024,6929158,108,61,193,76,225,356
+600,0,PRY,Paraguay,Upper middle income,34,Non-Hodgkin lymphoma,2024,6929158,360,212,611,247,658,1004
+600,0,PRY,Paraguay,Upper middle income,35,Multiple myeloma,2024,6929158,87,45,170,61,151,219
+600,0,PRY,Paraguay,Upper middle income,36,Leukaemia,2024,6929158,344,203,584,234,635,992
+600,0,PRY,Paraguay,Upper middle income,39,All cancers,2024,6929158,13064,12184,14007,8621,21930,32342
+600,0,PRY,Paraguay,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,6929158,12311,11476,13207,8070,20484,30227
+275,0,PSE,Gaza Strip and West Bank,Lower middle income,33,Hodgkin lymphoma,2024,5495447,170,84,346,120,352,548
+275,0,PSE,Gaza Strip and West Bank,Lower middle income,34,Non-Hodgkin lymphoma,2024,5495447,396,258,607,272,724,1097
+275,0,PSE,Gaza Strip and West Bank,Lower middle income,35,Multiple myeloma,2024,5495447,128,60,273,86,221,319
+275,0,PSE,Gaza Strip and West Bank,Lower middle income,36,Leukaemia,2024,5495447,297,178,497,204,558,875
+275,0,PSE,Gaza Strip and West Bank,Lower middle income,39,All cancers,2024,5495447,7437,6725,8224,4878,12276,17939
+275,0,PSE,Gaza Strip and West Bank,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,5495447,7414,6703,8200,4861,12232,17879
+258,0,PYF,French Polynesia,High income,33,Hodgkin lymphoma,2024,281811,0,0,0,0,0,0
+258,0,PYF,French Polynesia,High income,34,Non-Hodgkin lymphoma,2024,281811,27,14,52,19,52,80
+258,0,PYF,French Polynesia,High income,35,Multiple myeloma,2024,281811,11,5,24,9,22,31
+258,0,PYF,French Polynesia,High income,36,Leukaemia,2024,281811,12,6,26,9,24,35
+258,0,PYF,French Polynesia,High income,39,All cancers,2024,281811,983,810,1193,724,1688,2428
+258,0,PYF,French Polynesia,High income,40,All cancers excl. non-melanoma skin cancer,2024,281811,983,810,1193,724,1688,2428
+634,0,QAT,Qatar,High income,33,Hodgkin lymphoma,2024,3048428,167,83,337,154,455,750
+634,0,QAT,Qatar,High income,34,Non-Hodgkin lymphoma,2024,3048428,189,103,346,163,427,648
+634,0,QAT,Qatar,High income,35,Multiple myeloma,2024,3048428,29,7,112,24,56,75
+634,0,QAT,Qatar,High income,36,Leukaemia,2024,3048428,151,86,267,134,352,544
+634,0,QAT,Qatar,High income,39,All cancers,2024,3048428,3326,2540,4355,2714,7004,10438
+634,0,QAT,Qatar,High income,40,All cancers excl. non-melanoma skin cancer,2024,3048428,3303,2521,4328,2694,6953,10364
+638,0,REU,"France, La Réunion",,33,Hodgkin lymphoma,2024,878594,22,13,37,22,55,84
+638,0,REU,"France, La Réunion",,34,Non-Hodgkin lymphoma,2024,878594,78,48,128,61,155,239
+638,0,REU,"France, La Réunion",,35,Multiple myeloma,2024,878594,61,34,108,49,121,178
+638,0,REU,"France, La Réunion",,36,Leukaemia,2024,878594,90,57,142,71,177,274
+638,0,REU,"France, La Réunion",,39,All cancers,2024,878594,3337,3088,3606,2483,6234,9356
+638,0,REU,"France, La Réunion",,40,All cancers excl. non-melanoma skin cancer,2024,878594,3336,3087,3605,2482,6232,9353
+642,0,ROU,Romania,Upper middle income,33,Hodgkin lymphoma,2024,19015093,248,197,312,209,587,937
+642,0,ROU,Romania,Upper middle income,34,Non-Hodgkin lymphoma,2024,19015093,1623,1462,1801,1267,3394,5170
+642,0,ROU,Romania,Upper middle income,35,Multiple myeloma,2024,19015093,841,709,997,653,1682,2421
+642,0,ROU,Romania,Upper middle income,36,Leukaemia,2024,19015093,1912,1722,2124,1427,3781,5759
+642,0,ROU,Romania,Upper middle income,39,All cancers,2024,19015093,98829,97318,100364,71509,182838,272862
+642,0,ROU,Romania,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,19015093,95376,93883,96892,68670,175519,262306
+643,0,RUS,Russian Federation,Upper middle income,33,Hodgkin lymphoma,2024,144820428,2813,2144,3691,2342,6770,10976
+643,0,RUS,Russian Federation,Upper middle income,34,Non-Hodgkin lymphoma,2024,144820428,10551,8325,13372,8161,21886,33369
+643,0,RUS,Russian Federation,Upper middle income,35,Multiple myeloma,2024,144820428,4401,3007,6440,3434,8852,12757
+643,0,RUS,Russian Federation,Upper middle income,36,Leukaemia,2024,144820428,13555,11027,16663,10263,27333,41725
+643,0,RUS,Russian Federation,Upper middle income,39,All cancers,2024,144820428,633830,621706,646191,457657,1168990,1741099
+643,0,RUS,Russian Federation,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,144820428,612444,600639,624481,440239,1124227,1676695
+646,0,RWA,Rwanda,Low income,33,Hodgkin lymphoma,2024,14256572,81,41,160,44,129,202
+646,0,RWA,Rwanda,Low income,34,Non-Hodgkin lymphoma,2024,14256572,396,284,553,211,558,854
+646,0,RWA,Rwanda,Low income,35,Multiple myeloma,2024,14256572,142,78,257,74,188,271
+646,0,RWA,Rwanda,Low income,36,Leukaemia,2024,14256572,602,340,1067,315,874,1360
+646,0,RWA,Rwanda,Low income,39,All cancers,2024,14256572,12440,10779,14356,6615,16476,23979
+646,0,RWA,Rwanda,Low income,40,All cancers excl. non-melanoma skin cancer,2024,14256572,12279,10628,14186,6526,16251,23655
+682,0,SAU,Saudi Arabia,High income,33,Hodgkin lymphoma,2024,33962761,758,650,884,677,1976,3193
+682,0,SAU,Saudi Arabia,High income,34,Non-Hodgkin lymphoma,2024,33962761,1315,1183,1462,1104,2958,4490
+682,0,SAU,Saudi Arabia,High income,35,Multiple myeloma,2024,33962761,262,207,331,215,547,780
+682,0,SAU,Saudi Arabia,High income,36,Leukaemia,2024,33962761,1098,976,1235,928,2524,3914
+682,0,SAU,Saudi Arabia,High income,39,All cancers,2024,33962761,24624,24049,25212,19860,51530,76672
+682,0,SAU,Saudi Arabia,High income,40,All cancers excl. non-melanoma skin cancer,2024,33962761,24017,23448,24599,19339,50178,74709
+729,0,SDN,Sudan,Low income,33,Hodgkin lymphoma,2024,50448966,609,277,1339,319,868,1344
+729,0,SDN,Sudan,Low income,34,Non-Hodgkin lymphoma,2024,50448966,2728,1805,4123,1349,3616,5496
+729,0,SDN,Sudan,Low income,35,Multiple myeloma,2024,50448966,245,59,1012,121,302,430
+729,0,SDN,Sudan,Low income,36,Leukaemia,2024,50448966,2501,1726,3624,1226,3278,5005
+729,0,SDN,Sudan,Low income,39,All cancers,2024,50448966,41022,37137,45313,20399,50633,73087
+729,0,SDN,Sudan,Low income,40,All cancers excl. non-melanoma skin cancer,2024,50448966,40550,36688,44818,20160,49998,72172
+686,0,SEN,Senegal,Lower middle income,33,Hodgkin lymphoma,2024,18501987,33,0,0,22,49,74
+686,0,SEN,Senegal,Lower middle income,34,Non-Hodgkin lymphoma,2024,18501987,289,133,630,143,390,599
+686,0,SEN,Senegal,Lower middle income,35,Multiple myeloma,2024,18501987,8,0,0,4,8,15
+686,0,SEN,Senegal,Lower middle income,36,Leukaemia,2024,18501987,326,155,688,163,446,704
+686,0,SEN,Senegal,Lower middle income,39,All cancers,2024,18501987,14358,12276,16793,7298,17792,25818
+686,0,SEN,Senegal,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,18501987,14204,12131,16631,7215,17590,25520
+702,0,SGP,Singapore,High income,33,Hodgkin lymphoma,2024,5832390,10,5,18,10,29,42
+702,0,SGP,Singapore,High income,34,Non-Hodgkin lymphoma,2024,5832390,767,618,952,671,1791,2733
+702,0,SGP,Singapore,High income,35,Multiple myeloma,2024,5832390,170,107,269,150,383,550
+702,0,SGP,Singapore,High income,36,Leukaemia,2024,5832390,371,274,502,322,855,1305
+702,0,SGP,Singapore,High income,39,All cancers,2024,5832390,19290,18505,20108,15790,40812,61222
+702,0,SGP,Singapore,High income,40,All cancers excl. non-melanoma skin cancer,2024,5832390,18765,17995,19568,15292,39533,59377
+90,0,SLB,Solomon Islands,Lower middle income,33,Hodgkin lymphoma,2024,819202,7,5,11,5,12,20
+90,0,SLB,Solomon Islands,Lower middle income,34,Non-Hodgkin lymphoma,2024,819202,33,27,40,20,51,75
+90,0,SLB,Solomon Islands,Lower middle income,35,Multiple myeloma,2024,819202,4,3,5,2,6,8
+90,0,SLB,Solomon Islands,Lower middle income,36,Leukaemia,2024,819202,45,36,56,27,68,107
+90,0,SLB,Solomon Islands,Lower middle income,39,All cancers,2024,819202,871,841,902,485,1176,1711
+90,0,SLB,Solomon Islands,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,819202,871,841,902,485,1176,1711
+694,0,SLE,Sierra Leone,Low income,33,Hodgkin lymphoma,2024,8642026,23,2,218,5,28,47
+694,0,SLE,Sierra Leone,Low income,34,Non-Hodgkin lymphoma,2024,8642026,144,55,378,64,175,265
+694,0,SLE,Sierra Leone,Low income,35,Multiple myeloma,2024,8642026,16,0,0,2,16,29
+694,0,SLE,Sierra Leone,Low income,36,Leukaemia,2024,8642026,141,66,302,63,170,262
+694,0,SLE,Sierra Leone,Low income,39,All cancers,2024,8642026,6357,5167,7821,2825,7107,10288
+694,0,SLE,Sierra Leone,Low income,40,All cancers excl. non-melanoma skin cancer,2024,8642026,6238,5065,7683,2772,6967,10085
+222,0,SLV,El Salvador,Lower middle income,33,Hodgkin lymphoma,2024,6338196,71,35,143,47,126,204
+222,0,SLV,El Salvador,Lower middle income,34,Non-Hodgkin lymphoma,2024,6338196,214,120,382,135,370,561
+222,0,SLV,El Salvador,Lower middle income,35,Multiple myeloma,2024,6338196,66,33,131,43,108,154
+222,0,SLV,El Salvador,Lower middle income,36,Leukaemia,2024,6338196,413,295,579,259,700,1082
+222,0,SLV,El Salvador,Lower middle income,39,All cancers,2024,6338196,9539,8805,10334,5530,13693,19995
+222,0,SLV,El Salvador,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,6338196,9286,8568,10064,5358,13249,19349
+706,0,SOM,Somalia,Low income,33,Hodgkin lymphoma,2024,19009155,59,15,230,19,56,90
+706,0,SOM,Somalia,Low income,34,Non-Hodgkin lymphoma,2024,19009155,263,131,526,97,262,391
+706,0,SOM,Somalia,Low income,35,Multiple myeloma,2024,19009155,127,40,402,45,118,167
+706,0,SOM,Somalia,Low income,36,Leukaemia,2024,19009155,417,225,774,156,439,701
+706,0,SOM,Somalia,Low income,39,All cancers,2024,19009155,9983,8948,11138,3951,9877,14392
+706,0,SOM,Somalia,Low income,40,All cancers excl. non-melanoma skin cancer,2024,19009155,9765,8735,10916,3867,9664,14082
+688,0,SRB,Serbia,Upper middle income,33,Hodgkin lymphoma,2024,6736222,151,106,215,120,359,580
+688,0,SRB,Serbia,Upper middle income,34,Non-Hodgkin lymphoma,2024,6736222,781,698,873,590,1578,2413
+688,0,SRB,Serbia,Upper middle income,35,Multiple myeloma,2024,6736222,338,263,435,259,659,948
+688,0,SRB,Serbia,Upper middle income,36,Leukaemia,2024,6736222,736,650,833,537,1424,2173
+688,0,SRB,Serbia,Upper middle income,39,All cancers,2024,6736222,37741,36900,38601,26746,68376,102090
+688,0,SRB,Serbia,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,6736222,36109,35296,36941,25420,64961,97099
+728,0,SSD,South Sudan,Low income,33,Hodgkin lymphoma,2024,11943413,61,6,626,23,63,103
+728,0,SSD,South Sudan,Low income,34,Non-Hodgkin lymphoma,2024,11943413,272,88,843,103,265,405
+728,0,SSD,South Sudan,Low income,35,Multiple myeloma,2024,11943413,92,22,392,32,89,121
+728,0,SSD,South Sudan,Low income,36,Leukaemia,2024,11943413,338,161,712,123,336,525
+728,0,SSD,South Sudan,Low income,39,All cancers,2024,11943413,8124,6845,9642,3187,8016,11645
+728,0,SSD,South Sudan,Low income,40,All cancers excl. non-melanoma skin cancer,2024,11943413,7993,6729,9494,3139,7886,11458
+678,0,STP,Sao Tome and Principe,Lower middle income,33,Hodgkin lymphoma,2024,235541,0,0,0,0,0,0
+678,0,STP,Sao Tome and Principe,Lower middle income,34,Non-Hodgkin lymphoma,2024,235541,0,0,0,0,0,0
+678,0,STP,Sao Tome and Principe,Lower middle income,35,Multiple myeloma,2024,235541,0,0,0,0,0,0
+678,0,STP,Sao Tome and Principe,Lower middle income,36,Leukaemia,2024,235541,2,1,4,2,2,2
+678,0,STP,Sao Tome and Principe,Lower middle income,39,All cancers,2024,235541,84,66,107,67,121,172
+678,0,STP,Sao Tome and Principe,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,235541,84,66,107,67,121,172
+740,0,SUR,Suriname,Upper middle income,33,Hodgkin lymphoma,2024,634436,0,0,0,0,0,0
+740,0,SUR,Suriname,Upper middle income,34,Non-Hodgkin lymphoma,2024,634436,32,14,73,25,62,87
+740,0,SUR,Suriname,Upper middle income,35,Multiple myeloma,2024,634436,17,7,41,14,30,38
+740,0,SUR,Suriname,Upper middle income,36,Leukaemia,2024,634436,29,13,66,25,54,80
+740,0,SUR,Suriname,Upper middle income,39,All cancers,2024,634436,1223,962,1554,776,1886,2729
+740,0,SUR,Suriname,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,634436,1223,962,1555,776,1886,2729
+703,0,SVK,Slovakia,High income,33,Hodgkin lymphoma,2024,5506763,166,106,260,143,414,661
+703,0,SVK,Slovakia,High income,34,Non-Hodgkin lymphoma,2024,5506763,676,535,855,537,1428,2182
+703,0,SVK,Slovakia,High income,35,Multiple myeloma,2024,5506763,378,313,456,303,775,1120
+703,0,SVK,Slovakia,High income,36,Leukaemia,2024,5506763,756,608,940,575,1506,2285
+703,0,SVK,Slovakia,High income,39,All cancers,2024,5506763,31384,30302,32505,23940,62013,93185
+703,0,SVK,Slovakia,High income,40,All cancers excl. non-melanoma skin cancer,2024,5506763,29518,28487,30587,22340,57879,87204
+705,0,SVN,Slovenia,High income,33,Hodgkin lymphoma,2024,2118702,54,30,96,54,145,234
+705,0,SVN,Slovenia,High income,34,Non-Hodgkin lymphoma,2024,2118702,468,350,626,397,1055,1612
+705,0,SVN,Slovenia,High income,35,Multiple myeloma,2024,2118702,179,124,258,152,395,569
+705,0,SVN,Slovenia,High income,36,Leukaemia,2024,2118702,377,294,484,307,812,1231
+705,0,SVN,Slovenia,High income,39,All cancers,2024,2118702,14264,13729,14820,11519,29896,45033
+705,0,SVN,Slovenia,High income,40,All cancers excl. non-melanoma skin cancer,2024,2118702,13565,13045,14106,10868,28203,42573
+752,0,SWE,Sweden,High income,33,Hodgkin lymphoma,2024,10607005,240,183,315,228,653,1047
+752,0,SWE,Sweden,High income,34,Non-Hodgkin lymphoma,2024,10607005,2223,2028,2437,1915,5086,7767
+752,0,SWE,Sweden,High income,35,Multiple myeloma,2024,10607005,903,780,1045,790,2029,2913
+752,0,SWE,Sweden,High income,36,Leukaemia,2024,10607005,1426,1208,1684,1201,3185,4855
+752,0,SWE,Sweden,High income,39,All cancers,2024,10607005,68934,67793,70094,59623,157888,239469
+752,0,SWE,Sweden,High income,40,All cancers excl. non-melanoma skin cancer,2024,10607005,60237,59178,61315,51304,136244,208088
+748,0,SWZ,Eswatini,Lower middle income,33,Hodgkin lymphoma,2024,1242825,4,2,8,4,7,11
+748,0,SWZ,Eswatini,Lower middle income,34,Non-Hodgkin lymphoma,2024,1242825,29,20,42,23,50,68
+748,0,SWZ,Eswatini,Lower middle income,35,Multiple myeloma,2024,1242825,3,1,7,3,4,6
+748,0,SWZ,Eswatini,Lower middle income,36,Leukaemia,2024,1242825,27,18,40,22,44,62
+748,0,SWZ,Eswatini,Lower middle income,39,All cancers,2024,1242825,1078,929,1252,693,1653,2466
+748,0,SWZ,Eswatini,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,1242825,1054,906,1226,671,1611,2416
+760,0,SYR,Syrian Arab Republic,Low income,33,Hodgkin lymphoma,2024,24672764,529,440,635,295,832,1319
+760,0,SYR,Syrian Arab Republic,Low income,34,Non-Hodgkin lymphoma,2024,24672764,1336,1187,1504,708,1889,2873
+760,0,SYR,Syrian Arab Republic,Low income,35,Multiple myeloma,2024,24672764,341,267,435,177,462,662
+760,0,SYR,Syrian Arab Republic,Low income,36,Leukaemia,2024,24672764,1319,1175,1481,701,1901,2954
+760,0,SYR,Syrian Arab Republic,Low income,39,All cancers,2024,24672764,27280,26563,28017,14456,36215,52835
+760,0,SYR,Syrian Arab Republic,Low income,40,All cancers excl. non-melanoma skin cancer,2024,24672764,26738,26028,27468,14160,35440,51718
+148,0,TCD,Chad,Low income,33,Hodgkin lymphoma,2024,20299128,55,13,240,19,49,73
+148,0,TCD,Chad,Low income,34,Non-Hodgkin lymphoma,2024,20299128,679,413,1116,263,710,1097
+148,0,TCD,Chad,Low income,35,Multiple myeloma,2024,20299128,14,1,224,4,10,14
+148,0,TCD,Chad,Low income,36,Leukaemia,2024,20299128,277,159,484,105,287,441
+148,0,TCD,Chad,Low income,39,All cancers,2024,20299128,18655,16576,20994,7637,18353,26129
+148,0,TCD,Chad,Low income,40,All cancers excl. non-melanoma skin cancer,2024,20299128,18486,16417,20816,7570,18179,25872
+768,0,TGO,Togo,Low income,33,Hodgkin lymphoma,2024,9515240,30,4,237,20,49,75
+768,0,TGO,Togo,Low income,34,Non-Hodgkin lymphoma,2024,9515240,136,68,271,76,192,295
+768,0,TGO,Togo,Low income,35,Multiple myeloma,2024,9515240,19,0,0,13,25,38
+768,0,TGO,Togo,Low income,36,Leukaemia,2024,9515240,87,41,185,48,126,192
+768,0,TGO,Togo,Low income,39,All cancers,2024,9515240,7031,6212,7958,3766,9290,13472
+768,0,TGO,Togo,Low income,40,All cancers excl. non-melanoma skin cancer,2024,9515240,6844,6039,7757,3665,9028,13089
+764,0,THA,Thailand,Upper middle income,33,Hodgkin lymphoma,2024,71668015,362,220,597,287,808,1276
+764,0,THA,Thailand,Upper middle income,34,Non-Hodgkin lymphoma,2024,71668015,6314,5535,7202,4722,12626,19241
+764,0,THA,Thailand,Upper middle income,35,Multiple myeloma,2024,71668015,1390,1037,1863,1045,2691,3870
+764,0,THA,Thailand,Upper middle income,36,Leukaemia,2024,71668015,4257,3648,4968,3157,8480,13052
+764,0,THA,Thailand,Upper middle income,39,All cancers,2024,71668015,176951,172553,181462,120857,300461,441035
+764,0,THA,Thailand,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,71668015,174310,169948,178784,118747,294989,433118
+762,0,TJK,Tajikistan,Lower middle income,33,Hodgkin lymphoma,2024,10590932,37,22,62,30,71,116
+762,0,TJK,Tajikistan,Lower middle income,34,Non-Hodgkin lymphoma,2024,10590932,191,141,259,128,337,515
+762,0,TJK,Tajikistan,Lower middle income,35,Multiple myeloma,2024,10590932,32,19,53,25,55,73
+762,0,TJK,Tajikistan,Lower middle income,36,Leukaemia,2024,10590932,211,163,272,143,382,595
+762,0,TJK,Tajikistan,Lower middle income,39,All cancers,2024,10590932,8222,7502,9012,5143,12769,18552
+762,0,TJK,Tajikistan,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,10590932,8071,7362,8848,5042,12501,18163
+795,0,TKM,Turkmenistan,Upper middle income,33,Hodgkin lymphoma,2024,7494504,208,124,350,158,462,746
+795,0,TKM,Turkmenistan,Upper middle income,34,Non-Hodgkin lymphoma,2024,7494504,97,54,173,70,192,291
+795,0,TKM,Turkmenistan,Upper middle income,35,Multiple myeloma,2024,7494504,72,41,127,52,127,176
+795,0,TKM,Turkmenistan,Upper middle income,36,Leukaemia,2024,7494504,235,82,672,173,476,754
+795,0,TKM,Turkmenistan,Upper middle income,39,All cancers,2024,7494504,7659,6934,8460,5142,12735,18497
+795,0,TKM,Turkmenistan,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,7494504,7574,6855,8368,5080,12574,18260
+626,0,TLS,Timor-Leste,Lower middle income,33,Hodgkin lymphoma,2024,1400641,3,2,5,3,6,9
+626,0,TLS,Timor-Leste,Lower middle income,34,Non-Hodgkin lymphoma,2024,1400641,56,49,63,38,80,117
+626,0,TLS,Timor-Leste,Lower middle income,35,Multiple myeloma,2024,1400641,11,6,20,10,12,22
+626,0,TLS,Timor-Leste,Lower middle income,36,Leukaemia,2024,1400641,72,66,79,45,108,167
+626,0,TLS,Timor-Leste,Lower middle income,39,All cancers,2024,1400641,1593,1528,1660,912,2072,3042
+626,0,TLS,Timor-Leste,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,1400641,1578,1514,1645,898,2056,3012
+780,0,TTO,Trinidad and Tobago,High income,33,Hodgkin lymphoma,2024,1507785,11,5,26,11,27,44
+780,0,TTO,Trinidad and Tobago,High income,34,Non-Hodgkin lymphoma,2024,1507785,104,56,194,79,210,321
+780,0,TTO,Trinidad and Tobago,High income,35,Multiple myeloma,2024,1507785,91,50,167,71,183,261
+780,0,TTO,Trinidad and Tobago,High income,36,Leukaemia,2024,1507785,90,48,169,72,175,274
+780,0,TTO,Trinidad and Tobago,High income,39,All cancers,2024,1507785,4011,3659,4397,3048,7886,11995
+780,0,TTO,Trinidad and Tobago,High income,40,All cancers excl. non-melanoma skin cancer,2024,1507785,3991,3640,4376,3029,7846,11936
+788,0,TUN,Tunisia,Lower middle income,33,Hodgkin lymphoma,2024,12277112,273,153,487,201,569,910
+788,0,TUN,Tunisia,Lower middle income,34,Non-Hodgkin lymphoma,2024,12277112,664,439,1005,461,1237,1882
+788,0,TUN,Tunisia,Lower middle income,35,Multiple myeloma,2024,12277112,172,123,240,121,302,440
+788,0,TUN,Tunisia,Lower middle income,36,Leukaemia,2024,12277112,373,221,630,258,718,1116
+788,0,TUN,Tunisia,Lower middle income,39,All cancers,2024,12277112,16332,15021,17757,10688,26619,38700
+788,0,TUN,Tunisia,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,12277112,15972,14676,17382,10428,25945,37725
+792,0,TUR,Türkiye,Upper middle income,33,Hodgkin lymphoma,2024,87473809,1694,1343,2136,1451,4137,6608
+792,0,TUR,Türkiye,Upper middle income,34,Non-Hodgkin lymphoma,2024,87473809,7234,6456,8106,5820,15577,23714
+792,0,TUR,Türkiye,Upper middle income,35,Multiple myeloma,2024,87473809,3032,2529,3635,2445,6294,9056
+792,0,TUR,Türkiye,Upper middle income,36,Leukaemia,2024,87473809,6546,5811,7374,5244,14133,21833
+792,0,TUR,Türkiye,Upper middle income,39,All cancers,2024,87473809,235949,231238,240756,175221,446315,661739
+792,0,TUR,Türkiye,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,87473809,228395,223767,233119,168807,429786,637911
+834,0,TZA,"Tanzania, United Republic of",Lower middle income,33,Hodgkin lymphoma,2024,68560160,248,160,384,130,373,588
+834,0,TZA,"Tanzania, United Republic of",Lower middle income,34,Non-Hodgkin lymphoma,2024,68560160,766,465,1262,395,1054,1609
+834,0,TZA,"Tanzania, United Republic of",Lower middle income,35,Multiple myeloma,2024,68560160,200,122,329,101,260,372
+834,0,TZA,"Tanzania, United Republic of",Lower middle income,36,Leukaemia,2024,68560160,684,401,1167,357,998,1601
+834,0,TZA,"Tanzania, United Republic of",Lower middle income,39,All cancers,2024,68560160,29044,26794,31482,15259,37632,54958
+834,0,TZA,"Tanzania, United Republic of",Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,68560160,28621,26388,31043,15036,37054,54117
+800,0,UGA,Uganda,Low income,33,Hodgkin lymphoma,2024,50015097,364,249,533,204,567,897
+800,0,UGA,Uganda,Low income,34,Non-Hodgkin lymphoma,2024,50015097,1535,1006,2342,823,2212,3375
+800,0,UGA,Uganda,Low income,35,Multiple myeloma,2024,50015097,352,233,533,183,473,675
+800,0,UGA,Uganda,Low income,36,Leukaemia,2024,50015097,957,561,1633,514,1424,2264
+800,0,UGA,Uganda,Low income,39,All cancers,2024,50015097,29966,27154,33069,16265,40712,59662
+800,0,UGA,Uganda,Low income,40,All cancers excl. non-melanoma skin cancer,2024,50015097,29584,26789,32671,16058,40162,58851
+804,0,UKR,Ukraine,Lower middle income,33,Hodgkin lymphoma,2024,37860224,918,790,1067,689,2000,3260
+804,0,UKR,Ukraine,Lower middle income,34,Non-Hodgkin lymphoma,2024,37860224,2682,2326,3092,1863,4989,7594
+804,0,UKR,Ukraine,Lower middle income,35,Multiple myeloma,2024,37860224,965,824,1131,673,1732,2499
+804,0,UKR,Ukraine,Lower middle income,36,Leukaemia,2024,37860224,3472,2979,4046,2354,6274,9588
+804,0,UKR,Ukraine,Lower middle income,39,All cancers,2024,37860224,153699,151760,155663,100847,252391,368579
+804,0,UKR,Ukraine,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,37860224,149729,147813,151669,97940,244864,357694
+858,0,URY,Uruguay,High income,33,Hodgkin lymphoma,2024,3386592,86,54,138,74,212,336
+858,0,URY,Uruguay,High income,34,Non-Hodgkin lymphoma,2024,3386592,522,429,635,401,1065,1625
+858,0,URY,Uruguay,High income,35,Multiple myeloma,2024,3386592,167,118,237,127,325,469
+858,0,URY,Uruguay,High income,36,Leukaemia,2024,3386592,310,241,400,227,605,932
+858,0,URY,Uruguay,High income,39,All cancers,2024,3386592,16448,15866,17051,11807,30356,45581
+858,0,URY,Uruguay,High income,40,All cancers excl. non-melanoma skin cancer,2024,3386592,15734,15165,16324,11213,28817,43349
+840,0,USA,United States of America,High income,33,Hodgkin lymphoma,2024,345426575,8699,8213,9214,8067,23144,37216
+840,0,USA,United States of America,High income,34,Non-Hodgkin lymphoma,2024,345426575,74406,73141,75692,63001,168011,256400
+840,0,USA,United States of America,High income,35,Multiple myeloma,2024,345426575,32478,31424,33568,27861,71724,103125
+840,0,USA,United States of America,High income,36,Leukaemia,2024,345426575,63566,62088,65080,52514,138935,211403
+840,0,USA,United States of America,High income,39,All cancers,2024,345426575,2462729,2454521,2470964,2066985,5396791,8069773
+840,0,USA,United States of America,High income,40,All cancers excl. non-melanoma skin cancer,2024,345426575,1929123,1922683,1935585,1573513,4122160,6231348
+860,0,UZB,Uzbekistan,Lower middle income,33,Hodgkin lymphoma,2024,36361863,446,264,754,319,912,1455
+860,0,UZB,Uzbekistan,Lower middle income,34,Non-Hodgkin lymphoma,2024,36361863,781,572,1066,547,1475,2237
+860,0,UZB,Uzbekistan,Lower middle income,35,Multiple myeloma,2024,36361863,64,39,106,45,115,162
+860,0,UZB,Uzbekistan,Lower middle income,36,Leukaemia,2024,36361863,1510,1163,1960,1067,2938,4604
+860,0,UZB,Uzbekistan,Lower middle income,39,All cancers,2024,36361863,38465,36915,40081,25568,64118,93727
+860,0,UZB,Uzbekistan,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,36361863,37717,36191,39307,25031,62714,91678
+862,0,VEN,Venezuela,,33,Hodgkin lymphoma,2024,28405547,660,543,802,462,1284,2033
+862,0,VEN,Venezuela,,34,Non-Hodgkin lymphoma,2024,28405547,1708,1580,1846,1125,3028,4616
+862,0,VEN,Venezuela,,35,Multiple myeloma,2024,28405547,567,487,660,375,959,1375
+862,0,VEN,Venezuela,,36,Leukaemia,2024,28405547,1550,1404,1711,1022,2791,4373
+862,0,VEN,Venezuela,,39,All cancers,2024,28405547,61657,60646,62685,39129,98230,143117
+862,0,VEN,Venezuela,,40,All cancers excl. non-melanoma skin cancer,2024,28405547,58007,57025,59006,36596,91661,133609
+704,0,VNM,Viet Nam,Lower middle income,33,Hodgkin lymphoma,2024,100987690,210,138,319,152,436,695
+704,0,VNM,Viet Nam,Lower middle income,34,Non-Hodgkin lymphoma,2024,100987690,3074,2428,3892,2124,5695,8667
+704,0,VNM,Viet Nam,Lower middle income,35,Multiple myeloma,2024,100987690,725,433,1213,499,1286,1857
+704,0,VNM,Viet Nam,Lower middle income,36,Leukaemia,2024,100987690,3754,3051,4619,2601,7094,11057
+704,0,VNM,Viet Nam,Lower middle income,39,All cancers,2024,100987690,177404,171888,183097,114469,279935,404153
+704,0,VNM,Viet Nam,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,100987690,175417,169933,181078,113042,276250,398824
+548,0,VUT,Vanuatu,Lower middle income,33,Hodgkin lymphoma,2024,327781,2,1,3,1,4,6
+548,0,VUT,Vanuatu,Lower middle income,34,Non-Hodgkin lymphoma,2024,327781,13,11,16,9,21,32
+548,0,VUT,Vanuatu,Lower middle income,35,Multiple myeloma,2024,327781,2,2,3,2,4,4
+548,0,VUT,Vanuatu,Lower middle income,36,Leukaemia,2024,327781,17,14,21,14,30,41
+548,0,VUT,Vanuatu,Lower middle income,39,All cancers,2024,327781,313,302,324,226,438,635
+548,0,VUT,Vanuatu,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,327781,313,302,324,226,438,635
+882,0,WSM,Samoa,Lower middle income,33,Hodgkin lymphoma,2024,218025,0,0,0,0,0,0
+882,0,WSM,Samoa,Lower middle income,34,Non-Hodgkin lymphoma,2024,218025,14,13,16,14,28,40
+882,0,WSM,Samoa,Lower middle income,35,Multiple myeloma,2024,218025,2,2,2,2,4,5
+882,0,WSM,Samoa,Lower middle income,36,Leukaemia,2024,218025,8,7,9,8,15,25
+882,0,WSM,Samoa,Lower middle income,39,All cancers,2024,218025,317,310,325,243,521,721
+882,0,WSM,Samoa,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,218025,317,310,325,243,521,721
+887,0,YEM,Yemen,Low income,33,Hodgkin lymphoma,2024,40583168,694,563,856,293,821,1293
+887,0,YEM,Yemen,Low income,34,Non-Hodgkin lymphoma,2024,40583168,1213,1040,1414,496,1320,2001
+887,0,YEM,Yemen,Low income,35,Multiple myeloma,2024,40583168,294,217,399,116,298,426
+887,0,YEM,Yemen,Low income,36,Leukaemia,2024,40583168,1823,1604,2072,751,2054,3221
+887,0,YEM,Yemen,Low income,39,All cancers,2024,40583168,24836,24006,25695,10617,26655,38852
+887,0,YEM,Yemen,Low income,40,All cancers excl. non-melanoma skin cancer,2024,40583168,24393,23570,25245,10432,26177,38156
+710,0,ZAF,South Africa,Upper middle income,33,Hodgkin lymphoma,2024,64007194,699,475,1028,512,1500,2440
+710,0,ZAF,South Africa,Upper middle income,34,Non-Hodgkin lymphoma,2024,64007194,2959,2615,3348,2025,5431,8263
+710,0,ZAF,South Africa,Upper middle income,35,Multiple myeloma,2024,64007194,1215,1017,1452,817,2092,2997
+710,0,ZAF,South Africa,Upper middle income,36,Leukaemia,2024,64007194,1854,1600,2149,1227,3294,5076
+710,0,ZAF,South Africa,Upper middle income,39,All cancers,2024,64007194,101598,99763,103467,66246,165642,240745
+710,0,ZAF,South Africa,Upper middle income,40,All cancers excl. non-melanoma skin cancer,2024,64007194,92659,90892,94460,59886,149286,217193
+894,0,ZMB,Zambia,Lower middle income,33,Hodgkin lymphoma,2024,21314959,90,43,187,51,140,216
+894,0,ZMB,Zambia,Lower middle income,34,Non-Hodgkin lymphoma,2024,21314959,358,244,524,199,527,800
+894,0,ZMB,Zambia,Lower middle income,35,Multiple myeloma,2024,21314959,94,42,211,49,130,186
+894,0,ZMB,Zambia,Lower middle income,36,Leukaemia,2024,21314959,311,211,459,176,488,778
+894,0,ZMB,Zambia,Lower middle income,39,All cancers,2024,21314959,16582,14512,18948,9138,23654,35408
+894,0,ZMB,Zambia,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,21314959,16319,14261,18674,8989,23262,34831
+716,0,ZWE,Zimbabwe,Lower middle income,33,Hodgkin lymphoma,2024,16634376,105,61,181,60,163,255
+716,0,ZWE,Zimbabwe,Lower middle income,34,Non-Hodgkin lymphoma,2024,16634376,890,596,1330,469,1268,1929
+716,0,ZWE,Zimbabwe,Lower middle income,35,Multiple myeloma,2024,16634376,372,199,694,192,493,706
+716,0,ZWE,Zimbabwe,Lower middle income,36,Leukaemia,2024,16634376,414,226,759,222,614,979
+716,0,ZWE,Zimbabwe,Lower middle income,39,All cancers,2024,16634376,25125,23184,27228,13252,33222,48918
+716,0,ZWE,Zimbabwe,Lower middle income,40,All cancers excl. non-melanoma skin cancer,2024,16634376,24666,22742,26752,13001,32569,47962
+900,1,,World,,33,Hodgkin lymphoma,2024,8116361037,84495,79280,90054,65176,184999,295417
+903,1,,Africa,,33,Hodgkin lymphoma,2024,1515140854,10262,6887,15290,6361,17742,27966
+904,1,,Latin America and the Caribbean,,33,Hodgkin lymphoma,2024,663466077,11179,9783,12774,8406,23781,37923
+905,1,,Northern America,,33,Hodgkin lymphoma,2024,385295110,9763,9623,9905,9062,25998,41815
+906,1,,Eastern Asia,,33,Hodgkin lymphoma,2024,1610503870,6701,6126,7330,5393,15256,24344
+908,1,,Europe,,33,Hodgkin lymphoma,2024,745083827,19375,17986,20871,17304,49517,79627
+909,1,,Oceania,,33,Hodgkin lymphoma,2024,46088720,1066,992,1145,954,2695,4315
+910,1,,Eastern Africa,,33,Hodgkin lymphoma,2024,500703853,2098,1149,3830,1105,3072,4829
+911,1,,Middle Africa,,33,Hodgkin lymphoma,2024,212915639,961,427,2163,485,1304,2023
+912,1,,Northern Africa,,33,Hodgkin lymphoma,2024,272131343,4687,3743,5869,3260,9153,14437
+913,1,,Southern Africa,,33,Hodgkin lymphoma,2024,73138706,762,509,1140,564,1621,2634
+914,1,,Western Africa,,33,Hodgkin lymphoma,2024,456251333,1754,1086,2832,947,2592,4043
+915,1,,Caribbean,,33,Hodgkin lymphoma,2024,44444816,1027,663,1590,747,2098,3360
+916,1,,Central America,,33,Hodgkin lymphoma,2024,183409963,3455,3152,3787,2561,7186,11400
+920,1,,South-Eastern Asia,,33,Hodgkin lymphoma,2024,695149431,3449,2540,4684,2478,7043,11254
+921,1,,South Central Asia,,33,Hodgkin lymphoma,2024,2146282360,16213,14932,17603,10325,29021,45872
+922,1,,Western Asia,,33,Hodgkin lymphoma,2024,309350822,6487,5738,7333,4893,13946,22301
+923,1,,Eastern Europe,,33,Hodgkin lymphoma,2024,285003035,5845,5225,6539,4858,14031,22718
+924,1,,Northern Europe,,33,Hodgkin lymphoma,2024,108964205,3365,3198,3541,3156,8983,14405
+925,1,,Southern Europe,,33,Hodgkin lymphoma,2024,151253991,4673,4231,5162,4183,11928,19174
+926,1,,Western Europe,,33,Hodgkin lymphoma,2024,199862613,5492,5119,5892,5107,14575,23330
+927,1,,Australia-New Zealand,,33,Hodgkin lymphoma,2024,31927154,904,853,958,853,2427,3896
+928,1,,Melanesia,,33,Hodgkin lymphoma,2024,12944906,162,110,240,101,268,419
+931,1,,South America,,33,Hodgkin lymphoma,2024,435611306,6697,5680,7897,5098,14497,23163
+935,1,,Asia,,33,Hodgkin lymphoma,2024,4761286470,32850,29919,36068,23089,65266,103771
+940,1,,European Union (27),,33,Hodgkin lymphoma,2024,450259541,12157,11185,13213,11103,31709,50877
+954,1,,Micronesia,,33,Hodgkin lymphoma,2024,526929,0,0,0,0,0,0
+957,1,,Polynesia,,33,Hodgkin lymphoma,2024,689749,0,0,0,0,0,0
+963,1,,Sub-Saharan Africa,,33,Hodgkin lymphoma,2024,1243009515,5575,3252,9557,3101,8589,13529
+964,1,,Micronesia/Polynesia,,33,Hodgkin lymphoma,2024,1216671,0,0,0,0,0,0
+971,1,,Sub-Saharan Africa Hub,,33,Hodgkin lymphoma,2024,1242547355,5575,3252,9557,3101,8589,13529
+972,1,,Caribbean hub,,33,Hodgkin lymphoma,2024,7436238,29,11,77,25,65,107
+973,1,,Latin America Hub,,33,Hodgkin lymphoma,2024,642476230,10994,9641,12537,8304,23495,37465
+974,1,,"South, East and South-Eastern Asia Hub",,33,Hodgkin lymphoma,2024,4369709788,25333,23123,27755,17419,49091,77882
+975,1,,"Northern Africa, Central and Western Asia Hub",,33,Hodgkin lymphoma,2024,661759238,12225,10414,14352,8930,25328,40326
+976,1,,Pacific Islands Hub,,33,Hodgkin lymphoma,2024,13038061,159,113,223,98,260,407
+981,1,,Very HDI country,,33,Hodgkin lymphoma,2024,1663275211,36478,35337,37656,32871,93997,150979
+982,1,,High HDI country,,33,Hodgkin lymphoma,2024,2776850196,23710,21240,26468,17842,50691,80953
+983,1,,Medium HDI country,,33,Hodgkin lymphoma,2024,2350180779,15950,14630,17390,10297,28797,45488
+984,1,,Low HDI country,,33,Hodgkin lymphoma,2024,1321003282,8337,5896,11788,4164,11508,17988
+985,1,,High HDI country (but China),,33,Hodgkin lymphoma,2024,1371791325,18946,16357,21945,14139,40166,64152
+986,1,,Medium HDI country (but India),,33,Hodgkin lymphoma,2024,899244989,5977,4614,7742,3911,10881,17216
+987,1,,High income,,33,Hodgkin lymphoma,2024,1205954623,29257,28493,30041,26891,76858,123405
+988,1,,Upper middle income,,33,Hodgkin lymphoma,2024,2545969854,23348,21009,25948,18194,51787,82923
+989,1,,Lower middle income,,33,Hodgkin lymphoma,2024,3557651379,26502,23902,29385,17337,48687,77014
+990,1,,Low income,,33,Hodgkin lymphoma,2024,771422655,4685,3316,6620,2267,6319,9945
+991,1,,WHO Africa region (AFRO),,33,Hodgkin lymphoma,2024,1269183787,6664,4336,10241,3945,11019,17423
+992,1,,WHO Americas region (PAHO),,33,Hodgkin lymphoma,2024,1047537649,20914,20340,21504,17466,49773,79729
+993,1,,WHO East Mediterranean region (EMRO),,33,Hodgkin lymphoma,2024,824402419,11949,10204,13992,7758,21825,34510
+994,1,,WHO Europe region (EURO),,33,Hodgkin lymphoma,2024,940420571,23097,21276,25074,20323,58133,93442
+995,1,,WHO South-East Asia region (SEARO),,33,Hodgkin lymphoma,2024,2116127593,13062,12013,14203,8564,24101,38153
+996,1,,WHO Western Pacific region (WPRO),,33,Hodgkin lymphoma,2024,1913637458,8789,7990,9668,7118,20142,32151
+900,1,,World,,34,Non-Hodgkin lymphoma,2024,8116361037,562793,545789,580327,422657,1128918,1721285
+903,1,,Africa,,34,Non-Hodgkin lymphoma,2024,1515140854,46502,38369,56359,27103,72792,110820
+904,1,,Latin America and the Caribbean,,34,Non-Hodgkin lymphoma,2024,663466077,42721,40252,45341,30768,82383,125551
+905,1,,Northern America,,34,Non-Hodgkin lymphoma,2024,385295110,85494,84630,86367,72414,193108,294708
+906,1,,Eastern Asia,,34,Non-Hodgkin lymphoma,2024,1610503870,130264,127418,133174,99753,266211,405969
+908,1,,Europe,,34,Non-Hodgkin lymphoma,2024,745083827,128816,125040,132706,106582,284146,433773
+909,1,,Oceania,,34,Non-Hodgkin lymphoma,2024,46088720,8549,8176,8939,7232,19213,29313
+910,1,,Eastern Africa,,34,Non-Hodgkin lymphoma,2024,500703853,10981,8425,14313,5508,14816,22643
+911,1,,Middle Africa,,34,Non-Hodgkin lymphoma,2024,212915639,5693,4641,6984,2837,7651,11663
+912,1,,Northern Africa,,34,Non-Hodgkin lymphoma,2024,272131343,19406,17107,22014,12896,34511,52358
+913,1,,Southern Africa,,34,Non-Hodgkin lymphoma,2024,73138706,3308,2906,3766,2236,5997,9108
+914,1,,Western Africa,,34,Non-Hodgkin lymphoma,2024,456251333,7114,5499,9204,3626,9817,15048
+915,1,,Caribbean,,34,Non-Hodgkin lymphoma,2024,44444816,3129,2561,3822,2181,5807,8861
+916,1,,Central America,,34,Non-Hodgkin lymphoma,2024,183409963,8681,8344,9032,6215,16672,25412
+920,1,,South-Eastern Asia,,34,Non-Hodgkin lymphoma,2024,695149431,38072,34616,41873,26272,70283,106869
+921,1,,South Central Asia,,34,Non-Hodgkin lymphoma,2024,2146282360,63795,61179,66523,38884,104299,158776
+922,1,,Western Asia,,34,Non-Hodgkin lymphoma,2024,309350822,18580,17155,20123,13649,36483,55506
+923,1,,Eastern Europe,,34,Non-Hodgkin lymphoma,2024,285003035,24515,23156,25954,19025,50925,77633
+924,1,,Northern Europe,,34,Non-Hodgkin lymphoma,2024,108964205,26046,25518,26585,22188,59078,90191
+925,1,,Southern Europe,,34,Non-Hodgkin lymphoma,2024,151253991,30852,29962,31768,25389,67710,103300
+926,1,,Western Europe,,34,Non-Hodgkin lymphoma,2024,199862613,47403,46206,48631,39980,106433,162649
+927,1,,Australia-New Zealand,,34,Non-Hodgkin lymphoma,2024,31927154,8077,7787,8377,6949,18497,28229
+928,1,,Melanesia,,34,Non-Hodgkin lymphoma,2024,12944906,376,312,453,230,596,904
+931,1,,South America,,34,Non-Hodgkin lymphoma,2024,435611306,30911,28652,33349,22372,59904,91278
+935,1,,Asia,,34,Non-Hodgkin lymphoma,2024,4761286470,250711,242707,258979,178558,477276,727120
+940,1,,European Union (27),,34,Non-Hodgkin lymphoma,2024,450259541,91872,89297,94521,76645,204250,311875
+954,1,,Micronesia,,34,Non-Hodgkin lymphoma,2024,526929,43,41,46,20,40,60
+957,1,,Polynesia,,34,Non-Hodgkin lymphoma,2024,689749,53,49,58,33,80,120
+963,1,,Sub-Saharan Africa,,34,Non-Hodgkin lymphoma,2024,1243009515,27096,21605,33982,14207,38281,58462
+964,1,,Micronesia/Polynesia,,34,Non-Hodgkin lymphoma,2024,1216671,96,89,104,53,120,180
+971,1,,Sub-Saharan Africa Hub,,34,Non-Hodgkin lymphoma,2024,1242547355,27090,21600,33975,14207,38281,58462
+972,1,,Caribbean hub,,34,Non-Hodgkin lymphoma,2024,7436238,623,426,912,445,1187,1794
+973,1,,Latin America Hub,,34,Non-Hodgkin lymphoma,2024,642476230,41625,39255,44138,30091,80594,122835
+974,1,,"South, East and South-Eastern Asia Hub",,34,Non-Hodgkin lymphoma,2024,4369709788,230408,223321,237720,163678,437492,666589
+975,1,,"Northern Africa, Central and Western Asia Hub",,34,Non-Hodgkin lymphoma,2024,661759238,39524,35751,43696,27776,74295,112889
+976,1,,Pacific Islands Hub,,34,Non-Hodgkin lymphoma,2024,13038061,377,320,444,234,597,900
+981,1,,Very HDI country,,34,Non-Hodgkin lymphoma,2024,1663275211,290978,285708,296345,242221,645752,985878
+982,1,,High HDI country,,34,Non-Hodgkin lymphoma,2024,2776850196,171467,166186,176915,123310,329770,501726
+983,1,,Medium HDI country,,34,Non-Hodgkin lymphoma,2024,2350180779,67506,64627,70513,41337,110918,168918
+984,1,,Low HDI country,,34,Non-Hodgkin lymphoma,2024,1321003282,32374,26632,39353,15772,42438,64702
+985,1,,High HDI country (but China),,34,Non-Hodgkin lymphoma,2024,1371791325,84669,79143,90581,59344,158820,241493
+986,1,,Medium HDI country (but India),,34,Non-Hodgkin lymphoma,2024,899244989,25533,22592,28857,15654,42008,63991
+987,1,,High income,,34,Non-Hodgkin lymphoma,2024,1205954623,255345,251452,259298,214550,571663,872963
+988,1,,Upper middle income,,34,Non-Hodgkin lymphoma,2024,2545969854,162077,157278,167023,119694,320171,487571
+989,1,,Lower middle income,,34,Non-Hodgkin lymphoma,2024,3557651379,123481,117235,130059,77938,208909,317786
+990,1,,Low income,,34,Non-Hodgkin lymphoma,2024,771422655,19556,15864,24107,9206,24791,37800
+991,1,,WHO Africa region (AFRO),,34,Non-Hodgkin lymphoma,2024,1269183787,29127,23595,35955,15747,42417,64746
+992,1,,WHO Americas region (PAHO),,34,Non-Hodgkin lymphoma,2024,1047537649,128096,125790,130444,103165,275451,420198
+993,1,,WHO East Mediterranean region (EMRO),,34,Non-Hodgkin lymphoma,2024,824402419,41238,37522,45322,25856,69195,105108
+994,1,,WHO Europe region (EURO),,34,Non-Hodgkin lymphoma,2024,940420571,140404,135793,145171,115882,309032,471666
+995,1,,WHO South-East Asia region (SEARO),,34,Non-Hodgkin lymphoma,2024,2116127593,74959,71906,78142,48067,128751,195878
+996,1,,WHO Western Pacific region (WPRO),,34,Non-Hodgkin lymphoma,2024,1913637458,148501,144988,152099,113923,304032,463628
+900,1,,World,,35,Multiple myeloma,2024,8116361037,196157,187677,205020,150178,385949,554606
+903,1,,Africa,,35,Multiple myeloma,2024,1515140854,9681,6538,14335,5653,14465,20773
+904,1,,Latin America and the Caribbean,,35,Multiple myeloma,2024,663466077,16799,15241,18516,12029,30880,44380
+905,1,,Northern America,,35,Multiple myeloma,2024,385295110,36122,35673,36577,30979,79753,114665
+906,1,,Eastern Asia,,35,Multiple myeloma,2024,1610503870,45190,43419,47033,34309,88251,126879
+908,1,,Europe,,35,Multiple myeloma,2024,745083827,48955,46734,51281,40677,104560,150147
+909,1,,Oceania,,35,Multiple myeloma,2024,46088720,3080,2904,3266,2662,6835,9819
+910,1,,Eastern Africa,,35,Multiple myeloma,2024,500703853,2751,1612,4696,1431,3675,5263
+911,1,,Middle Africa,,35,Multiple myeloma,2024,212915639,1013,531,1933,496,1275,1817
+912,1,,Northern Africa,,35,Multiple myeloma,2024,272131343,3111,2318,4175,2088,5335,7666
+913,1,,Southern Africa,,35,Multiple myeloma,2024,73138706,1265,1048,1527,850,2161,3103
+914,1,,Western Africa,,35,Multiple myeloma,2024,456251333,1541,940,2527,788,2019,2924
+915,1,,Caribbean,,35,Multiple myeloma,2024,44444816,1748,1360,2247,1206,3094,4458
+916,1,,Central America,,35,Multiple myeloma,2024,183409963,2787,2610,2976,2012,5154,7387
+920,1,,South-Eastern Asia,,35,Multiple myeloma,2024,695149431,7333,5855,9185,5068,13028,18756
+921,1,,South Central Asia,,35,Multiple myeloma,2024,2146282360,23033,21590,24573,14339,36743,52766
+922,1,,Western Asia,,35,Multiple myeloma,2024,309350822,5964,5161,6892,4462,11434,16421
+923,1,,Eastern Europe,,35,Multiple myeloma,2024,285003035,10596,9741,11526,8309,21391,30807
+924,1,,Northern Europe,,35,Multiple myeloma,2024,108964205,10231,9923,10549,8801,22629,32514
+925,1,,Southern Europe,,35,Multiple myeloma,2024,151253991,11761,11197,12354,9611,24689,35422
+926,1,,Western Europe,,35,Multiple myeloma,2024,199862613,16367,15742,17017,13956,35851,51404
+927,1,,Australia-New Zealand,,35,Multiple myeloma,2024,31927154,3016,2875,3164,2613,6724,9662
+928,1,,Melanesia,,35,Multiple myeloma,2024,12944906,39,30,51,33,75,106
+931,1,,South America,,35,Multiple myeloma,2024,435611306,12264,10855,13856,8811,22632,32535
+935,1,,Asia,,35,Multiple myeloma,2024,4761286470,81520,77068,86230,58178,149456,214822
+940,1,,European Union (27),,35,Multiple myeloma,2024,450259541,34436,32962,35976,28814,74053,106271
+954,1,,Micronesia,,35,Multiple myeloma,2024,526929,10,9,11,5,10,15
+957,1,,Polynesia,,35,Multiple myeloma,2024,689749,15,13,18,11,26,36
+963,1,,Sub-Saharan Africa,,35,Multiple myeloma,2024,1243009515,6570,4275,10097,3565,9130,13107
+964,1,,Micronesia/Polynesia,,35,Multiple myeloma,2024,1216671,25,22,28,16,36,51
+971,1,,Sub-Saharan Africa Hub,,35,Multiple myeloma,2024,1242547355,6570,4275,10097,3565,9130,13107
+972,1,,Caribbean hub,,35,Multiple myeloma,2024,7436238,361,245,533,268,674,962
+973,1,,Latin America Hub,,35,Multiple myeloma,2024,642476230,16051,14583,17667,11557,29696,42676
+974,1,,"South, East and South-Eastern Asia Hub",,35,Multiple myeloma,2024,4369709788,75187,71231,79362,53440,137335,197437
+975,1,,"Northern Africa, Central and Western Asia Hub",,35,Multiple myeloma,2024,661759238,9382,7735,11380,6826,17456,25051
+976,1,,Pacific Islands Hub,,35,Multiple myeloma,2024,13038061,30,24,38,24,57,78
+981,1,,Very HDI country,,35,Multiple myeloma,2024,1663275211,105903,103405,108461,89005,228914,328882
+982,1,,High HDI country,,35,Multiple myeloma,2024,2776850196,60761,57526,64178,43998,113031,162526
+983,1,,Medium HDI country,,35,Multiple myeloma,2024,2350180779,24059,22482,25746,14639,37504,53856
+984,1,,Low HDI country,,35,Multiple myeloma,2024,1321003282,5258,3286,8413,2524,6476,9306
+985,1,,High HDI country (but China),,35,Multiple myeloma,2024,1371791325,25925,23229,28934,18289,46922,67436
+986,1,,Medium HDI country (but India),,35,Multiple myeloma,2024,899244989,6530,5062,8424,3971,10137,14543
+987,1,,High income,,35,Multiple myeloma,2024,1205954623,93512,91671,95390,79317,203993,293010
+988,1,,Upper middle income,,35,Multiple myeloma,2024,2545969854,62779,59572,66159,46402,119245,171469
+989,1,,Lower middle income,,35,Multiple myeloma,2024,3557651379,35769,32950,38829,22461,57597,82803
+990,1,,Low income,,35,Multiple myeloma,2024,771422655,3177,2012,5016,1471,3779,5400
+991,1,,WHO Africa region (AFRO),,35,Multiple myeloma,2024,1269183787,7336,4976,10815,4149,10629,15263
+992,1,,WHO Americas region (PAHO),,35,Multiple myeloma,2024,1047537649,52856,51648,54092,42996,110609,159009
+993,1,,WHO East Mediterranean region (EMRO),,35,Multiple myeloma,2024,824402419,7976,6676,9530,5175,13201,18954
+994,1,,WHO Europe region (EURO),,35,Multiple myeloma,2024,940420571,53113,50412,55959,44057,113237,162596
+995,1,,WHO South-East Asia region (SEARO),,35,Multiple myeloma,2024,2116127593,24546,23003,26192,15461,39668,57008
+996,1,,WHO Western Pacific region (WPRO),,35,Multiple myeloma,2024,1913637458,50154,48034,52368,38328,98581,141740
+900,1,,World,,36,Leukaemia,2024,8116361037,495113,481465,509148,360830,967141,1488016
+903,1,,Africa,,36,Leukaemia,2024,1515140854,31899,25061,40602,17962,49251,77293
+904,1,,Latin America and the Caribbean,,36,Leukaemia,2024,663466077,42782,39526,46306,30364,82398,128222
+905,1,,Northern America,,36,Leukaemia,2024,385295110,71720,71076,72370,59224,156653,238311
+906,1,,Eastern Asia,,36,Leukaemia,2024,1610503870,107206,104875,109589,79787,213546,327892
+908,1,,Europe,,36,Leukaemia,2024,745083827,104142,101416,106941,82193,217205,330530
+909,1,,Oceania,,36,Leukaemia,2024,46088720,7077,6733,7438,5721,15086,22955
+910,1,,Eastern Africa,,36,Leukaemia,2024,500703853,9636,7355,12625,4870,13527,21543
+911,1,,Middle Africa,,36,Leukaemia,2024,212915639,4292,2982,6178,2145,5965,9484
+912,1,,Northern Africa,,36,Leukaemia,2024,272131343,11149,9436,13172,7240,19713,30671
+913,1,,Southern Africa,,36,Leukaemia,2024,73138706,2033,1741,2374,1337,3571,5517
+914,1,,Western Africa,,36,Leukaemia,2024,456251333,4789,3511,6532,2370,6475,10078
+915,1,,Caribbean,,36,Leukaemia,2024,44444816,3076,2568,3685,2071,5468,8392
+916,1,,Central America,,36,Leukaemia,2024,183409963,11628,10497,12880,8316,22894,35982
+920,1,,South-Eastern Asia,,36,Leukaemia,2024,695149431,40215,36810,43935,27539,74779,116164
+921,1,,South Central Asia,,36,Leukaemia,2024,2146282360,72784,70189,75475,45771,125092,195337
+922,1,,Western Asia,,36,Leukaemia,2024,309350822,17288,16000,18680,12269,33131,51312
+923,1,,Eastern Europe,,36,Leukaemia,2024,285003035,29335,27976,30760,22046,58579,89333
+924,1,,Northern Europe,,36,Leukaemia,2024,108964205,16347,16085,16614,13495,35641,54261
+925,1,,Southern Europe,,36,Leukaemia,2024,151253991,21665,20876,22484,16834,44453,67739
+926,1,,Western Europe,,36,Leukaemia,2024,199862613,36795,36066,37539,29818,78532,119197
+927,1,,Australia-New Zealand,,36,Leukaemia,2024,31927154,6339,6087,6602,5289,13961,21211
+928,1,,Melanesia,,36,Leukaemia,2024,12944906,690,562,847,406,1068,1658
+931,1,,South America,,36,Leukaemia,2024,435611306,28078,25867,30478,19977,54036,83848
+935,1,,Asia,,36,Leukaemia,2024,4761286470,237493,230257,244957,165366,446548,690705
+940,1,,European Union (27),,36,Leukaemia,2024,450259541,71569,69690,73499,57008,150375,228580
+954,1,,Micronesia,,36,Leukaemia,2024,526929,22,20,24,9,18,26
+957,1,,Polynesia,,36,Leukaemia,2024,689749,26,23,29,17,39,60
+963,1,,Sub-Saharan Africa,,36,Leukaemia,2024,1243009515,20750,15751,27335,10722,29538,46622
+964,1,,Micronesia/Polynesia,,36,Leukaemia,2024,1216671,48,44,53,26,57,86
+971,1,,Sub-Saharan Africa Hub,,36,Leukaemia,2024,1242547355,20748,15750,27333,10722,29538,46622
+972,1,,Caribbean hub,,36,Leukaemia,2024,7436238,489,337,709,370,918,1413
+973,1,,Latin America Hub,,36,Leukaemia,2024,642476230,41668,38541,45049,29684,80661,125544
+974,1,,"South, East and South-Eastern Asia Hub",,36,Leukaemia,2024,4369709788,217268,210886,223843,150985,407626,630317
+975,1,,"Northern Africa, Central and Western Asia Hub",,36,Leukaemia,2024,661759238,31232,28321,34442,21621,58635,91059
+976,1,,Pacific Islands Hub,,36,Leukaemia,2024,13038061,675,560,813,393,1035,1608
+981,1,,Very HDI country,,36,Leukaemia,2024,1663275211,220112,216394,223893,177585,470445,717190
+982,1,,High HDI country,,36,Leukaemia,2024,2776850196,170099,165146,175201,121871,328342,506906
+983,1,,Medium HDI country,,36,Leukaemia,2024,2350180779,78257,75332,81296,48616,133211,208779
+984,1,,Low HDI country,,36,Leukaemia,2024,1321003282,26302,21405,32319,12744,35109,55090
+985,1,,High HDI country (but China),,36,Leukaemia,2024,1371791325,83621,78084,89551,58615,158727,246165
+986,1,,Medium HDI country (but India),,36,Leukaemia,2024,899244989,28715,25451,32398,17912,49168,77396
+987,1,,High income,,36,Leukaemia,2024,1205954623,184632,182032,187269,150461,397737,605391
+988,1,,Upper middle income,,36,Leukaemia,2024,2545969854,161488,156912,166198,118225,317837,489972
+989,1,,Lower middle income,,36,Leukaemia,2024,3557651379,127479,121882,133333,81756,223082,348025
+990,1,,Low income,,36,Leukaemia,2024,771422655,19409,16059,23458,9183,25244,39568
+991,1,,WHO Africa region (AFRO),,36,Leukaemia,2024,1269183787,21944,16990,28343,11718,32247,50818
+992,1,,WHO Americas region (PAHO),,36,Leukaemia,2024,1047537649,114394,112510,116310,89574,239017,366482
+993,1,,WHO East Mediterranean region (EMRO),,36,Leukaemia,2024,824402419,32867,30129,35854,20693,56338,87712
+994,1,,WHO Europe region (EURO),,36,Leukaemia,2024,940420571,115317,111916,118821,90915,240775,367027
+995,1,,WHO South-East Asia region (SEARO),,36,Leukaemia,2024,2116127593,85569,82517,88734,54914,149474,232638
+996,1,,WHO Western Pacific region (WPRO),,36,Leukaemia,2024,1913637458,124679,121746,127683,93002,249256,383288
+900,1,,World,,39,All cancers,2024,8116361037,20636441,20456739,20817721,14553311,36739484,54244091
+903,1,,Africa,,39,All cancers,2024,1515140854,1216350,1148572,1288127,673162,1683917,2454199
+904,1,,Latin America and the Caribbean,,39,All cancers,2024,663466077,1581498,1544271,1619623,1078435,2726475,4004249
+905,1,,Northern America,,39,All cancers,2024,385295110,2765310,2755595,2775060,2319292,6055103,9055434
+906,1,,Eastern Asia,,39,All cancers,2024,1610503870,6545421,6511041,6579982,4425872,10833165,15806143
+908,1,,Europe,,39,All cancers,2024,745083827,4327528,4281288,4374268,3377006,8755047,13155077
+909,1,,Oceania,,39,All cancers,2024,46088720,274297,270035,278626,229538,597894,892948
+910,1,,Eastern Africa,,39,All cancers,2024,500703853,334990,308599,363638,169967,426874,627125
+911,1,,Middle Africa,,39,All cancers,2024,212915639,141050,128942,154295,69680,174659,255457
+912,1,,Northern Africa,,39,All cancers,2024,272131343,324353,308123,341438,206677,515417,748213
+913,1,,Southern Africa,,39,All cancers,2024,73138706,111917,109311,114585,72444,181053,263493
+914,1,,Western Africa,,39,All cancers,2024,456251333,304040,284949,324410,154394,385914,559911
+915,1,,Caribbean,,39,All cancers,2024,44444816,123884,117574,130532,81268,204645,301533
+916,1,,Central America,,39,All cancers,2024,183409963,274635,268217,281207,187861,476134,699154
+920,1,,South-Eastern Asia,,39,All cancers,2024,695149431,1160022,1124247,1196936,753265,1879117,2746426
+921,1,,South Central Asia,,39,All cancers,2024,2146282360,2285082,2258716,2311755,1360685,3352290,4860544
+922,1,,Western Asia,,39,All cancers,2024,309350822,480933,467795,494440,336056,856476,1269071
+923,1,,Eastern Europe,,39,All cancers,2024,285003035,1341582,1322074,1361378,973768,2489081,3705387
+924,1,,Northern Europe,,39,All cancers,2024,108964205,720386,714370,726452,595956,1561258,2358077
+925,1,,Southern Europe,,39,All cancers,2024,151253991,959227,949824,968723,746309,1937826,2916245
+926,1,,Western Europe,,39,All cancers,2024,199862613,1306333,1293629,1319162,1060973,2766882,4175368
+927,1,,Australia-New Zealand,,39,All cancers,2024,31927154,253602,250367,256879,217928,569616,851601
+928,1,,Melanesia,,39,All cancers,2024,12944906,17962,16914,19075,10282,25270,37005
+931,1,,South America,,39,All cancers,2024,435611306,1182979,1155759,1210840,809306,2045696,3003562
+935,1,,Asia,,39,All cancers,2024,4761286470,10471458,10387085,10556517,6875878,16921048,24682184
+940,1,,European Union (27),,39,All cancers,2024,450259541,2849059,2820260,2878152,2264690,5891484,8874687
+954,1,,Micronesia,,39,All cancers,2024,526929,1017,996,1039,361,799,1193
+957,1,,Polynesia,,39,All cancers,2024,689749,1716,1662,1772,967,2209,3149
+963,1,,Sub-Saharan Africa,,39,All cancers,2024,1243009515,891997,840942,946152,466485,1168500,1705986
+964,1,,Micronesia/Polynesia,,39,All cancers,2024,1216671,2733,2660,2809,1328,3008,4342
+971,1,,Sub-Saharan Africa Hub,,39,All cancers,2024,1242547355,896652,845330,951090,466485,1168500,1705986
+972,1,,Caribbean hub,,39,All cancers,2024,7436238,19334,17280,21632,13538,34146,50804
+973,1,,Latin America Hub,,39,All cancers,2024,642476230,1541388,1505630,1577995,1054883,2667839,3917686
+974,1,,"South, East and South-Eastern Asia Hub",,39,All cancers,2024,4369709788,9897426,9820829,9974620,6477178,15907525,23182686
+975,1,,"Northern Africa, Central and Western Asia Hub",,39,All cancers,2024,661759238,894093,863036,926268,605377,1528940,2247711
+976,1,,Pacific Islands Hub,,39,All cancers,2024,13038061,17591,16662,18572,9989,24434,35654
+981,1,,Very HDI country,,39,All cancers,2024,1663275211,9314694,9255976,9373785,7415774,19211038,28851967
+982,1,,High HDI country,,39,All cancers,2024,2776850196,7855880,7798260,7913926,5183312,12703280,18390188
+983,1,,Medium HDI country,,39,All cancers,2024,2350180779,2559710,2528813,2590985,1515549,3728235,5404736
+984,1,,Low HDI country,,39,All cancers,2024,1321003282,897809,842529,956716,438156,1095679,1595313
+985,1,,High HDI country (but China),,39,All cancers,2024,1371791325,2705308,2641329,2770837,1804311,4519638,6591002
+986,1,,Medium HDI country (but India),,39,All cancers,2024,899244989,997129,955512,1040559,589474,1439353,2080596
+987,1,,High income,,39,All cancers,2024,1205954623,7809574,7767810,7851562,6328292,16437870,24725207
+988,1,,Upper middle income,,39,All cancers,2024,2545969854,8131437,8074455,8188822,5459703,13450778,19563708
+989,1,,Lower middle income,,39,All cancers,2024,3557651379,4034958,3976657,4094114,2441111,6047926,8788472
+990,1,,Low income,,39,All cancers,2024,771422655,582534,542400,625637,278434,687915,998217
+991,1,,WHO Africa region (AFRO),,39,All cancers,2024,1269183787,958422,906045,1013827,511822,1283599,1874130
+992,1,,WHO Americas region (PAHO),,39,All cancers,2024,1047537649,4342339,4315113,4369736,3397207,8780326,13057796
+993,1,,WHO East Mediterranean region (EMRO),,39,All cancers,2024,824402419,803610,777880,830191,486031,1216481,1772226
+994,1,,WHO Europe region (EURO),,39,All cancers,2024,940420571,4726024,4669838,4782886,3667694,9493669,14249557
+995,1,,WHO South-East Asia region (SEARO),,39,All cancers,2024,2116127593,2616990,2586892,2647438,1590278,3917965,5687252
+996,1,,WHO Western Pacific region (WPRO),,39,All cancers,2024,1913637458,7180708,7139747,7221904,4899759,12046192,17601243
+900,1,,World,,40,All cancers excl. non-melanoma skin cancer,2024,8116361037,19498127,19327490,19670271,13545037,34131242,50476110
+903,1,,Africa,,40,All cancers excl. non-melanoma skin cancer,2024,1515140854,1187697,1119929,1259566,655980,1639353,2389539
+904,1,,Latin America and the Caribbean,,40,All cancers excl. non-melanoma skin cancer,2024,663466077,1497228,1460571,1534806,1013933,2559146,3761874
+905,1,,Northern America,,40,All cancers excl. non-melanoma skin cancer,2024,385295110,2171764,2164121,2179434,1769993,4636020,7008370
+906,1,,Eastern Asia,,40,All cancers excl. non-melanoma skin cancer,2024,1610503870,6475093,6440973,6509394,4368517,10684426,15590801
+908,1,,Europe,,40,All cancers excl. non-melanoma skin cancer,2024,745083827,4084307,4039447,4129665,3154908,8178428,12319859
+909,1,,Oceania,,40,All cancers excl. non-melanoma skin cancer,2024,46088720,209644,206380,212960,169388,443261,670205
+910,1,,Eastern Africa,,40,All cancers excl. non-melanoma skin cancer,2024,500703853,328149,301988,356576,166554,417960,614087
+911,1,,Middle Africa,,40,All cancers excl. non-melanoma skin cancer,2024,212915639,138502,126422,151736,68316,171086,250214
+912,1,,Northern Africa,,40,All cancers excl. non-melanoma skin cancer,2024,272131343,320271,304125,337274,203848,508099,737657
+913,1,,Southern Africa,,40,All cancers excl. non-melanoma skin cancer,2024,73138706,102482,99964,105064,65773,163917,238825
+914,1,,Western Africa,,40,All cancers excl. non-melanoma skin cancer,2024,456251333,298293,279350,318520,151489,378291,548756
+915,1,,Caribbean,,40,All cancers excl. non-melanoma skin cancer,2024,44444816,120365,114197,126866,78652,197883,291696
+916,1,,Central America,,40,All cancers excl. non-melanoma skin cancer,2024,183409963,264779,258065,271668,180328,456590,670823
+920,1,,South-Eastern Asia,,40,All cancers excl. non-melanoma skin cancer,2024,695149431,1144769,1109228,1181449,742198,1850587,2705207
+921,1,,South Central Asia,,40,All cancers excl. non-melanoma skin cancer,2024,2146282360,2258842,2232652,2285339,1343712,3308446,4797158
+922,1,,Western Asia,,40,All cancers excl. non-melanoma skin cancer,2024,309350822,468783,455817,482118,326408,831575,1233097
+923,1,,Eastern Europe,,40,All cancers excl. non-melanoma skin cancer,2024,285003035,1291184,1272158,1310495,932028,2381490,3550264
+924,1,,Northern Europe,,40,All cancers excl. non-melanoma skin cancer,2024,108964205,651627,645926,657379,531031,1392588,2113749
+925,1,,Southern Europe,,40,All cancers excl. non-melanoma skin cancer,2024,151253991,911447,902290,920697,703308,1825600,2753018
+926,1,,Western Europe,,40,All cancers excl. non-melanoma skin cancer,2024,199862613,1230049,1217757,1242465,988541,2578750,3902828
+927,1,,Australia-New Zealand,,40,All cancers excl. non-melanoma skin cancer,2024,31927154,189461,187039,191914,158063,415741,629971
+928,1,,Melanesia,,40,All cancers excl. non-melanoma skin cancer,2024,12944906,17450,16430,18534,9997,24512,35892
+931,1,,South America,,40,All cancers excl. non-melanoma skin cancer,2024,435611306,1112084,1085790,1139015,754953,1904673,2799355
+935,1,,Asia,,40,All cancers excl. non-melanoma skin cancer,2024,4761286470,10347487,10263812,10431844,6780835,16675034,24326263
+940,1,,European Union (27),,40,All cancers excl. non-melanoma skin cancer,2024,450259541,2690669,2662782,2718848,2118331,5511054,8323236
+954,1,,Micronesia,,40,All cancers excl. non-melanoma skin cancer,2024,526929,1017,996,1039,361,799,1193
+957,1,,Polynesia,,40,All cancers excl. non-melanoma skin cancer,2024,689749,1716,1662,1772,967,2209,3149
+963,1,,Sub-Saharan Africa,,40,All cancers excl. non-melanoma skin cancer,2024,1243009515,867426,816343,921705,452132,1131254,1651882
+964,1,,Micronesia/Polynesia,,40,All cancers excl. non-melanoma skin cancer,2024,1216671,2733,2659,2809,1328,3008,4342
+971,1,,Sub-Saharan Africa Hub,,40,All cancers excl. non-melanoma skin cancer,2024,1242547355,872082,820725,926652,452132,1131254,1651882
+972,1,,Caribbean hub,,40,All cancers excl. non-melanoma skin cancer,2024,7436238,19155,17115,21438,13392,33786,50282
+973,1,,Latin America Hub,,40,All cancers excl. non-melanoma skin cancer,2024,642476230,1457563,1422390,1493605,990634,2501131,3676206
+974,1,,"South, East and South-Eastern Asia Hub",,40,All cancers excl. non-melanoma skin cancer,2024,4369709788,9787433,9711418,9864043,6393132,15689936,22867873
+975,1,,"Northern Africa, Central and Western Asia Hub",,40,All cancers excl. non-melanoma skin cancer,2024,661759238,876162,845401,908043,591551,1493197,2196047
+976,1,,Pacific Islands Hub,,40,All cancers excl. non-melanoma skin cancer,2024,13038061,17081,16177,18036,9706,23680,34547
+981,1,,Very HDI country,,40,All cancers excl. non-melanoma skin cancer,2024,1663275211,8380432,8327270,8433933,6554109,16982440,25633282
+982,1,,High HDI country,,40,All cancers excl. non-melanoma skin cancer,2024,2776850196,7699732,7643023,7756862,5064339,12395340,17944984
+983,1,,Medium HDI country,,40,All cancers excl. non-melanoma skin cancer,2024,2350180779,2530070,2499381,2561135,1496667,3679381,5333953
+984,1,,Low HDI country,,40,All cancers excl. non-melanoma skin cancer,2024,1321003282,880176,825387,938602,429403,1072831,1562007
+985,1,,High HDI country (but China),,40,All cancers excl. non-melanoma skin cancer,2024,1371791325,2602837,2539617,2667630,1727386,4320391,6302775
+986,1,,Medium HDI country (but India),,40,All cancers excl. non-melanoma skin cancer,2024,899244989,981168,939632,1024540,579257,1412868,2042142
+987,1,,High income,,40,All cancers excl. non-melanoma skin cancer,2024,1205954623,6923690,6886436,6961145,5506417,14311807,21654440
+988,1,,Upper middle income,,40,All cancers excl. non-melanoma skin cancer,2024,2545969854,7946964,7891042,8003282,5315710,13078398,19025555
+989,1,,Lower middle income,,40,All cancers excl. non-melanoma skin cancer,2024,3557651379,3981675,3923849,4040353,2406172,5957632,8657802
+990,1,,Low income,,40,All cancers excl. non-melanoma skin cancer,2024,771422655,572236,532415,615035,273583,675187,979637
+991,1,,WHO Africa region (AFRO),,40,All cancers excl. non-melanoma skin cancer,2024,1269183787,932766,880420,988224,496593,1244077,1816748
+992,1,,WHO Americas region (PAHO),,40,All cancers excl. non-melanoma skin cancer,2024,1047537649,3664782,3641723,3687987,2783407,7193916,10768360
+993,1,,WHO East Mediterranean region (EMRO),,40,All cancers excl. non-melanoma skin cancer,2024,824402419,788702,763147,815112,476292,1191366,1735938
+994,1,,WHO Europe region (EURO),,40,All cancers excl. non-melanoma skin cancer,2024,940420571,4472303,4417684,4527598,3436721,8894099,13381161
+995,1,,WHO South-East Asia region (SEARO),,40,All cancers excl. non-melanoma skin cancer,2024,2116127593,2590121,2560193,2620399,1572270,3871487,5620103
+996,1,,WHO Western Pacific region (WPRO),,40,All cancers excl. non-melanoma skin cancer,2024,1913637458,7041736,7001439,7082265,4779235,11735047,17151916

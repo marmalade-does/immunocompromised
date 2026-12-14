@@ -1,0 +1,24 @@
+1. Cancer Invest. 2008 Jul;26(6):647-51. doi: 10.1080/07357900801905519.
+
+Prevalence of outpatient cancer treatment in the United States: estimates from 
+the Medical Panel Expenditures Survey (MEPS).
+
+Halpern MT(1), Yabroff KR.
+
+Author information:
+(1)Health Services Research, American Cancer Society, Atlanta, Georgia 30303, 
+USA. michael.halpern@cancer.org
+
+Little is known regarding the prevalence of outpatient cancer treatment in the 
+U.S. We analyzed nationally-representative data from the 2000-2004 Medical 
+Expenditure Panel Survey to estimate the number of U.S. cancer patients 
+receiving outpatient chemotherapy and/or radiation therapy annually. Each year, 
+over 1.1 million individuals are estimated to receive chemotherapy or radiation 
+therapy for cancer. Cancer patients younger than 65 receiving treatment who were 
+uninsured were less likely to receive chemotherapy or combined 
+chemotherapy/radiation therapy than were those with public or private insurance. 
+These estimates may be useful for understanding the burden of cancer care and 
+development of programs for cancer survivors.
+
+DOI: 10.1080/07357900801905519
+PMID: 18584358 [Indexed for MEDLINE]

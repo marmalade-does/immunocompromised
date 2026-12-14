@@ -1,0 +1,93 @@
+# Source: ERA(-EDTA) Registry Annual Report summary articles (open access, full-text JATS XML via Europe PMC REST fullTextXML; raw files data/raw/transplant/PREV_ERA_AR*_summary_PMC*.xml). 2009: "Renal replacement therapy in Europe - a summary of the 2009 ERA-EDTA Registry Annual Report", Clin Kidney J 2012 (PMC5783206) Table 6 "Prevalence of RRT p.m.p. on 31 December 2009 by treatment modality, unadjusted" Tx column and Table 7 "Renal transplantations performed p.m.p. in 2009". 2011: CKJ 2014 (PMC4377783) Tables 7-8 (prevalence Tx pmp, 31 Dec 2011) and Tables 9-10 (renal transplants performed pmp, 2011). Values are per million population (pmp), so ratio = prevalent pmp / transplants pmp (derived; same population denominator). 2022/2023 Europe-wide rows: derived from text ("39% were living with a functioning graft" x KRT prevalence pmp; transplant rate pmp) - approximate. "All countries" rows are ERA pooled values. Some rows: region (Spain, UK, Belgium). Accessed 2026-12-11.
+year,organ,country_region,dataset,prevalent_functioning_graft_pmp,annual_transplants_pmp,ratio_prevalent_to_annual
+2009,kidney,Austria,individual patient data,476,47.5,10.0
+2009,kidney,"Belgium, Dutch-speaking",individual patient data,466,37.2,12.5
+2009,kidney,"Belgium, French-speaking",individual patient data,484,36.6,13.2
+2009,kidney,Denmark,individual patient data,364,40.3,9.0
+2009,kidney,Finland,individual patient data,460,32.8,14.0
+2009,kidney,France (16 of 26 regions),individual patient data,473,40.6,11.7
+2009,kidney,Greece,individual patient data,215,14.9,14.4
+2009,kidney,Iceland,individual patient data,349,22.0,15.9
+2009,kidney,Italy (12 of 20 regions),individual patient data,273,20.1,13.6
+2009,kidney,Norway,individual patient data,591,60.5,9.8
+2009,kidney,Romania,individual patient data,35,6.5,5.4
+2009,kidney,Andalusia,individual patient data,468,46.4,10.1
+2009,kidney,Asturias,individual patient data,570,42.4,13.4
+2009,kidney,Basque country,individual patient data,628,52.4,12.0
+2009,kidney,Canary Islands,individual patient data,461,46.9,9.8
+2009,kidney,Cantabria,individual patient data,476,77.9,6.1
+2009,kidney,Castille and Leon,individual patient data,490,35.1,14.0
+2009,kidney,Castille-La Mancha,individual patient data,491,40.7,12.1
+2009,kidney,Catalonia,individual patient data,591,70.1,8.4
+2009,kidney,Extremadura,individual patient data,427,40.7,10.5
+2009,kidney,Galicia,individual patient data,489,45.4,10.8
+2009,kidney,Valencian region,individual patient data,445,41.4,10.7
+2009,kidney,Sweden,individual patient data,497,42.0,11.8
+2009,kidney,The Netherlands,individual patient data,508,50.0,10.2
+2009,kidney,"UK, all countries",individual patient data,348,41.9,8.3
+2009,kidney,"UK, England",individual patient data,343,43.6,7.9
+2009,kidney,"UK, Northern Ireland",individual patient data,356,24.6,14.5
+2009,kidney,"UK, Scotland",individual patient data,414,34.8,11.9
+2009,kidney,"UK, Wales",individual patient data,337,33.7,10.0
+2009,kidney,Bosnia and Herzegovina,aggregated data,47,5.7,8.2
+2009,kidney,Bulgaria,aggregated data,60,4.4,13.6
+2009,kidney,Croatia,aggregated data,261,37.6,6.9
+2009,kidney,Estonia,aggregated data,294,39.7,7.4
+2009,kidney,France (20 of 26 regions),aggregated data,507,44.7,11.3
+2009,kidney,FYR of Macedonia,aggregated data,75,5.4,13.9
+2009,kidney,Latvia,aggregated data,206,25.8,8.0
+2009,kidney,Montenegro,aggregated data,47,17.4,2.7
+2009,kidney,Poland,aggregated data,250,20.6,12.1
+2009,kidney,Portugal,aggregated data,545,55.8,9.8
+2009,kidney,Russia,aggregated data,37,5.8,6.4
+2009,kidney,Serbia,aggregated data,112,12.9,8.7
+2009,kidney,Spain (17 of 19 regions),aggregated data,495,49.8,9.9
+2009,kidney,Turkey,aggregated data,103,26.6,3.9
+2009,kidney,Ukraine,aggregated data,13,2.4,5.4
+2011,kidney,Austria,individual patient data,500.3,44.6,11.2
+2011,kidney,"Belgium, Dutch-speaking",individual patient data,491.1,39.7,12.4
+2011,kidney,"Belgium, French-speaking",individual patient data,531.0,44.6,11.9
+2011,kidney,Bosnia and Herzegovina,individual patient data,46.5,6.3,7.4
+2011,kidney,Denmark,individual patient data,398.6,41.4,9.6
+2011,kidney,Finland,individual patient data,473.8,32.7,14.5
+2011,kidney,France,individual patient data,462.2,43.6,10.6
+2011,kidney,Greece,individual patient data,220.5,17.8,12.4
+2011,kidney,Iceland,individual patient data,410.6,34.5,11.9
+2011,kidney,Norway,individual patient data,628.7,61.0,10.3
+2011,kidney,Romania,individual patient data,47.0,8.1,5.8
+2011,kidney,Serbia,individual patient data,101.7,15.6,6.5
+2011,kidney,Andalusia,individual patient data,509.7,49.9,10.2
+2011,kidney,Aragon,individual patient data,576.5,57.9,10.0
+2011,kidney,Asturias,individual patient data,587.2,49.9,11.8
+2011,kidney,Basque Country,individual patient data,645.1,55.3,11.7
+2011,kidney,Cantabria,individual patient data,545.9,80.9,6.7
+2011,kidney,Castille and Leon,individual patient data,522.3,40.4,12.9
+2011,kidney,Castille-La Mancha,individual patient data,526.8,38.7,13.6
+2011,kidney,Catalonia,individual patient data,636.4,76.8,8.3
+2011,kidney,Extremadura,individual patient data,460.9,46.9,9.8
+2011,kidney,Galicia,individual patient data,545.8,53.1,10.3
+2011,kidney,Valencian region,individual patient data,463.3,37.5,12.4
+2011,kidney,Sweden,individual patient data,519.6,45.2,11.5
+2011,kidney,The Netherlands,individual patient data,526.4,51.6,10.2
+2011,kidney,"UK, all countries",individual patient data,419.7,43.7,9.6
+2011,kidney,England,individual patient data,418.7,43.9,9.5
+2011,kidney,Northern Ireland,individual patient data,393.0,63.0,6.2
+2011,kidney,Scotland,individual patient data,430.6,32.2,13.4
+2011,kidney,Wales,individual patient data,454.5,48.6,9.4
+2011,kidney,All countries,individual patient data,413.1,41.5,10.0
+2011,kidney,Albania,aggregated data,74.0,3.9,19.0
+2011,kidney,Croatia,aggregated data,347.5,53.7,6.5
+2011,kidney,Estonia,aggregated data,302.2,32.8,9.2
+2011,kidney,France,aggregated data,484.8,46.3,10.5
+2011,kidney,Latvia,aggregated data,276.1,36.1,7.6
+2011,kidney,Montenegro,aggregated data,127.4,3.2,39.8
+2011,kidney,Poland,aggregated data,240.6,27.0,8.9
+2011,kidney,Portugal,aggregated data,609.7,50.2,12.1
+2011,kidney,Russia,aggregated data,41.5,6.8,6.1
+2011,kidney,Slovenia,aggregated data,294.3,22.4,13.1
+2011,kidney,Spain,aggregated data,537.5,52.9,10.2
+2011,kidney,Turkey,aggregated data,95.4,47.5,2.0
+2011,kidney,Ukraine,aggregated data,17.2,1.4,12.3
+2011,kidney,All countries,aggregated data,206.6,27.5,7.5
+2022,kidney,ERA all countries (Europe-wide),text-derived,419,40,10.5
+2023,kidney,ERA all countries (Europe-wide),text-derived,429,43,10.0

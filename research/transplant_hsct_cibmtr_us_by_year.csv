@@ -1,0 +1,27 @@
+# Source: CIBMTR US Summary Slides 2025 (file 2025-Summary-Slides-Final-for-WEB-Nov26.pptx, slide 3 'First cellular therapies in US, per year, 1980-2024'; https://cibmtr.org/Files/Summary-Slides--Reports/2025-Summary-Slides-Final-for-WEB-Nov26.pptx, accessed 2026-12-11). Slide is a raster image with no data labels: allo/auto values below were READ BY EYE from the line chart (gridlines every 2,000) - DERIVED, uncertainty approx +/-200. They count FIRST HCT in recipients registered with CIBMTR (allogeneic reporting to SCTOD is mandatory in the US; autologous reporting is not, so registered auto counts undercount true US auto activity - cf. CIBMTR 'estimated' 13,924 auto in 2018). Exact text-reported values (D'Souza 2020 BBMT PMC7404814; Auletta 2022 TCT PMC9840526) are in the exact_* columns where available.
+year,allo_first_chartread,auto_first_chartread,exact_allo,exact_auto,exact_total,exact_source,notes
+2000,3700,4850,,,,,
+2001,3800,4850,,,,,
+2002,4100,4900,,,,,
+2003,4300,5100,,,,,
+2004,4600,5750,,,,,
+2005,4950,6000,,,,,
+2006,5150,6200,,,,,
+2007,5450,6000,,,,,
+2008,6050,7200,,,,,
+2009,6400,7850,,,,,
+2010,6600,8450,,,,,
+2011,7000,9100,,,,,
+2012,7300,9550,,,,,
+2013,7850,9950,,,,,
+2014,7900,10200,,,,,
+2015,8100,11100,,,,,
+2016,8150,11400,,,,,
+2017,8450,11750,,,,,
+2018,8650,11950,8649,13924,,"D'Souza et al. BBMT 2020 (PMC7404814)","'In 2018, there were an estimated 13,924 autologous, 2,371 HLA-matched related donor, 4,309 unrelated adult donor, 1,503 haploidentical ... and 466 cord blood transplants performed in the US' - exact_allo is the sum of the four allo categories (derived; may omit other-related donors)"
+2019,8750,12150,9299,14236,23535,"Auletta et al. TCT 2022 (PMC9840526)","'In 2019, a total of 23,535 transplantations were reported'; 'Among the 9,299 allogeneic HCTs performed'; exact_auto = 23,535 - 9,299 (derived)"
+2020,8300,11550,,,,,COVID-19 dip
+2021,8500,11900,,,,,
+2022,8550,11850,,,,,
+2023,9350,11700,,,,,
+2024,9550,11400,,,,,"CAR-T first infusions ~5,500 in 2024 (chart-read)"

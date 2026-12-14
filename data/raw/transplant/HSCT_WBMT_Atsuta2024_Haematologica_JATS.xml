@@ -1,0 +1,470 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE article PUBLIC "-//NLM//DTD JATS (Z39.96) Journal Publishing DTD v1.0 20120330//EN" "http://jats.nlm.nih.gov/publishing/1.0/JATS-journalpublishing1.dtd">
+<article article-type="research-article" dtd-version="1.0" xml:lang="en" xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<front>
+<journal-meta>
+<journal-id journal-id-type="publisher-id">HAEMA</journal-id>
+<journal-title-group>
+<journal-title>Haematologica</journal-title>
+<abbrev-journal-title>Haematol-Hematol J</abbrev-journal-title>
+</journal-title-group>
+<issn pub-type="epub">1592-8721</issn>
+<publisher>
+<publisher-name>Fondazione Ferrata Storti</publisher-name>
+</publisher>
+</journal-meta>
+<article-meta>
+<article-id pub-id-type="doi">10.3324/haematol.2024.285002</article-id>
+<article-categories>
+<subj-group subj-group-type="heading">
+<subject>Article - Hematopoietic Cell Therapy</subject>
+</subj-group>
+</article-categories>
+<title-group>
+<article-title>Continuous and differential improvement in worldwide access to hematopoietic cell transplantation: activity has doubled in a decade with a notable increase in unrelated and non-identical related donors</article-title>
+</title-group>
+<contrib-group><contrib contrib-type="author" corresp="yes">
+<name><surname>Atsuta</surname><given-names>Yoshiko</given-names></name>
+<xref ref-type="aff" rid="aff001"><sup>1</sup></xref>
+<xref ref-type="aff" rid="aff002"><sup>2</sup></xref>
+<xref ref-type="corresp" rid="cor1"/>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Baldomero</surname><given-names>Helen</given-names></name>
+<xref ref-type="aff" rid="aff003"><sup>3</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Neumann</surname><given-names>Daniel</given-names></name>
+<xref ref-type="aff" rid="aff004"><sup>4</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Sureda</surname><given-names>Anna</given-names></name>
+<xref ref-type="aff" rid="aff005"><sup>5</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>DeVos</surname><given-names>Jakob D.</given-names></name>
+<xref ref-type="aff" rid="aff006"><sup>6</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Iida</surname><given-names>Minako</given-names></name>
+<xref ref-type="aff" rid="aff007"><sup>7</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Karduss</surname><given-names>Amado</given-names></name>
+<xref ref-type="aff" rid="aff008"><sup>8</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Purtill</surname><given-names>Duncan</given-names></name>
+<xref ref-type="aff" rid="aff009"><sup>9</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Elhaddad</surname><given-names>Alaa M.</given-names></name>
+<xref ref-type="aff" rid="aff0010"><sup>10</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Bazuaye</surname><given-names>Nosa G.</given-names></name>
+<xref ref-type="aff" rid="aff0011"><sup>11</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Bonfim</surname><given-names>Carmem</given-names></name>
+<xref ref-type="aff" rid="aff0012"><sup>12</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>de la Camara</surname><given-names>Rafael</given-names></name>
+<xref ref-type="aff" rid="aff0013"><sup>13</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Chaudhri</surname><given-names>Naeem A.</given-names></name>
+<xref ref-type="aff" rid="aff0014"><sup>14</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Ciceri</surname><given-names>Fabio</given-names></name>
+<xref ref-type="aff" rid="aff0015"><sup>15</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Correa</surname><given-names>Cinthya</given-names></name>
+<xref ref-type="aff" rid="aff0016"><sup>16</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Frutos</surname><given-names>Cristobal</given-names></name>
+<xref ref-type="aff" rid="aff0017"><sup>17</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Galeano</surname><given-names>Sebastian</given-names></name>
+<xref ref-type="aff" rid="aff0018"><sup>18</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Garderet</surname><given-names>Laurent</given-names></name>
+<xref ref-type="aff" rid="aff0019"><sup>19</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Gonzalez-Ramella</surname><given-names>Oscar</given-names></name>
+<xref ref-type="aff" rid="aff0020"><sup>20</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Greco</surname><given-names>Raffaella</given-names></name>
+<xref ref-type="aff" rid="aff0021"><sup>21</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Hamad</surname><given-names>Nada</given-names></name>
+<xref ref-type="aff" rid="aff0022"><sup>22</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Hazenberg</surname><given-names>Mette D.</given-names></name>
+<xref ref-type="aff" rid="aff0023"><sup>23</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Horowitz</surname><given-names>Mary M.</given-names></name>
+<xref ref-type="aff" rid="aff006"><sup>6</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Kalwak</surname><given-names>Krzysztof</given-names></name>
+<xref ref-type="aff" rid="aff0024"><sup>24</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Ko</surname><given-names>Bor-Sheng</given-names></name>
+<xref ref-type="aff" rid="aff0025"><sup>25</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Kodera</surname><given-names>Yoshihisa</given-names></name>
+<xref ref-type="aff" rid="aff007"><sup>7</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Koh</surname><given-names>Mickey B.C.</given-names></name>
+<xref ref-type="aff" rid="aff0026"><sup>26</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Liu</surname><given-names>Kaiyan</given-names></name>
+<xref ref-type="aff" rid="aff0027"><sup>27</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>McLornan</surname><given-names>Donal P.</given-names></name>
+<xref ref-type="aff" rid="aff0028"><sup>28</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Moon</surname><given-names>Joon Ho</given-names></name>
+<xref ref-type="aff" rid="aff0029"><sup>29</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Neven</surname><given-names>Benedicte</given-names></name>
+<xref ref-type="aff" rid="aff0030"><sup>30</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Okamoto</surname><given-names>Shinichiro</given-names></name>
+<xref ref-type="aff" rid="aff0031"><sup>31</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Pasquini</surname><given-names>Marcelo C.</given-names></name>
+<xref ref-type="aff" rid="aff006"><sup>6</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Passweg</surname><given-names>Jakob R.</given-names></name>
+<xref ref-type="aff" rid="aff003"><sup>3</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Paulson</surname><given-names>Kristjan</given-names></name>
+<xref ref-type="aff" rid="aff0032"><sup>32</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Rondelli</surname><given-names>Damiano</given-names></name>
+<xref ref-type="aff" rid="aff0033"><sup>33</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Ruggeri</surname><given-names>Annalisa</given-names></name>
+<xref ref-type="aff" rid="aff0034"><sup>34</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Seber</surname><given-names>Adriana</given-names></name>
+<xref ref-type="aff" rid="aff0035"><sup>35</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Snowden</surname><given-names>John A.</given-names></name>
+<xref ref-type="aff" rid="aff0036"><sup>36</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Srivastava</surname><given-names>Alok</given-names></name>
+<xref ref-type="aff" rid="aff0037"><sup>37</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Szer</surname><given-names>Jeff</given-names></name>
+<xref ref-type="aff" rid="aff0038"><sup>38</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Weisdorf</surname><given-names>Daniel</given-names></name>
+<xref ref-type="aff" rid="aff0039"><sup>39</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Worel</surname><given-names>Nina</given-names></name>
+<xref ref-type="aff" rid="aff0040"><sup>40</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Greinix</surname><given-names>Hildegard</given-names></name>
+<xref ref-type="aff" rid="aff0041"><sup>41</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Saber</surname><given-names>Wael</given-names></name>
+<xref ref-type="aff" rid="aff006"><sup>6</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Aljurf</surname><given-names>Mahmoud</given-names></name>
+<xref ref-type="aff" rid="aff0014"><sup>14</sup></xref>
+</contrib>
+<contrib contrib-type="author">
+<name><surname>Niederwieser</surname><given-names>Dietger</given-names></name>
+<xref ref-type="aff" rid="aff0042"><sup>42</sup></xref>
+<role>for the Worldwide Network of Blood Marrow Transplantation</role>
+</contrib>
+<role><bold>Contributions</bold>: <italic>YA, HB, and DNi designed the study. DNe, ASu, JDD, MI, AK, DP, AME, NGB, RDLC, NAC, FC, CC, OGR, RG, KK, OSK, KL, DML, MH, JHM, BN, SO, KP, BS, JAS and ASr contributed data and assured quality of the data given to the analysis. YA, HB, and DNi analyzed data. CB, CF, NH, MMH, MCP, JRP, DR, ASe, JS, DW, LG, YK, WS, SG, MK, AR, NW, HG, and MA contributed in data interpretation. YA, HB, and DNi drafted, and DNe, ASu, JDD, MI, AK, DP, AME, NGB, RDLC, NAC, FC, CC, OGR, RG, KK, OSK, KL, DML, MH, JHM, BN, SO, KP, BS, JAS, ASr, CB, CF, NH, MMH, JRP, MCP, DR, ASe, JS, DW, LG, YK, WS, SG, MK, AR, NW, HG, and MA reviewed and edited the manuscript.</italic></role>
+</contrib-group>
+<aff id="aff001"><label>1</label>Japanese Data Center for Hematopoietic Cell Transplantation, Nagakute, Japan</aff>
+<aff id="aff002"><label>2</label>Department of Registry Science for Transplant and Cellular Therapy, <institution>Aichi Medical University School of Medicine</institution>, Nagakute, Japan</aff>
+<aff id="aff003"><label>3</label>The Worldwide Network of Blood and Marrow Transplantation (WBMT) Transplant Activity Survey Office, <institution>University Hospital</institution>, Basel, Switzerland</aff>
+<aff id="aff004"><label>4</label><institution>Institute of Medical Informatics</institution>, Statistics and Epidemiology, <institution>University of Leipzig</institution>, Leipzig, <addr-line>Germany</addr-line></aff>
+<aff id="aff005"><label>5</label>Clinical Hematology Department, Institut Catal&#x00E0; d&#x2019;Oncologia - L&#x2019;Hospitalet, IDIBELL, <institution>Universitat de Barcelona</institution>, Barcelona, <addr-line>Spain</addr-line></aff>
+<aff id="aff006"><label>6</label><institution>Center for International Blood and Marrow Transplant Research, Medical College of Wisconsin</institution>, Milwaukee, WI, USA</aff>
+<aff id="aff007"><label>7</label>Department of Promotion for Blood and Marrow Transplantation, <institution>Aichi Medical University School of Medicine</institution>, Nagakute, Japan</aff>
+<aff id="aff008"><label>8</label><institution>Instituto de Cancerolog&#x00ED;a-Cl&#x00ED;nica Las Am&#x00E9;ricas</institution>, Medell&#x00ED;n, Colombia</aff>
+<aff id="aff009"><label>9</label>Hematology Department, Fiona Stanley Hospital, Murdoch, Perth, Western Australia, <addr-line>Australia</addr-line></aff>
+<aff id="aff0010"><label>10</label><addr-line>Department of Pediatric Oncology and Stem Cell Transplantation Unit</addr-line>, <institution>Cairo University</institution>, Cairo, Egypt</aff>
+<aff id="aff0011"><label>11</label>Department of Hematology and Blood Transfusion, <institution>University of Benin Teaching Hospital</institution>, Edo State, Nigeria</aff>
+<aff id="aff0012"><label>12</label>Pele Pequeno Principe Research Institute/Pediatric Blood and Marrow Transplantation Program Hospital Pequeno Principe, Curitiba, <addr-line>Brazil</addr-line></aff>
+<aff id="aff0013"><label>13</label>Hematology Department, Hospital de la Princesa, Madrid, <addr-line>Spain</addr-line></aff>
+<aff id="aff0014"><label>14</label>Oncology Center, King Faisal Specialist Hospital and Research Center, Riyadh, Saudi Arabia</aff>
+<aff id="aff0015"><label>15</label>Ospedale San Raffaele s.r.l., Hematology and BMT, Milano, <addr-line>Italy</addr-line></aff>
+<aff id="aff0016"><label>16</label>Hospital Israelita Albert Einstein, Sao Paula, <addr-line>Brazil</addr-line></aff>
+<aff id="aff0017"><label>17</label><institution>Instituto de Previsi&#x00F3;n Social</institution>, Asunci&#x00F3;n, Paraguay</aff>
+<aff id="aff0018"><label>18</label>Hospital Brit&#x00E1;nico, Montevideo, Uruguay</aff>
+<aff id="aff0019"><label>19</label>Sorbonne Universit&#x00E9;, Service d&#x2019;H&#x00E9;matologie et Th&#x00E9;rapie Cellulaire, H&#x00F4;pitalPiti&#x00E9; Salp&#x00EA;tri&#x00E8;re, AP-HP, Paris, <addr-line>France</addr-line></aff>
+<aff id="aff0020"><label>20</label>Hospital Civil de Guadalajara, Dr Juan I Menchaca, Guadalajara, Mexico</aff>
+<aff id="aff0021"><label>21</label>Unit of Hematology and Bone Marrow Transplantation, IRCCS San Raffaele Hospital, Milan, <addr-line>Italy</addr-line></aff>
+<aff id="aff0022"><label>22</label><addr-line>Hematology Clinical Research Unit</addr-line>, St. Vincent&#x2019;s Health Network, Kinghorn Cancer Center, Sydney, New South Wales, <addr-line>Australia</addr-line></aff>
+<aff id="aff0023"><label>23</label>Department of Hematology, <institution>Amsterdam University Medical Centers</institution>, Location Academic Medical Center, <institution>University of Amsterdam</institution>, Amsterdam, the Netherlands</aff>
+<aff id="aff0024"><label>24</label>Department of Pediatric Hematology, Oncology and BMT, <institution>Wroclaw Medical University</institution>, Wroclaw, Poland</aff>
+<aff id="aff0025"><label>25</label>Department of Internal Medicine, <institution>National Taiwan University Hospital</institution>, Taipei, Taiwan</aff>
+<aff id="aff0026"><label>26</label><institution>Institute for Infection and Immunity St. George&#x2019;s Hospital and Medical School, University of London</institution>, London, UK</aff>
+<aff id="aff0027"><label>27</label>Department of Hematology, <institution>Peking University Institute of Hematology</institution>, Beijing, <addr-line>China</addr-line></aff>
+<aff id="aff0028"><label>28</label><institution>Department of Hematology, University College Hospital</institution>, London, UK</aff>
+<aff id="aff0029"><label>29</label>Division of Hematology-Oncology, Department of Internal Medicine, <institution>Kyungpook National University Hospital</institution>, Daegu, Republic of Korea</aff>
+<aff id="aff0030"><label>30</label>Service d&#x2019;Immunologie-H&#x00E9;matologie et Rhumatologie P&#x00E9;diatrique, H&#x00F4;pital Necker-Enfants Malades, Assistance Publique des H&#x00F4;pitaux de Paris, INSERM, Paris, <addr-line>France</addr-line></aff>
+<aff id="aff0031"><label>31</label>Division of Hematology, Department of Medicine, <institution>Keio University School of Medicine</institution>, Tokyo, Japan</aff>
+<aff id="aff0032"><label>32</label><institution>Section of Hematology/Oncology, Department of Internal Medicine, Max Rady College of Medicine, the University of Manitoba</institution>, Winnipeg, Manitoba, Canada</aff>
+<aff id="aff0033"><label>33</label>Division of Hematology/Oncology, <institution>University of Illinois at Chicago</institution>, Chicago, IL, USA</aff>
+<aff id="aff0034"><label>34</label><addr-line>Hematology and BMT Unit</addr-line>, <institution>San Raffaele Scientific Institute</institution>, Milano, <addr-line>Italy</addr-line></aff>
+<aff id="aff0035"><label>35</label>Department of Medicine, <institution>Universidade Federal de Sao Paulo Escola Paulista de Medicina</institution>, Sao Paulo, <addr-line>Brazil</addr-line></aff>
+<aff id="aff0036"><label>36</label>Department of Hematology, Sheffield Teaching Hospitals NHS Foundation Trust, Sheffield, UK</aff>
+<aff id="aff0037"><label>37</label><institution>Department of Hematology, Christian Medical College Hospital</institution>, Vellore, <addr-line>India</addr-line></aff>
+<aff id="aff0038"><label>38</label>Clinical Hematology at Peter MacCallum Cancer Center and the Royal Melbourne Hospital, Melbourne, Victoria, <addr-line>Australia</addr-line></aff>
+<aff id="aff0039"><label>39</label>Division of Hematology, Oncology and Transplantation, Department of Medicine, <institution>University of Minnesota</institution>, Minneapolis, MN, USA</aff>
+<aff id="aff0040"><label>40</label>Department of Transfusion Medicine and Cell Therapy, <institution>Medical University of Vienna</institution>, Vienna, <addr-line>Austria</addr-line></aff>
+<aff id="aff0041"><label>41</label>Division of Hematology, <institution>Medical University of Graz</institution>, Graz, <addr-line>Austria</addr-line></aff>
+<aff id="aff0042"><label>42</label><institution>University of Leipzig</institution>, Leipzig, <addr-line>Germany</addr-line></aff>
+<author-notes>
+<corresp id="cor1">Y. Atsuta <email>y-atsuta@jdchct.or.jp</email></corresp>
+<fn><p><bold>Disclosures</bold></p>
+<p><italic>YA reports consulting fees from JCR Pharmaceuticals Co., Ltd. and Kyowa Kirin Co., Ltd.; lecture fees from Otsuka Pharmaceutical Co., Ltd, Chugai Pharmaceutical Co., Ltd., Novartis Pharma KK and AbbVie GK; and honorarium from Meiji Seika Pharma Co, Ltd. MI is affiliated with the Department of Promotion for Blood and Marrow Transplantation at the Aichi Medical University School of Medicine, and the department is endowed by AIR WATER INC., Clinigen K.K., and JCR Pharmaceuticals Co., Ltd. CF reports support for attending meetings from Casa Bollar; and support for attending meetings and travel from Diaz Gill Lab and Prosalud. LG reports consulting fees from Sanofi, Janssen Pharmaceutical, Bristol Myers Squibb, and GlaxoSmithKline Pharmaceuticals; and support for attending meetings and travel from Pfizer and Sanofi. KK reports honoraria from Pierre Fabre, medac, and Novartis. JAS reports consulting fees from Jazz Pharmaceuticals, Medac Pharma and Vertex Pharmaceuticals, and participation in a Data Safety Monitoring Board in Kiadis Pharma. All others authors have no conflicts of interest to disclose.</italic></p></fn>
+</author-notes>
+<pub-date pub-type="epub">
+<day>09</day>
+<month>05</month>
+<year>2024</year>
+</pub-date>
+<pub-date pub-type="collection">
+<day>01</day>
+<month>10</month>
+<year>2024</year>
+</pub-date>
+<volume>109</volume>
+<issue>10</issue>
+<fpage>3282</fpage>
+<lpage>3294</lpage>
+<history>
+<date date-type="received">
+<day>07</day>
+<month>01</month>
+<year>2024</year>
+</date>
+<date date-type="accepted">
+<day>30</day>
+<month>04</month>
+<year>2024</year>
+</date>
+</history>
+<permissions>
+<copyright-statement>Copyright&#x00A9; 2024 Ferrata Storti Foundation</copyright-statement>
+<license license-type="open-access" xlink:href="http://creativecommons.org/licenses/by-nc/4.0/">
+<license-p>This article is distributed under the terms of the Creative Commons Attribution Noncommercial License (<uri xlink:href="http://creativecommons.org/licenses/by-nc/4.0/">by-nc 4.0</uri>) which permits any noncommercial use, distribution, and reproduction in any medium, provided the original author(s) and source are credited.</license-p>
+</license>
+</permissions>
+<abstract>
+<p>Promoting access to and excellence in hematopoietic cell transplantation (HCT) by collecting and disseminating data on global HCT activities is one of the principal activities of the Worldwide Network for Blood and Marrow Transplantation, a non-governmental organization in working relations with the World Health Organization. HCT activities are recorded annually by member societies, national registries and individual centers including indication, donor type (allogeneic/autologous), donor match and stem cell source (bone marrow/peripheral blood stem cells/cord blood). In 2018, 1,768 HCT teams in 89 countries (6 World Health Organization regions) reported 93,105 (48,680 autologous and 44,425 allogeneic) HCT. Major indications were plasma cell disorders and lymphoma for autologous, and acute leukemias and MDS/MPN for allogeneic HCT. HCT numbers increased from 48,709 in 2007. Notable increases were seen for autoimmune diseases in autologous and hemoglobinopathies in allogeneic HCT. The number of allogeneic HCT more than doubled with significant changes in donor match. While HCT from HLA-identical siblings has seen only limited growth, HCT from non-identical related donors showed significant increase worldwide. Strongest correlation between economic growth indicator of gross national income/capita and HCT activity/10 million population was observed for autologous HCT (correlation coefficient [r]=0.79). HCT from unrelated donors showed strong correlation (r=0.68), but only moderate correlation was detected from related donors (r=0.48 for HLA-identical sibling; r=0.45 for other). The use of HCT doubled in about a decade worldwide at different speed and with significant changes regarding donor match as a sign of improved access to HCT worldwide. Although narrowing, significant gaps remain between developing and non-developing countries.</p>
+</abstract>
+<funding-group>
+<funding-statement><bold>Funding</bold>: <italic>Funding for this study was indirectly provided by support of the WBMT. Funding was solely to support the study; no individual payment was made to any of the persons involved in the study.</italic></funding-statement>
+</funding-group>
+<counts>
+<fig-count count="4"/>
+<table-count count="3"/>
+<equation-count count="0"/>
+<ref-count count="49"/>
+<page-count count="13"/>
+</counts>
+</article-meta>
+</front>
+<body>
+<sec id="sec1-1">
+<title>Introduction</title>
+<p>After more than 65 years from the first attempt, hematopoietic cell transplantation (HCT) remains the only curative treatment for many malignant and non-malignant hematologic disorders.<sup><xref ref-type="bibr" rid="ref1">1</xref></sup> Destruction of malignant cells by intensive preparative regimens, the replacement of a diseased hematopoietic system and the induction of immunological reactions against tumor cells are key mechanisms for the curative success of allogeneic HCT. Autologous HCT was first reported in the 1980s and used to facilitate maximal chemo-/radiotherapy dosing and to restore the hematopoietic system. Recently, autologous HCT has also been used to correct genetic aberrations with gene modified/edited hematopoietic stem cells.<sup><xref ref-type="bibr" rid="ref2">2</xref></sup></p>
+<p>Newer developments have extended HCT to elderly or frail patients with the introduction of reduced or non-myeloablative preparative regimens and to patients lacking a matched donor with the use of mismatched related donors and cyclophosphamide post-transplant. Since the beginning of the new millennium, improvements in supportive care have in addition reduced morbidity and mortality.<sup><xref ref-type="bibr" rid="ref3 ref4 ref5">3-5</xref></sup> The lack of alternative curative treatments contributed to the continuous increase and diffusion of HCT worldwide reaching 1.5 million procedures since 1957.<sup><xref ref-type="bibr" rid="ref6 ref7 ref8">6-8</xref></sup> However, despite its increasing application and ease of access, HCT continues to be a highly specialized and expensive treatment, that requires extensive experience, significant infrastructure and a multidisciplinary team of specialists.</p>
+<p>Increasing specialization and complexity of health care systems still threaten the equity of access to global HCT. Having declared the transplantation of organs, cells and tissues a global priority, the World Health Organization (WHO; www. who.org) formed a task force to evaluate continuously equity of access, quality, safety and evolving trends. The Worldwide Network for Blood and Marrow Transplantation (WBMT; <ext-link ext-link-type="uri" xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="www.wbmt.org">www.wbmt.org</ext-link>), a non-governmental organization (NGO) in working relation with the WHO, was established with the mission to support excellence in HCT worldwide. Regular activity reporting is of fundamental importance in a quality management system and one of the major tasks of the WBM T. <sup><xref ref-type="bibr" rid="ref6 ref7 ref8">6-8</xref></sup> Up-to-date information on indications, use of different technologies, donor types and trends over time will provide the basis for computing worldwide HCT utilization in different diseases (and indirect information on non-HCT treatments) as previously described for multiple myeloma (MM) and acute myeloid leukemia (AML).<sup><xref ref-type="bibr" rid="ref9">9</xref></sup> <sup>,<xref ref-type="bibr" rid="ref10">10</xref></sup> The global activity surveys help support physicians to provide patient counseling and guide health care agencies&#x2019; to build the required infrastructure plans. Informed by the surveys, WBMT aims at narrowing the gaps by conducting workshops to promote and support the development of new HCT programs, and to optimize existing programs.<sup><xref ref-type="bibr" rid="ref11">11</xref>,<xref ref-type="bibr" rid="ref12">12</xref></sup> Sharing accumulated experiences, successes and setbacks continue to be a cornerstone for improving access and outcomes of HCT.</p>
+<p>Biennial reports were published by the WBMT from 2006 on. Up to 2016, a major but differential activity increase was described across all regions, higher in developing as compared to developed countries. Despite narrowing, gaps remained especially in the Africa and Eastern Mediterranean region. With this survey, we would like to report the developments up to the year 2018 and discuss opportunities to improve the access to HCT further.</p></sec>
+<sec id="sec1-2">
+<title>Methods</title>
+<sec id="sec2-1">
+<title>Study design</title>
+<p>This retrospective observational study involved the worldwide HCT activity from the first published series of bone marrow transplants collected from the scientific literature and from member societies for very early transplants. After 2006, activities were obtained annually through the WBMT network using a unified center-based reporting system. Since 2007, reports on HCT activity from all WHO regions are being continued. The total number of HCT available in the registry were computed summing up the reports from 2006 to 2018. HCT activity analysis by WHO regions are performed comparing 2018 to 2007. Details of data collection and validation is described in the <italic>Online Supplementary Appendix</italic>.</p>
+<p>Main outcome measures were the spread of HCT over time and transplants by donor type, country of origin, and WHO region. Secondary outcome measures were to document any trends in the number of HCT by donor type or region, to classify these trends, and quantify differences in the use of autologous or allogeneic HCT across indications and regions. Population data and economy and growth indicator data were obtained from the World Bank (https://databank. worldbank.org/home.aspx).</p>
+<p>As no individual patient data were used no ethics committee approval was mandated.</p></sec>
+<sec id="sec2-2">
+<title>Participating hematopoietic cell transplantation teams, groups, countries and continents</title>
+<p>In 2018, 1,768 HCT teams in 89 countries over six WHO continental regions delivered HCT services globally (www. who.int/about/regions/en/). These regions included the Americas (AMR; WHO regions North-, Middle- and South-America and Canada); Asia (SEAR/WPR; WHO regions South East Asia and Western Pacific Region, which includes Australia and New Zealand); Europe (EUR; which includes Turkey and Israel) and AFR/EMR (WHO regions Africa and Eastern Mediterranean). In this paper, AMR activities were divided in North America of US and Canada (AMR North) and Middle- and South-America (AMR Latin). European data were derived from the European Society for Blood and Marrow Transplantation (EBMT) database for the years 1965-89 and from the EBMT annual activity survey office since 1990. Non-European data were initially provided by the Center for International Blood and Marrow Transplant Research (CIBMTR) since 1964. They were supplemented or replaced by the activity surveys of the Asian Pacific Blood and Marrow Transplantation Group (APBMT) since 1974, the Australasian Bone Marrow Transplant Recipient Registry (ABMTRR) currently Australia and New Zealand Transplant and Cellular Therapies (ANZTCT) Registry since 1982, the Eastern Mediterranean Blood and Marrow Transplantation Group (EMBMT) since 1984, the Cell Therapy Transplant Canada (CTTC) since 2002, the Latin American Bone Marrow Transplantation Group (LABMT) since 2009, and the African Blood and Marrow Transplant Group (AFBMT) since 2010. Unrelated donor and cord blood information were derived from the World Marrow Donor Association (WMDA) and Bone Marrow Donors Worldwide (BMDW).</p></sec>
+<sec id="sec2-3">
+<title>Definitions</title>
+<p>The number of patients who received a first HCT in the survey year is defined as the number of HCT in the corresponding year. Transplant rates (TR) were computed as the number of HCT per 10 million inhabitants for each country not corrected for population age, without adjusting for patients receiving their HCT in a foreign country. We assessed patients by donor type (allogeneic or autologous), donor match, relation with patient (related or unrelated), stem cell source (bone marrow, peripheral blood stem cells, or cord blood) and indication including stage of the disease (according to https://www.ebmt.org/ebmt/documents/dismclfd-list-disease-classifications).</p>
+<p>There was no adjustment for patients who crossed borders and received their HCT in a foreign country. We computed team density (TD) for each country as the number of teams per 10 million inhabitants. Gross national income (GNI) <italic>per capita</italic> is a statistical measure that quantifies the average income earned by individuals in a country. Other definitions for macroeconomic indicators are described in the <italic>Online Supplementary Appendix</italic>. Family member donors were categorized in two donor types as HLA-identical sibling (twin included in the HLA-id sibling donor group) or other relatives, which comprises haploidentical related donors.</p></sec>
+</sec>
+<sec id="sec1-3">
+<title>Results</title>
+<sec id="sec2-4">
+<title>Worldwide hematopoietic cell transplantation activity in 2018</title>
+<p>A total of 93,105 HCT were performed worldwide in 2018, including 48,680 autologous and 44,425 allogeneic transplants (<xref ref-type="table" rid="table001">Table 1</xref>). By region, the number of autologous HCT were largest in EUR, followed by AMR North, SEAR/WPR, AMR Latin, and EMR/AFR, while the number of allogeneic HCT were largest in EUR, followed by SEAR/WPR, AMR North, AMR Latin, and EMR/AFR. Plasma cell disorders was the leading indication for autologous HCT in 2018 with approximately 1.6 times the number of autologous HCT for lymphoma, the second leading indication. Leading indications for autologous HCT are in all regions plasma cell disorders followed by lymphoma and solid tumors. In non-malignant indication, autoimmune disease is the most frequent indication for autologous HCT with especially high activity in Europe (N=546) and AMR Latin (N=159). After inclusion of the activities in 2017 and 2018, the WBMT registry comprises 877,883 (allo 408,611; auto 469,272) reports.</p>
+<p>AML was the leading indication in allogeneic HCT. Leukemia (AML, acute lymphoblastic leukemia [ALL], chronic myeloid leukemia [CML], myelodysplastic syndromes [MDS]/myeloproliferative neoplasms [MPN], chronic lymphocytic leukemia [CLL], other leukemia) accounted for 75% of all allogeneic HCT. Allogeneic HCT for non-malignant diseases were performed in 7,186 patients (16% of allogeneic HCT) with bone marrow failure (N=3,276), hemoglobinopathies (N=1,827) and primary immune deficiencies (N=1,226) as the most prominent indications (<xref ref-type="table" rid="table001">Table 1</xref>).</p></sec>
+<sec id="sec2-5">
+<title>Transplant rates in 2018</title>
+<p>In order to account for population size of a country, TR, the number of HCT per 10 million inhabitants for each country, were calculated and presented in <xref ref-type="fig" rid="fig001">Figure 1</xref> according to HLA-identical related, HLA-non-identical related and unrelated donors. The number of countries with TR of more than 25 for HLA-identical sibling HCT, HCT from HLA-mismatched related donors, HCT from unrelated donors, and unrelated CBT were 45, 26, 37, and two, respectively, and the number of countries with TR of more than 50 were 25, 8, 33, and one, respectively. As shown in <xref ref-type="fig" rid="fig001">Figure 1A</xref> TR for HCT from HLA-identical siblings amounted >51 HCT/10 million inhabitants in the US, central and western Europe, Saudi Arabia, Jordan, Lebanon, Turkey, Singapore, Hong Kong, China, South Korea and Australia/New Zealand and were lowest in the majority of African countries and Ukraine. HCT from non-HLA-identical related donors were highest (>51 TR) in the US, Spain, France, Italy, Belgium, Lebanon, Singapore and South Korea (<xref ref-type="fig" rid="fig001">Figure 1B</xref>). High density TR for HCT from unrelated donors (>101 TR) is concentrated in countries in Europe, North America, East Asia, and Australia (<xref ref-type="fig" rid="fig001">Figure 1C</xref>). The TR from cord blood was highest in Japan (<xref ref-type="fig" rid="fig001">Figure 1D</xref>).</p></sec>
+<sec id="sec2-6">
+<title>Macroeconomic factors and hematopoietic cell transplantation activity in 2018</title>
+<p>Macroeconomics are important determinants for HCT activities, but not for all transplant types. Strongest positive correlation between GNI <italic>per capita</italic> and HCT activity in 2018 per 10 million population was observed for autologous HCT (correlation coefficient [r]=0.79, <italic>P</italic>&#x003C;0.001). Overall allogeneic HCT showed less strong positive correlation (r=0.66, <italic>P</italic>&#x003C;0.001) with GNI <italic>per capita</italic>. Among allogeneic, HCT from unrelated donors showed strong positive correlation (r=0.68, <italic>P</italic>&#x003C;0.001). Moderate correlation was observed for both HCT from HLA-identical sibling donors and HCT from other related donors (r=0.48, <italic>P</italic>&#x003C;0.001 and r=0.45, <italic>P</italic>&#x003C;0.001, respectively; <xref ref-type="fig" rid="fig002">Figure 2</xref>). Three countries with GNI <italic>per capita</italic> >US$ 20,000 did not report any activity of allogeneic HCT (Cyprus, Iceland, and Luxembourg). Among the health expenditure macroeconomic indicators, <italic>per capita</italic> total expenditure on health on autologous HCT (r=0.80, <italic>P</italic>&#x003C;0.001) and allogeneic HCT from unrelated donors (r=0.70, <italic>P</italic>&#x003C;0.001) showed strong positive correlations. Other heath expenditure indicators expressed as percentages of total government expenditure, GDP, or total expenditure on health showed moderate to weak correlations (<xref ref-type="table" rid="table002">Table 2</xref>).</p></sec>
+<sec id="sec2-7">
+<title>Global trends</title>
+<p>Despite having a higher increase of allogeneic HCT since 2007, autologous HCT remains overall the most frequent HCT. HCT increase was mainly due to increase of yearly activity per HCT team reaching 52.7 in contrast to 35.1 in 2007 (<italic>Online Supplementary Figure S1</italic>). TD (teams/10 million inhabitants) of the 68 countries reported in 2007 was 4.92 (median, 25<sup>th</sup> and 75<sup>th</sup> percentile, 0.94 and 9.58) and 5.02 (median, 25<sup>th</sup> and 75<sup>th</sup> percentile, 1.86 and 9.30) in 2018. Reporting countries increased by 20 to 88 countries in 2018. <italic>Online Supplementary Figure S1</italic> displays the number of HCT per 10 million population on the same scale for 2007 and 2018, showing an increasing trend in the number of HCT per population for all, autologous, allogeneic, related, and unrelated HCT in all WHO regions.</p>
+<sec id="sec3-1">
+<title>Trends by region</title>
+<p>Allogeneic HCT from HLA identical siblings has seen limited growth from 2007 to 2018, with the exception of SEAR/ WPR, which has nearly doubled in number (<xref ref-type="fig" rid="fig003">Figure 3A</xref>). In AMR North, allogeneic HCT from HLA-identical siblings has shown a subtle decline in most recent years. HCT from other related donors showed significant increase from 2007 to 2018 in all regions (<xref ref-type="fig" rid="fig003">Figure 3B</xref>). Instead, the global trend of unrelated cord blood transplantation showed decrease since 2011 in all regions except SEAR/WPR (<xref ref-type="fig" rid="fig003">Figure 3D</xref>). Thus, trends in the proportions of HCT from HLA-mismatched related donors, from unrelated donors, and unrelated cord blood transplantation varied widely by region. EUR, AMR North and SEAR/WPR showed increasing trends in other related and unrelated donors and, with exception of SEAR/ WPR, decreasing trends in cord blood transplantation. SEAR/WPR increased in all type of transplant (related, other related, unrelated cord blood) from 2007 to 2018 (Figure 3A-D). AMR Latin and EMR/AFR increased the activity primarily due to higher number of HCT from HLA mismatched related and unrelated donors.</p></sec>
+<sec id="sec3-2">
+<title>Trends by indications</title>
+<p>The number of autologous HCT for plasma cell disorders and lymphoma were similar in 2006 (<xref ref-type="table" rid="table001">Table 1</xref>). Both have seen an increase in the number of autologous HCT from 2007 to 2018, with a remarkable 137% increase in plasma cell disorders (<xref ref-type="table" rid="table003">Table 3</xref>). Autologous HCT for AML has declined globally by -42% during this period, but has varied by region, with an increase (+45%) only in SEAR/WPR. A notable increase was observed in autologous HCT for autoimmune disease (+269%), related to the increase in AMR Latin (+622), EUR (+264) and to a lesser extend in SEAR/ WPR and AMR North (both &#x003C;100%).</p>
+<p>The total number of allogeneic HCT has doubled between 2007 and 2018. The indications which showed more than 100% increase during the period were AML, ALL, and MDS/ MPN, while the number of allogeneic HCT decreased for CML, CLL, plasma cell disorder, and solid tumors. Among non-malignant diseases, hemoglobinopathies demonstrated a remarkable increase in all regions with a global increase of 329%, highlighted by a high increase of 822% for SEAR/ WPR and 571% for AMR North.</p>
+<table-wrap id="table001" position="anchor">
+<label>Table 1.</label>
+<caption><p>Absolute number of hematopoietic cell transplantation in 2018 according to indications by World Health Organization regions.</p></caption>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="1093282.tab1.jpg" mime-subtype="jpg"/>
+</table-wrap>
+<fig id="fig001" position="anchor">
+<label>Figure 1.</label>
+<caption><p><bold>Hematopoietic cell transplantation (HCT) activity per 10,000,000 population (i.e., transplant rate) for human leukocyte antigen-identical sibling HCT, other related HCT, HCT from unrelated donors, and unrelated cord blood transplantation in 2018.</bold> The numbers of countries with more than 25 (or more than 50) transplant rate (TR) for human Leukocyte antigen (HLA)-identical sibling hematopoietic cell transplantation (HCT) (A), other related HCT (B), HCT from unrelated donors (C), and unrelated cord blood transplantation (CBT) (D) were 45(25), 26(8), 37(33), and 2(1), respectively.</p></caption>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="1093282.fig1.jpg" mime-subtype="jpg"/>
+</fig>
+<fig id="fig002" position="anchor">
+<label>Figure 2.</label>
+<caption><p><bold>Correlation between economic indicators and hematopoietic cell transplantation activity.</bold> Correlations between economic indicator of gross national income (GNI) <italic>per capita</italic> and autologous (A) and allogeneic (B) hematopoietic cell transplantation (HCT) activity per 100,000 population were observed (correlation coefficient [r]=0.79, and 0.66 for autologous and allogeneic, respectively). Among allogeneic HCT, HCT from human leukocyte antigen (HLA)-identical sibling donors (C) (r=0.48) and HCT from other related donors (D) (r=0.45) showed moderate correlation, and HCT from unrelated donors showed strong correlation (E) (r=0.68). EUR: European region: EMR: Eastern Mediterranean region; AFR: African region; SEAR: South-East Asian region; WPR: Western Pacific region; AMR: region of Americas.</p></caption>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="1093282.fig2.jpg" mime-subtype="jpg"/>
+</fig>
+<table-wrap id="table002" position="anchor">
+<label>Table 2.</label>
+<caption><p>Correlation of macroeconomic factors with hematopoietic cell transplantation activity in 2018.</p></caption>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="1093282.tab2.jpg" mime-subtype="jpg"/>
+</table-wrap>
+<table-wrap id="table003" position="anchor">
+<label>Table 3.</label>
+<caption><p>Percentage increase/decrease of hematopoietic cell transplantation activity f rom 2007 to 2018 by indication and by region.</p></caption>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="1093282.tab3.jpg" mime-subtype="jpg"/>
+</table-wrap>
+</sec>
+<sec id="sec3-3">
+<title>Trends by disease stage</title>
+<p>AML in first complete remission (CR1) followed by non-CR1 is the most frequent indication for allogeneic HCT. The proportion of non-CR1 is decreased by approximately 10% globally as a sign that AML are transplanted earlier in their disease stage. Similar applies to ALL, although the amount is approximately 5%. Trends in CML as an overall indication for HCT are decreasing as shown in <xref ref-type="table" rid="table001">Tables 1</xref> and 2, but more importantly the proportion of >1<sup>st</sup> chronic phase (>1CP) in overall CML is approaching 80% in AMR North and SAER/WPR. The proportion in other regions are also high, but below 60%. There is no trend in favor of HCT in earlier stage of the disease (<xref ref-type="fig" rid="fig004">Figure 4</xref>).</p></sec>
+</sec>
+</sec>
+<sec id="sec1-4">
+<title>Discussion</title>
+<p>HCT activity continues to increase worldwide in 2018 and no plateau is detectable in any of the regions. Plasma cell disorder, most commonly multiple myeloma, is the most common indication for autologous transplantation in all WHO regions. The increase in the last decade is remarkable and more pronounced than the increase in patients with lymphoma. During this period, the development of new drugs, including targeted therapies for MM, has changed the standard treatment algorithm at diagnosis, and autologous HCT remains part of first line treatment.<sup><xref ref-type="bibr" rid="ref13 ref14 ref15 ref16">13-16</xref></sup> A utilization analysis considering the incidence of MM reported a worldwide increase of autologous HCT utilization for MM from 2006 to 2015, but this was limited in high-income regions.<sup><xref ref-type="bibr" rid="ref9">9</xref></sup> Although the overall number of HCT is limited, autoimmune diseases are among the indications with the highest increase rates.<sup><xref ref-type="bibr" rid="ref17 ref18 ref19">17-19</xref></sup> Regional differences were observed, with Latin America and Europe having the highest number of transplants.<sup><xref ref-type="bibr" rid="ref19">19</xref></sup> Correlation analyses between economic indicators of GNP <italic>per capita</italic> and <italic>per capita</italic> total expenditure on health in US dollars and HCT activity showed that the strongest correlation was found for autologous HCT. As discussed earlier, the development of new drugs may have contributed to the increase in the number of autologous HCT, but the rapid launch of new drugs is usually limited to economically affluent countries.</p>
+<fig id="fig003" position="anchor">
+<label>Figure 3.</label>
+<caption><p><bold>Trend of the numbers of allogeneic hematopoietic cell transplantation from human leukocyte antigen-identical sibling donors, other related donors, or unrelated donors by World health Organization regions.</bold> (A) Allogeneic hematopoietic cell transplantation (HCT) from human leukocyte antigen (HLA)-identical siblings has seen limited growth from 2007 to 2018. (B) HCT from other related donors increased from 2007 to 2018 in all regions. (C) Trend of HCT from unrelated donors differed among regions. (D) The global trend of unrelated cord blood transplantation showed decrease since 2011 in all regions except South-East Asian region and Western Pacific region (SEAR/WPR).</p></caption>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="1093282.fig3.jpg" mime-subtype="jpg"/>
+</fig>
+<p>For allogeneic HCT, the most frequent indication in all WHO regions was AML, followed by ALL and MDS/MPN, whose numbers more than doubled in the decade until 2018.<sup><xref ref-type="bibr" rid="ref10">10</xref></sup> Survival outcomes for allogeneic HCT in acute leukemia continue to improve, as studies primarily in leukemia have shown improvement in survival outcomes, with notable decreases in non-relapse mortality over time.<sup><xref ref-type="bibr" rid="ref3 ref4 ref5">3-5</xref>,20,<xref ref-type="bibr" rid="ref21">21</xref></sup> Thus, allogeneic HCT has become the standard of care in many patients with leukemia especially in diseases with high relapse risk including older patients.<sup><xref ref-type="bibr" rid="ref22">22</xref>,<xref ref-type="bibr" rid="ref23">23</xref></sup> Allogeneic HCT for non-malignant disease, including hereditary disease in pediatric patients, showed a more than 2-fold increase in this decade. Notable global increase was observed in non-malignant indication (i.e., hemoglobinopathies) for allogeneic HCT, highlighting a growing awareness of its efficacy.<sup><xref ref-type="bibr" rid="ref24 ref25 ref26 ref27 ref28">24-28</xref></sup> During the dramatic increase in the number of allogeneic HCT for acute leukemia of more than 2-fold, the proportion of non-CR1 at transplant showed gradual decrease in both AML and ALL. The trend shows increased utilization of allogeneic HCT in the earlier disease stages for both AML and ALL. Tyrosine kinase inhibitors (TKI) treatment has revolutionized the management of CML by effectively inhibiting the BCR-ABL fusion protein, leading to high rates of hematological, cytogenetic, and molecular responses. However, primary and secondary resistance to TKI is a significant barrier to optimal outcomes, and factors contributing to response heterogeneity remain unclear.<sup><xref ref-type="bibr" rid="ref29">29</xref></sup> Higher risk of mortality after allogeneic HCT among recipients with CML is reported for recipients of HCT at >1CP with observed >20% decreased survival, and with BCR-ABL1 mutations.<sup><xref ref-type="bibr" rid="ref30">30</xref>,<xref ref-type="bibr" rid="ref31">31</xref></sup> Strategies to predict TKI treatment resistance and optimal timing consideration for allogeneic HCT for young patients with CML-CP who manifest resistance to multiple TKI therapies should be followed as proposed in the ELN recommendations.<sup><xref ref-type="bibr" rid="ref32">32</xref></sup></p>
+<fig id="fig004" position="anchor">
+<label>Figure 4.</label>
+<caption><p><bold>Trend of disease stage at transplant for acute myeloid leukemia, acute lymphoblastic leukemia, and chronic myeloid leukemia.</bold> (A) The proportion of non-first complete remission (CR1) is decreased by approximately 10% globally as a sign that acute myeloid leukemia (AML) are transplanted earlier in their disease stage. (B) Similar applies to acute lymphoblastic leukemia (ALL), although the amount of decrease in the proportion of non-CR1 is approximately 5%. (C) Trends in the proportion of >1<sup>st</sup> chronic phase (>1CP) in overall chronic myeloid leukemia (CML) is approaching 80% in region of Americas (AMR), North and South-East Asian region and Western Pacific region (SEAR/WPR), followed by 50-60% in other regions.</p></caption>
+<graphic xmlns:xlink="http://www.w3.org/1999/xlink" xlink:href="1093282.fig4.jpg" mime-subtype="jpg"/>
+</fig>
+<p>Donor/stem cell sources that contributed to improved access to allogeneic HCT showed different trends in each WHO region, but all regions were marked by an increase in the percentage of HCT from other related donors, the majority of whom were haploidentical donors. In many countries where the number of siblings is limited, the chance of finding a healthy HLA-identical sibling donor capable of providing hematopoietic stem cells is estimated to be about 25%, and this probability decreases further as the patient population ages. Therefore, increasing the number of HCT from other related donors or unrelated donors is a prerequisite for improving HCT accessibility. HCT from an unrelated donor is a well-studied and well-established treatment with an increasingly favorable outcome, survival outcomes after allele-level HLA-matched HCT outcomes are now equivalent to that of HLA-identical sibling.<sup><xref ref-type="bibr" rid="ref33 ref34 ref35 ref36">33-36</xref></sup> The matching of HLA at a high-resolution level for unrelated donors has been repeatedly confirmed in studies worldwide, and overall, an HLA single mismatch in HCT from an unrelated donor is considered to reduce survival probabilities by 5% to 10% in the context of calcineurin inhibitor plus methotrexate GVHD prophylaxis.<sup><xref ref-type="bibr" rid="ref37">37</xref>,<xref ref-type="bibr" rid="ref38">38</xref></sup></p>
+<p>An HLA-haploidentical donor is a related donor who shares exactly one HLA haplotype and differs by a variable number of HLA genes on the unshared haplotype, and can be found for nearly every patient that is referred for allogeneic HCT. Different approaches to overcome graft-<italic>versus</italic>-host disease (GVHD) after HLA-haploidentical HCT from related donors were reported with reasonable outcomes.<sup><xref ref-type="bibr" rid="ref39 ref40 ref41">39-41</xref></sup> Ly mphocyte replete haploidentical HCT has been developed by using post-transplant cyclophosphamide (PTCy).<sup><xref ref-type="bibr" rid="ref42 ref43 ref44">42-44</xref></sup> With its selective depletion strategy of alloreactive lymphocytes, the incidence of acute GVHD, chronic GVHD, and NRM after PTCy-based haploidentical HCT is remarkedly low, thus its use is rapidly increasing.<sup><xref ref-type="bibr" rid="ref45 ref46 ref47">45-47</xref></sup> For allogeneic transplantation, as expected, HCT from unrelated donors showed a strong correlation with the economic indicator of GNP <italic>per capita</italic> and <italic>per capita</italic> total expenditure on health. HCT from other related donors showed similar moderate correlation to HCT from HLA-identical sibling donors. Use of unrelated donors for HCT is reported with significant higher cost, even if the costs of stem cell procurement are not included.<sup><xref ref-type="bibr" rid="ref48">48</xref>,<xref ref-type="bibr" rid="ref49">49</xref></sup></p>
+<p>In this study, the results of a carefully conducted global HCT activity survey by WBMT, a network of 23 member societies related to HCT, are displayed but some potential limitations remain. Despite all efforts to improve the situation including close collaboration with member societies and workshops conduct, possible gaps of less than 5% for allogeneic HCT and less than 15% for autologous HCT in reporting remain.<sup><xref ref-type="bibr" rid="ref8">8</xref></sup> Succeeding HCT, i.e., second or third HCT for the same recipient are not considered, since eligibility for Global Activity Data reporting is the first HCT for the recipient in the survey year. Priority is given to feasibility in this Global Transplant Activity data collection, the survey uses simple survey items and does not involve the collection of individual patient level data. Therefore, information available for consideration or comparison are limited. Recipient age is not considered, so the HCT activity analyzed in the study includes recipients of all ages. Activity analyses for specific age groups, such as pediatric or elderly patients, were therefore not performed. For autologous HCT, the age of 75 or younger, and for allogeneic HCT, the age of 65 or younger are generally candidates for HCT recipients. Therefore, the age distribution of the general population may affect the TR: if 10%, 20%, and 30% of the population were 65 years or older, compared to 0% of the population, the TR could be considered as 1.11, 1.25, and 1.43 times higher, respectively. The study was able to include data of HCT up to 2018. Introduction of chimeric-antigen-receptor (CAR) T-cell therapies, novel immune therapies and targeted therapies in late 2010s may change treatment strategies for major indications of HCT. Global HCT activity survey is being continued by the WBMT, and the impact of these novel therapies for HCT activity in 2019 and beyond will be analyzed in its future studies using the new internet-based registry in a time sensitive way.</p>
+<p>In conclusion, increased HCT activity in all WHO regions from 2007 to 2018 was shown. Major indication for autologous HCT is PCD followed by lymphoma, and for allogeneic HCT is AML, followed by ALL and MDS/MPN across WHO regions. Variations in proportion of donor/stem cell source were seen among the WHO regions, all resulted in an increase of access to HCT worldwide.</p>
+</sec>
+</body>
+<back>
+<ack>
+<title>Acknowledgments</title>
+<p><italic>The cooperation of all participating teams, countries and organizations with their staff is greatly appreciated, specifically the following: ABMTRR, St. Vincent´s Hospital Sydney, APBMT, Aichi Medical School, CTTC, CIBMTR, Medical College of Wisconsin, EBMT: Coordination offices in Barcelona, Paris and London and the Austrian Registry (ASCTR), the Czech BMT Registry, the French Registry (SFGM), the German Registry (DRST), the Italian Registry (GITMO), the Dutch Registry (HOVON), the Spanish BMT Registry (GETH), the Swiss Registry (SBST), the Turkish BMT Registry and the British Registry (BSBMT), EMBMT, SBTMO, LABMT, AFBMT, WMDA, and Eurocord.</italic></p>
+</ack>
+<sec sec-type="data-availability">
+<title>Data-sharing statement</title>
+<p><italic>The data of this study are not publicly available. The Global Activity Data of the WBMT are managed in accordance with WBMT Research Guideline.</italic></p>
+</sec>
+<ref-list>
+<title>References</title>
+<ref id="ref1"><label>1.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Copelan</surname><given-names>EA</given-names></name></person-group>. <article-title>Hematopoietic stem-cell transplantation</article-title>. <source>N Engl J Med</source>. <year>2006</year>;<volume>354</volume>(<issue>17</issue>):<fpage>1813</fpage>-<lpage>1826</lpage>.</mixed-citation></ref>
+<ref id="ref2"><label>2.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Germino-Watnick</surname><given-names>P</given-names></name><name><surname>Hinds</surname> <given-names>M</given-names></name><name><surname>Le</surname> <given-names>A</given-names></name><name><surname>Chu</surname> <given-names>R</given-names></name><name><surname>Liu</surname> <given-names>X</given-names></name><name><surname>Uchida</surname> <given-names>N.</given-names></name></person-group> <article-title>Hematopoietic stem cell gene-addition/editing therapy in sickle cell disease</article-title>. <source>Cells</source>. <year>2022</year>;<volume>11</volume>(<issue>11</issue>):<fpage>1843</fpage>.</mixed-citation></ref>
+<ref id="ref3"><label>3.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Gooley</surname><given-names>TA</given-names></name><name><surname>Chien</surname><given-names>JW</given-names></name><name><surname>Pergam</surname> <given-names>SA</given-names></name><etal/></person-group>. <article-title>Reduced mortality after allogeneic hematopoietic-cell transplantation</article-title>. <source>N Engl J Med</source>. <year>2010</year>;<volume>363</volume>(<issue>22</issue>):<fpage>2091</fpage>-<lpage>2101</lpage>.</mixed-citation></ref>
+<ref id="ref4"><label>4.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Hahn</surname><given-names>T</given-names></name><name><surname>McCarthy</surname> <given-names>PL Jr</given-names></name><name><surname>Hassebroek</surname> <given-names>A</given-names></name><etal/></person-group>. <article-title>Significant improvement in survival after allogeneic hematopoietic cell transplantation during a period of significantly increased use, older recipient age, and use of unrelated donors</article-title>. <source>J Clin Oncol</source>. <year>2013</year>;<volume>31</volume>(<issue>19</issue>):<fpage>2437</fpage>-<lpage>2449</lpage>.</mixed-citation></ref>
+<ref id="ref5"><label>5.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Penack</surname><given-names>O</given-names></name><name><surname>Peczynski</surname> <given-names>C</given-names></name><name><surname>Mohty</surname> <given-names>M</given-names></name><etal/></person-group>. <article-title>How much has allogeneic stem cell transplant-related mortality improved since the 1980s? A retrospective analysis from the EBMT</article-title>. <source>Blood Adv</source>. <year>2020</year>;<volume>4</volume>(<issue>24</issue>):<fpage>6283</fpage>-<lpage>6290</lpage>.</mixed-citation></ref>
+<ref id="ref6"><label>6.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Gratwohl</surname><given-names>A</given-names></name><name><surname>Baldomero</surname> <given-names>H</given-names></name><name><surname>Aljurf</surname> <given-names>M</given-names></name><etal/></person-group>. <article-title>Hematopoietic stem cell transplantation: a global perspective</article-title>. <source>JAMA</source>. <year>2010</year>;<volume>303</volume>(<issue>16</issue>):<fpage>1617</fpage>-<lpage>1624</lpage>.</mixed-citation></ref>
+<ref id="ref7"><label>7.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Gratwohl</surname><given-names>A</given-names></name><name><surname>Pasquini</surname><given-names>MC</given-names></name><name><surname>Aljurf</surname> <given-names>M</given-names></name><etal/></person-group>. <article-title>One million haemopoietic stem-cell transplants: a retrospective observational study</article-title>. <source>Lancet Haematol</source>. <year>2015</year>;<volume>2</volume>(<issue>3</issue>):<fpage>e91</fpage>-<lpage>100</lpage>.</mixed-citation></ref>
+<ref id="ref8"><label>8.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Niederwieser</surname><given-names>D</given-names></name><name><surname>Baldomero</surname> <given-names>H</given-names></name><name><surname>Bazuaye</surname> <given-names>N</given-names></name><etal/></person-group>. <article-title>One and a half million hematopoietic stem cell transplants: continuous and differential improvement in worldwide access with the use of non-identical family donors</article-title>. <source>Haematologica</source>. <year>2022</year>;<volume>107</volume>(<issue>5</issue>):<fpage>1045</fpage>-<lpage>1053</lpage>.</mixed-citation></ref>
+<ref id="ref9"><label>9.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Cowan</surname><given-names>AJ</given-names></name><name><surname>Baldomero</surname> <given-names>H</given-names></name><name><surname>Atsuta</surname> <given-names>Y</given-names></name><etal/></person-group>. <article-title>The global state of hematopoietic cell transplantation for multiple myeloma: an analysis of the Worldwide Network of Blood and Marrow Transplantation Database and the Global Burden of Disease Study</article-title>. <source>Biol Blood Marrow Transplant</source>. <year>2020</year>;<volume>26</volume>(<issue>12</issue>):<fpage>2372</fpage>-<lpage>2377</lpage>.</mixed-citation></ref>
+<ref id="ref10"><label>10.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Tokaz</surname><given-names>MC</given-names></name><name><surname>Baldomero</surname> <given-names>H</given-names></name><name><surname>Cowan</surname><given-names>AJ</given-names></name><etal/></person-group>. <article-title>An analysis of the worldwide utilization of hematopoietic stem cell transplantation for cute myeloid leukemia</article-title>. <source>Transplant Cell Ther</source>. <year>2023</year>;<volume>29</volume>(<issue>4</issue>):<fpage>279.e1</fpage>-<lpage>279.e10</lpage>.</mixed-citation></ref>
+<ref id="ref11"><label>11.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Pasquini</surname><given-names>MC</given-names></name><name><surname>Srivastava</surname> <given-names>A</given-names></name><name><surname>Ahmed</surname><given-names>SO</given-names></name><etal/></person-group>. <article-title>Worldwide Network for Blood and Marrow Transplantation (WBMT) recommendations for establishing a hematopoietic cell transplantation program (part I): minimum requirements and beyond</article-title>. <source>Hematol Oncol Stem Cell Ther</source>. <year>2020</year>;<volume>13</volume>(<issue>3</issue>):<fpage>131</fpage>-<lpage>142</lpage>.</mixed-citation></ref>
+<ref id="ref12"><label>12.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Aljurf</surname><given-names>M</given-names></name><name><surname>Weisdorf</surname> <given-names>D</given-names></name><name><surname>Hashmi</surname><given-names>SK</given-names></name><etal/></person-group>. <article-title>Worldwide Network for Blood and Marrow Transplantation (WBMT) recommendations for establishing a hematopoietic stem cell transplantation program in countries with limited resources (part II): clinical, technical and socio-economic considerations</article-title>. <source>Hematol Oncol Stem Cell Ther</source>. <year>2020</year>;<volume>13</volume>(<issue>1</issue>):<fpage>7</fpage>-<lpage>16</lpage>.</mixed-citation></ref>
+<ref id="ref13"><label>13.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Gandolfi</surname><given-names>S</given-names></name><name><surname>Prada</surname><given-names>CP</given-names></name><name><surname>Richardson</surname> <given-names>PG</given-names></name></person-group>. <article-title>How I treat the young patient with multiple myeloma</article-title>. <source>Blood</source>. <year>2018</year>;<volume>132</volume>(<issue>11</issue>):<fpage>1114</fpage>-<lpage>1124</lpage>.</mixed-citation></ref>
+<ref id="ref14"><label>14.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Rajkumar</surname><given-names>SV</given-names></name></person-group>. <article-title>Multiple myeloma: 2020 update on diagnosis, risk-stratification and management</article-title>. <source>Am J Hematol</source>. <year>2020</year>;<volume>95</volume>(<issue>5</issue>):<fpage>548</fpage>-<lpage>567</lpage>.</mixed-citation></ref>
+<ref id="ref15"><label>15.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Rajkumar</surname><given-names>SV</given-names></name><name><surname>Kumar</surname> <given-names>S.</given-names></name></person-group> <article-title>Multiple myeloma current treatment algorithms</article-title>. <source>Blood Cancer J</source>. <year>2020</year>;<volume>10</volume>(<issue>9</issue>):<fpage>94</fpage>.</mixed-citation></ref>
+<ref id="ref16"><label>16.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Kastritis</surname><given-names>E</given-names></name><name><surname>Terpos</surname> <given-names>E</given-names></name><name><surname>Dimopoulos</surname> <given-names>MA</given-names></name></person-group>. <article-title>How I treat relapsed multiple myeloma</article-title>. <source>Blood</source>. <year>2022</year>;<volume>139</volume>(<issue>19</issue>):<fpage>2904</fpage>-<lpage>2917</lpage>.</mixed-citation></ref>
+<ref id="ref17"><label>17.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Sullivan</surname><given-names>KM</given-names></name><name><surname>Muraro</surname> <given-names>P</given-names></name><name><surname>Tyndall</surname> <given-names>A.</given-names></name></person-group> <article-title>Hematopoietic cell transplantation for autoimmune disease: updates from Europe and the United States</article-title>. <source>Biol Blood Marrow Transplant</source>. <year>2010</year>;<volume>16</volume>(<issue>Suppl 1</issue>):S48-56.</mixed-citation></ref>
+<ref id="ref18"><label>18.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Farge</surname><given-names>D</given-names></name><name><surname>Labopin</surname> <given-names>M</given-names></name><name><surname>Tyndall</surname> <given-names>A</given-names></name><etal/></person-group>. <article-title>Autologous hematopoietic stem cell transplantation for autoimmune diseases: an observational study on 12 years&#x2019; experience from the European Group for Blood and Marrow Transplantation Working Party on Autoimmune Diseases</article-title>. <source>Haematologica</source>. <year>2010</year>;<volume>95</volume>(<issue>2</issue>):<fpage>284</fpage>-<lpage>292</lpage>.</mixed-citation></ref>
+<ref id="ref19"><label>19.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Snowden</surname><given-names>JA</given-names></name><name><surname>Badoglio</surname> <given-names>M</given-names></name><name><surname>Alexander</surname> <given-names>T.</given-names></name></person-group> <article-title>The rise of autologous HCT for autoimmune diseases: what is behind it and what does it mean for the future of treatment? An update on behalf of the EBMT Autoimmune Diseases Working Party</article-title>. <source>Expert Rev Clin Immunol</source>. <year>2019</year>;<volume>15</volume>(<issue>10</issue>):<fpage>981</fpage>-<lpage>985</lpage>.</mixed-citation></ref>
+<ref id="ref20"><label>20.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>McDonald</surname> <given-names>GB</given-names></name><name><surname>Sandmaier</surname><given-names>BM</given-names></name><name><surname>Mielcarek</surname> <given-names>M</given-names></name><etal/></person-group>. <article-title>Survival, nonrelapse mortality, and relapse-related mortality after allogeneic hematopoietic cell transplantation: comparing 2003-2007 versus 2013-2017 cohorts</article-title>. <source>Ann Intern Med</source>. <year>2020</year>;<volume>172</volume>(<issue>4</issue>):<fpage>229</fpage>-<lpage>239</lpage>.</mixed-citation></ref>
+<ref id="ref21"><label>21.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Nishiwaki</surname><given-names>S</given-names></name><name><surname>Akahoshi</surname> <given-names>Y</given-names></name><name><surname>Morita-Fujita</surname> <given-names>M</given-names></name><etal/></person-group>. <article-title>Improvements in allogeneic hematopoietic cell transplantation outcomes for adults with ALL over the past 3 decades</article-title>. <source>Blood Adv</source>. <year>2022</year>;<volume>6</volume>(<issue>15</issue>):<fpage>4558</fpage>-<lpage>4569</lpage>.</mixed-citation></ref>
+<ref id="ref22"><label>22.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Heinicke</surname><given-names>T</given-names></name><name><surname>Krahl</surname> <given-names>R</given-names></name><name><surname>Kahl</surname> <given-names>C</given-names></name><etal/></person-group>. <article-title>Allogeneic hematopoietic stem cell transplantation improves long-term outcome for relapsed AML patients across all ages: results from two East German Study Group Hematology and Oncology (OSHO) trials</article-title>. <source>Ann Hematol</source>. <year>2021</year>;<volume>100</volume>(<issue>9</issue>):<fpage>2387</fpage>-<lpage>2398</lpage>.</mixed-citation></ref>
+<ref id="ref23"><label>23.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Rocha</surname><given-names>V</given-names></name><name><surname>Fatobene</surname> <given-names>G</given-names></name><name><surname>Niederwieser</surname> <given-names>D</given-names></name></person-group> <article-title>Brazilian Society of Bone Marrow T the Worldwide Network for B Marrow T. Increasing access to allogeneic hematopoietic cell transplant: an international perspective</article-title>. <source>Hematology Am Soc Hematol Educ Program</source>. <year>2021</year>;<volume>2021</volume>(<issue>1</issue>):<fpage>264</fpage>-<lpage>274</lpage>.</mixed-citation></ref>
+<ref id="ref24"><label>24.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Sabloff</surname><given-names>M</given-names></name><name><surname>Chandy</surname> <given-names>M</given-names></name><name><surname>Wang</surname> <given-names>Z</given-names></name><etal/></person-group>. <article-title>HLA-matched sibling bone marrow transplantation for beta-thalassemia major</article-title>. <source>Blood</source>. <year>2011</year>;<volume>117</volume>(<issue>5</issue>):<fpage>1745</fpage>-<lpage>1750</lpage>.</mixed-citation></ref>
+<ref id="ref25"><label>25.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Anurathapan</surname><given-names>U</given-names></name><name><surname>Pakakasama</surname> <given-names>S</given-names></name><name><surname>Mekjaruskul</surname> <given-names>P</given-names></name><etal/></person-group>. <article-title>Outcomes of thalassemia patients undergoing hematopoietic stem cell transplantation by using a standard myeloablative versus a novel reduced-toxicity conditioning regimen according to a new risk stratification</article-title>. <source>Biol Blood Marrow Transplant</source>. <year>2014</year>;<volume>20</volume>(<issue>12</issue>):<fpage>2066</fpage>-<lpage>2071</lpage>.</mixed-citation></ref>
+<ref id="ref26"><label>26.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Santarone</surname><given-names>S</given-names></name><name><surname>Angelini</surname> <given-names>S</given-names></name><name><surname>Natale</surname> <given-names>A</given-names></name><etal/></person-group>. <article-title>Survival and late effects of hematopoietic cell transplantation in patients with thalassemia major</article-title>. <source>Bone Marrow Transplant</source>. <year>2022</year>;<volume>57</volume>(<issue>11</issue>):<fpage>1689</fpage>-<lpage>1697</lpage>.</mixed-citation></ref>
+<ref id="ref27"><label>27.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Gluckman</surname><given-names>E</given-names></name><name><surname>Cappelli</surname> <given-names>B</given-names></name><name><surname>Bernaudin</surname> <given-names>F</given-names></name><etal/></person-group>. <article-title>Sickle cell disease: an international survey of results of HLA-identical sibling hematopoietic stem cell transplantation</article-title>. <source>Blood</source>. <year>2017</year>;<volume>129</volume>(<issue>11</issue>):<fpage>1548</fpage>-<lpage>1556</lpage>.</mixed-citation></ref>
+<ref id="ref28"><label>28.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Eapen</surname><given-names>M</given-names></name><name><surname>Brazauskas</surname> <given-names>R</given-names></name><name><surname>Walters</surname><given-names>MC</given-names></name><etal/></person-group>. <article-title>Effect of donor type and conditioning regimen intensity on allogeneic transplantation outcomes in patients with sickle cell disease: a retrospective multicentre, cohort study</article-title>. <source>Lancet Haematol</source>. <year>2019</year>;<volume>6</volume>(<issue>11</issue>):<fpage>e585</fpage>-<lpage>e596</lpage>.</mixed-citation></ref>
+<ref id="ref29"><label>29.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Krishnan</surname><given-names>V</given-names></name><name><surname>Schmidt</surname> <given-names>F</given-names></name><name><surname>Nawaz</surname> <given-names>Z</given-names></name><etal/></person-group>. <article-title>A single-cell atlas identifies pretreatment features of primary imatinib resistance in chronic myeloid leukemia</article-title>. <source>Blood</source>. <year>2023</year>;<volume>141</volume>(<issue>22</issue>):<fpage>2738</fpage>-<lpage>2755</lpage>.</mixed-citation></ref>
+<ref id="ref30"><label>30.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Chalandon</surname><given-names>Y</given-names></name><name><surname>Sbianchi</surname> <given-names>G</given-names></name><name><surname>Gras</surname> <given-names>L</given-names></name><etal/></person-group>. <article-title>Allogeneic hematopoietic cell transplantation in patients with chronic phase chronic myeloid leukemia in the era of third generation tyrosine kinase inhibitors: A retrospective study by the chronic malignancies working party of the EBMT</article-title>. <source>Am J Hematol</source>. <year>2023</year>;<volume>98</volume>(<issue>1</issue>):<fpage>112</fpage>-<lpage>121</lpage>.</mixed-citation></ref>
+<ref id="ref31"><label>31.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Tachibana</surname><given-names>T</given-names></name><name><surname>Kondo</surname> <given-names>T</given-names></name><name><surname>Uchida</surname> <given-names>N</given-names></name><etal/></person-group>. <article-title>The clinical significance of BCR-ABL1 mutations in patients with Philadelphia chromosomepositive chronic myeloid leukemia who underwent allogeneic hematopoietic cell transplantation</article-title>. <source>Transplant Cell Ther</source>. <year>2022</year>;<volume>28</volume>(<issue>6</issue>):<fpage>321.e1</fpage>-<lpage>321.e8</lpage>.</mixed-citation></ref>
+<ref id="ref32"><label>32.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Hochhaus</surname><given-names>A</given-names></name><name><surname>Baccarani</surname> <given-names>M</given-names></name><name><surname>Silver</surname><given-names>RT</given-names></name><etal/></person-group>. <article-title>European LeukemiaNet 2020 recommendations for treating chronic myeloid leukemia</article-title>. <source>Leukemia</source>. <year>2020</year>;<volume>34</volume>(<issue>4</issue>):<fpage>966</fpage>-<lpage>984</lpage>.</mixed-citation></ref>
+<ref id="ref33"><label>33.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Saber</surname><given-names>W</given-names></name><name><surname>Opie</surname> <given-names>S</given-names></name><name><surname>Rizzo</surname><given-names>JD</given-names></name><name><surname>Zhang</surname> <given-names>MJ</given-names></name><name><surname>Horowitz</surname><given-names>MM</given-names></name><name><surname>Schriber</surname> <given-names>J.</given-names></name></person-group> <article-title>Outcomes after matched unrelated donor versus identical sibling hematopoietic cell transplantation in adults with acute myelogenous leukemia</article-title>. <source>Blood</source>. <year>2012</year>;<volume>119</volume>(<issue>17</issue>):<fpage>3908</fpage>-<lpage>3916</lpage>.</mixed-citation></ref>
+<ref id="ref34"><label>34.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Kanda</surname><given-names>J</given-names></name><name><surname>Saji</surname> <given-names>H</given-names></name><name><surname>Fukuda</surname> <given-names>T</given-names></name><etal/></person-group>. <article-title>Related transplantation with HLA-1 Ag mismatch in the GVH direction and HLA-8/8 allelematched unrelated transplantation: a nationwide retrospective study</article-title>. <source>Blood</source>. <year>2012</year>;<volume>119</volume>(<issue>10</issue>):<fpage>2409</fpage>-<lpage>2416</lpage>.</mixed-citation></ref>
+<ref id="ref35"><label>35.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Brissot</surname><given-names>E</given-names></name><name><surname>Labopin</surname> <given-names>M</given-names></name><name><surname>Stelljes</surname> <given-names>M</given-names></name><etal/></person-group>. <article-title>Comparison of matched sibling donors versus unrelated donors in allogeneic stem cell transplantation for primary refractory acute myeloid leukemia: a study on behalf of the Acute Leukemia Working Party of the EBMT</article-title>. <source>J Hematol Oncol</source>. <year>2017</year>;<volume>10</volume>(<issue>1</issue>):<fpage>130</fpage>.</mixed-citation></ref>
+<ref id="ref36"><label>36.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Wieduwilt</surname><given-names>MJ</given-names></name><name><surname>Metheny</surname> <given-names>L</given-names></name><name><surname>Zhang</surname><given-names>MJ</given-names></name><etal/></person-group>. <article-title>Haploidentical vs sibling, unrelated, or cord blood hematopoietic cell transplantation for acute lymphoblastic leukemia</article-title>. <source>Blood Adv</source>. <year>2022</year>;<volume>6</volume>(<issue>1</issue>):<fpage>339</fpage>-<lpage>357</lpage>.</mixed-citation></ref>
+<ref id="ref37"><label>37.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Lee</surname><given-names>SJ</given-names></name><name><surname>Klein</surname> <given-names>J</given-names></name><name><surname>Haagenson</surname> <given-names>M</given-names></name><etal/></person-group>. <article-title>High-resolution donorrecipient HLA matching contributes to the success of unrelated donor marrow transplantation</article-title>. <source>Blood</source>. <year>2007</year>;<volume>110</volume>(<issue>13</issue>):<fpage>4576</fpage>-<lpage>4583</lpage>.</mixed-citation></ref>
+<ref id="ref38"><label>38.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Morishima</surname><given-names>Y</given-names></name><name><surname>Kashiwase</surname> <given-names>K</given-names></name><name><surname>Matsuo</surname> <given-names>K</given-names></name><etal/></person-group>. <article-title>Biological significance of HLA locus matching in unrelated donor bone marrow transplantation</article-title>. <source>Blood</source>. <year>2015</year>;<volume>125</volume>(<issue>7</issue>):<fpage>1189</fpage>-<lpage>1197</lpage>.</mixed-citation></ref>
+<ref id="ref39"><label>39.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Apperley</surname><given-names>J</given-names></name><name><surname>Niederwieser</surname> <given-names>D</given-names></name><name><surname>Huang</surname><given-names>XJ</given-names></name><etal/></person-group>. <article-title>Haploidentical hematopoietic stem cell transplantation: a global overview comparing Asia, the European Union, and the United States</article-title>. <source>Biol Blood Marrow Transplant</source>. <year>2016</year>;<volume>22</volume>(<issue>1</issue>):<fpage>23</fpage>-<lpage>26</lpage>.</mixed-citation></ref>
+<ref id="ref40"><label>40.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Wang</surname><given-names>Y</given-names></name><name><surname>Liu</surname><given-names>QF</given-names></name><name><surname>Xu</surname> <given-names>LP</given-names></name><etal/></person-group>. <article-title>Haploidentical vs identical-sibling transplant for AML in remission: a multicenter, prospective study</article-title>. <source>Blood</source>. <year>2015</year>;<volume>125</volume>(<issue>25</issue>):<fpage>3956</fpage>-<lpage>3962</lpage>.</mixed-citation></ref>
+<ref id="ref41"><label>41.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Ruggeri</surname><given-names>A</given-names></name><name><surname>Labopin</surname> <given-names>M</given-names></name><name><surname>Sanz</surname> <given-names>G</given-names></name><etal/></person-group>. <article-title>Comparison of outcomes after unrelated cord blood and unmanipulated haploidentical stem cell transplantation in adults with acute leukemia</article-title>. <source>Leukemia</source>. <year>2015</year>;<volume>29</volume>(<issue>9</issue>):<fpage>1891</fpage>-<lpage>1900</lpage>.</mixed-citation></ref>
+<ref id="ref42"><label>42.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Luznik</surname><given-names>L</given-names></name><name><surname>O&#x2019;Donnell</surname><given-names>PV</given-names></name><name><surname>Symons</surname> <given-names>HJ</given-names></name><etal/></person-group>. <article-title>HLA-haploidentical bone marrow transplantation for hematologic malignancies using nonmyeloablative conditioning and high-dose, posttransplantation cyclophosphamide</article-title>. <source>Biol Blood Marrow Transplant</source>. <year>2008</year>;<volume>14</volume>(<issue>6</issue>):<fpage>641</fpage>-<lpage>650</lpage>.</mixed-citation></ref>
+<ref id="ref43"><label>43.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Solomon</surname><given-names>SR</given-names></name><name><surname>Sizemore</surname><given-names>CA</given-names></name><name><surname>Sanacore</surname> <given-names>M</given-names></name><etal/></person-group>. <article-title>Haploidentical transplantation using T cell replete peripheral blood stem cells and myeloablative conditioning in patients with high-risk hematologic malignancies who lack conventional donors is well tolerated and produces excellent relapse-free survival: results of a prospective phase II trial</article-title>. <source>Biol Blood Marrow Transplant</source>. <year>2012</year>;<volume>18</volume>(<issue>12</issue>):<fpage>1859</fpage>-<lpage>1866</lpage>.</mixed-citation></ref>
+<ref id="ref44"><label>44.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Sugita</surname><given-names>J</given-names></name><name><surname>Kawashima</surname> <given-names>N</given-names></name><name><surname>Fujisaki</surname> <given-names>T</given-names></name><etal/></person-group>. <article-title>HLA-haploidentical peripheral blood stem cell transplantation with post-transplant cyclophosphamide after busulfan-containing reduced-intensity conditioning</article-title>. <source>Biol Blood Marrow Transplant</source>. <year>2015</year>;<volume>21</volume>(<issue>9</issue>):<fpage>1646</fpage>-<lpage>1652</lpage>.</mixed-citation></ref>
+<ref id="ref45"><label>45.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Ciurea</surname><given-names>SO</given-names></name><name><surname>Zhang</surname><given-names>MJ</given-names></name><name><surname>Bacigalupo</surname> <given-names>AA</given-names></name><etal/></person-group>. <article-title>Haploidentical transplant with posttransplant cyclophosphamide vs matched unrelated donor transplant for acute myeloid leukemia</article-title>. <source>Blood</source>. <year>2015</year>;<volume>126</volume>(<issue>8</issue>):<fpage>1033</fpage>-<lpage>1040</lpage>.</mixed-citation></ref>
+<ref id="ref46"><label>46.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Bashey</surname><given-names>A</given-names></name><name><surname>Zhang</surname> <given-names>X</given-names></name><name><surname>Jackson</surname> <given-names>K</given-names></name><etal/></person-group>. <article-title>Comparison of outcomes of hematopoietic cell transplants from T-replete haploidentical donors using post-transplantation cyclophosphamide with 10 of 10 HLA-A, -B, -C, -DRB1, and -DQB1 allele-matched unrelated donors and HLA-identical sibling donors: a multivariable analysis including disease risk index</article-title>. <source>Biol Blood Marrow Transplant</source>. <year>2016</year>;<volume>22</volume>(<issue>1</issue>):<fpage>125</fpage>-<lpage>133</lpage>.</mixed-citation></ref>
+<ref id="ref47"><label>47.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Atsuta</surname><given-names>Y</given-names></name><name><surname>Sugita</surname> <given-names>J</given-names></name><name><surname>Nakamae</surname> <given-names>H</given-names></name><etal/></person-group>. <article-title>Comparable survival outcomes with haploidentical stem cell transplantation and unrelated bone marrow transplantation</article-title>. <source>Bone Marrow Transplant</source>. <year>2022</year>;<volume>57</volume>(<issue>12</issue>):<fpage>1781</fpage>-<lpage>1787</lpage>.</mixed-citation></ref>
+<ref id="ref48"><label>48.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Khera</surname><given-names>N</given-names></name><name><surname>Zeliadt</surname><given-names>SB</given-names></name><name><surname>Lee</surname> <given-names>SJ</given-names></name></person-group>. <article-title>Economics of hematopoietic cell transplantation</article-title>. <source>Blood</source>. <year>2012</year>;<volume>120</volume>(<issue>8</issue>):<fpage>1545</fpage>-<lpage>1551</lpage>.</mixed-citation></ref>
+<ref id="ref49"><label>49.</label> <mixed-citation publication-type="journal"><person-group person-group-type="author"><name><surname>Patnaik</surname><given-names>H</given-names></name><name><surname>Zhu</surname><given-names>YJ</given-names></name><name><surname>Griffin</surname> <given-names>J</given-names></name><name><surname>Borah</surname> <given-names>B</given-names></name><name><surname>Khera</surname> <given-names>N.</given-names></name></person-group> <article-title>Total and out-of-pocket expenditures for patients undergoing hematopoietic cell transplantation</article-title>. <source>Bone Marrow Transplant</source>. <year>2023</year>;<volume>58</volume>(<issue>4</issue>):<fpage>456</fpage>-<lpage>458</lpage>.</mixed-citation></ref>
+</ref-list>
+</back>
+</article>

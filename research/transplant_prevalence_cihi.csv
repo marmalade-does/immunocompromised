@@ -1,0 +1,22 @@
+# Source: CIHI Canadian Organ Replacement Register. Prevalent functioning kidney transplant patients at 31 Dec, Canada EXCLUDING Quebec: "Dialysis and Pre-emptive Kidney Transplant 2015-2024 data tables" Table 15A (https://www.cihi.ca/sites/default/files/document/dialysis-and-preemptive-kidney-transplant-2015-2024-data-tables-en.xlsx). Annual kidney transplants, Canada INCLUDING Quebec (Quebec 2012-2024 supplemented from DAD-HMDB): "Historical ODT volumes 1981-2024" Table 1, Adult Kidney Total + Pediatric Kidney Total (historical-odt-volumes-1981-2024-data-tables-en.xlsx). Because numerator excludes Quebec and denominator includes it, ratio_naive is biased low; ratio_adj_exQC divides transplants by 0.775 share = Canada-excl-Quebec population share (derived from Table 19, 2020-2024: 0.775-0.781; applied to all years, assumption). Raw files data/raw/transplant/PREV_CIHI_*. Accessed 2026-12-11.
+year,organ,geography_prevalent,prevalent_functioning_graft,prevalent_pmp,annual_transplants_Canada_incl_Quebec,ratio_naive,ratio_adj_exQC
+2005,kidney,Canada excl. Quebec,9847,399.3,1050,9.38,12.1
+2006,kidney,Canada excl. Quebec,10355,415.2,1187,8.72,11.26
+2007,kidney,Canada excl. Quebec,10893,432.3,1242,8.77,11.32
+2008,kidney,Canada excl. Quebec,11373,446.3,1206,9.43,12.17
+2009,kidney,Canada excl. Quebec,11844,459.3,1214,9.76,12.59
+2010,kidney,Canada excl. Quebec,12356,473.8,1239,9.97,12.87
+2011,kidney,Canada excl. Quebec,12836,487.4,1241,10.34,13.35
+2012,kidney,Canada excl. Quebec,13391,502.4,1305,10.26,13.24
+2013,kidney,Canada excl. Quebec,13887,514.9,1354,10.26,13.23
+2014,kidney,Canada excl. Quebec,14347,525.8,1378,10.41,13.43
+2015,kidney,Canada excl. Quebec,14866,540.0,1477,10.06,12.99
+2016,kidney,Canada excl. Quebec,15485,555.3,1644,9.42,12.15
+2017,kidney,Canada excl. Quebec,16107,570.1,1711,9.41,12.15
+2018,kidney,Canada excl. Quebec,16728,583.1,1649,10.14,13.09
+2019,kidney,Canada excl. Quebec,17435,598.4,1734,10.05,12.97
+2020,kidney,Canada excl. Quebec,17923,608.0,1459,12.28,15.85
+2021,kidney,Canada excl. Quebec,18273,615.9,1616,11.31,14.59
+2022,kidney,Canada excl. Quebec,18570,613.6,1737,10.69,13.79
+2023,kidney,Canada excl. Quebec,19247,616.2,2012,9.57,12.34
+2024,kidney,Canada excl. Quebec,19940,618.6,1823,10.94,14.11

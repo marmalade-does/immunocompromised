@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Immunocompromised people by income group, 2000–2024</title>
+<meta name="description" content="Estimated number of immunocompromised people in high-income vs low- and middle-income countries, 2000-2024, with uncertainty, components, sensitivity variants and methods.">
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js" charset="utf-8"></script>
+<style>
+:root {
+  color-scheme: light;
+  --page: #f9f9f9; --surface: #ffffff; --ink: #191919; --ink-2: #666666;
+  --grid: #e7e7e7; --axis: #c2c2c2; --border: rgba(11,11,11,0.10); --border-solid: #dddddd;
+  --accent-wash: rgba(37,125,224,0.10);
+  --s1: #257de0; --s2: #f47230; --s3: #00b894; --s4: #f2a600;
+  --s5: #ee7fac; --s6: #008a17; --s7: #6a4ce2; --s8: #ec4647;
+  --band-alpha: 0.16;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) {
+    color-scheme: dark;
+    --page: #0b0b0b; --surface: #191919; --ink: #efefef; --ink-2: #9c9c9c;
+    --grid: #303030; --axis: #474747; --border: rgba(255,255,255,0.10); --border-solid: #333333;
+    --accent-wash: rgba(51,140,237,0.18);
+    --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05;
+    --s5: #e24d8b; --s6: #0aac23; --s7: #9887ef; --s8: #eb6263;
+    --band-alpha: 0.22;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #0b0b0b; --surface: #191919; --ink: #efefef; --ink-2: #9c9c9c;
+  --grid: #303030; --axis: #474747; --border: rgba(255,255,255,0.10); --border-solid: #333333;
+  --accent-wash: rgba(51,140,237,0.18);
+  --s1: #338ced; --s2: #e76624; --s3: #00a888; --s4: #d28e05;
+  --s5: #e24d8b; --s6: #0aac23; --s7: #9887ef; --s8: #eb6263;
+  --band-alpha: 0.22;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--page); color: var(--ink);
+  font: 15px/1.55 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 1120px; margin: 0 auto; padding: 32px 20px 64px; }
+header { display: flex; justify-content: space-between; gap: 16px; align-items: flex-start; }
+h1 { font-size: 26px; line-height: 1.25; margin: 0 0 6px; font-weight: 650; }
+h2 { font-size: 18px; margin: 0 0 4px; font-weight: 620; }
+.sub, .note { color: var(--ink-2); }
+.note { font-size: 13px; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 20px; margin-top: 20px; }
+.tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 20px; }
+.tile { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; }
+.tile .label { color: var(--ink-2); font-size: 13px; display: flex; align-items: center; gap: 8px; }
+.tile .value { font-size: 30px; font-weight: 650; margin-top: 4px; }
+.tile .detail { color: var(--ink-2); font-size: 13px; }
+.swatch { width: 10px; height: 10px; border-radius: 3px; display: inline-block; flex: none; }
+.controls { display: flex; flex-wrap: wrap; gap: 10px 22px; margin: 14px 0 6px; align-items: center; }
+.control { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--ink-2); }
+.seg { display: inline-flex; border: 1px solid var(--border-solid); border-radius: 8px; overflow: hidden; }
+.seg button { font: inherit; font-size: 13px; color: var(--ink); background: transparent; border: 0;
+  padding: 5px 11px; cursor: pointer; border-right: 1px solid var(--border-solid); }
+.seg button:last-child { border-right: 0; }
+.seg button:hover:not(:disabled) { background: var(--accent-wash); }
+.seg button[aria-pressed="true"] { background: var(--ink); color: var(--surface); }
+.seg button:disabled { color: var(--ink-2); opacity: .45; cursor: not-allowed; }
+select { font: inherit; font-size: 13px; color: var(--ink); background: var(--surface);
+  border: 1px solid var(--border-solid); border-radius: 8px; padding: 5px 8px; }
+.chart { width: 100%; height: 460px; }
+.chart.short { height: 360px; }
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+@media (max-width: 800px) { .two { grid-template-columns: 1fr; } .chart { height: 400px; } }
+table { border-collapse: collapse; width: 100%; font-size: 13.5px; font-variant-numeric: tabular-nums; }
+th, td { text-align: right; padding: 6px 10px; border-bottom: 1px solid var(--grid); }
+th { color: var(--ink-2); font-weight: 560; }
+th:first-child, td:first-child { text-align: left; }
+details { margin-top: 12px; }
+summary { cursor: pointer; color: var(--ink-2); font-size: 14px; }
+.scroll { overflow-x: auto; }
+input[type=range] { width: 220px; accent-color: var(--s1); }
+#themeBtn { font: inherit; font-size: 13px; background: var(--surface); color: var(--ink);
+  border: 1px solid var(--border-solid); border-radius: 8px; padding: 6px 10px; cursor: pointer; white-space: nowrap; }
+.methods { font-size: 14.5px; }
+.methods h1 { font-size: 20px; } .methods h2 { font-size: 17px; margin-top: 26px; }
+.methods table { margin: 10px 0; font-size: 13px; } .methods td, .methods th { text-align: left; }
+.methods code { font-size: 12.5px; background: var(--accent-wash); padding: 1px 4px; border-radius: 4px; }
+a { color: var(--s1); }
+ul.dl { columns: 2; padding-left: 18px; } @media (max-width: 700px) { ul.dl { columns: 1; } }
+footer { margin-top: 32px; color: var(--ink-2); font-size: 12.5px; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <div>
+    <h1>How many people are immunocompromised? 2000–2024</h1>
+    <div class="sub">High-income vs low- and middle-income countries (World Bank). Bottom-up estimate with Monte Carlo uncertainty. Built <span id="built"></span>.</div>
+  </div>
+  <button id="themeBtn" type="button" aria-label="Toggle colour theme">Theme: auto</button>
+</header>
+
+<section class="tiles" id="tiles" aria-label="Headline numbers for 2024"></section>
+
+<section class="card" aria-labelledby="h-main">
+  <h2 id="h-main">Number of immunocompromised people</h2>
+  <div class="note">Central estimate (line) and 95% uncertainty interval (band), in millions. Hover to read values.</div>
+  <div class="controls">
+    <div class="control">Groups <span class="seg" id="ctlGrouping">
+      <button data-v="two" aria-pressed="true">HIC vs LMIC</button>
+      <button data-v="four">4 income groups</button>
+      <button data-v="world">World</button></span></div>
+    <div class="control">Definition <select id="ctlVariant">
+      <option value="main">Main definition</option>
+      <option value="all_plhiv">HIV: all people living with HIV</option>
+      <option value="diabetes">+ diabetes (adults)</option>
+      <option value="wasting">+ severe wasting (children &lt;5)</option>
+      <option value="dialysis">+ dialysis</option>
+      <option value="sickle">+ sickle cell (functional asplenia)</option>
+    </select></div>
+    <div class="control">Classification <span class="seg" id="ctlClass">
+      <button data-v="latest" aria-pressed="true">Latest (FY2027)</button>
+      <button data-v="ys">Year-specific</button></span></div>
+  </div>
+  <div id="mainNote" class="note"></div>
+  <div id="chartMain" class="chart" role="img" aria-label="Line chart of immunocompromised people by income group"></div>
+  <details><summary>Table view</summary><div class="scroll" id="mainTable"></div></details>
+</section>
+
+<section class="card" aria-labelledby="h-comp">
+  <h2 id="h-comp">What makes up each estimate</h2>
+  <div class="note">Components after removing overlaps (central estimate). HIV = untreated or CD4&lt;200 on ART; HSCT shows only recipients not already counted under haematological malignancy.</div>
+  <div class="controls">
+    <div class="control">Group <span class="seg" id="ctlCompGroup">
+      <button data-v="HIC" aria-pressed="true">HIC</button>
+      <button data-v="LMIC">LMIC</button>
+      <button data-v="Upper middle income">Upper-middle</button>
+      <button data-v="Lower middle income">Lower-middle</button>
+      <button data-v="Low income">Low</button>
+      <button data-v="World">World</button></span></div>
+    <div class="control">Show <span class="seg" id="ctlCompMode">
+      <button data-v="abs" aria-pressed="true">Millions</button>
+      <button data-v="pct">Share %</button></span></div>
+  </div>
+  <div id="chartComp" class="chart" role="img" aria-label="Stacked area chart of components"></div>
+  <div class="controls">
+    <div class="control">Year <input type="range" id="ctlYear" min="2000" max="2024" step="1" value="2024"><strong id="yearLbl">2024</strong></div>
+  </div>
+  <div class="scroll" id="compTable"></div>
+</section>
+
+<section class="card" aria-labelledby="h-td">
+  <h2 id="h-td">Cross-check: bottom-up vs published prevalence (high-income countries)</h2>
+  <div class="note">Share of the HIC adult population. Top-down line = log-linear fit to core studies (filled points), bootstrapped by study; hollow points are studies judged not comparable and are not used in the fit. The fit is extrapolated outside 2013–2022.</div>
+  <div id="chartTD" class="chart short" role="img" aria-label="Comparison of bottom-up and top-down prevalence"></div>
+</section>
+
+<section class="card" aria-labelledby="h-sens">
+  <h2 id="h-sens">Which assumptions matter most (2024)</h2>
+  <div class="note">Share of Monte Carlo variance in the 2024 total explained by each parameter (squared Spearman rank correlation). Top 8 per group.</div>
+  <div class="two">
+    <div id="chartSensH" class="chart short" role="img" aria-label="Sensitivity ranking, HIC"></div>
+    <div id="chartSensL" class="chart short" role="img" aria-label="Sensitivity ranking, LMIC"></div>
+  </div>
+</section>
+
+<section class="card" aria-labelledby="h-checks">
+  <h2 id="h-checks">Sanity checks against external figures</h2>
+  <div class="note">Ratio = model / reference. Several references use different definitions; see notes.</div>
+  <div class="scroll" id="checksTable"></div>
+</section>
+
+<section class="card" aria-labelledby="h-dl">
+  <h2 id="h-dl">Data downloads</h2>
+  <ul class="dl">
+    <li><a href="data/immunocompromised_by_income.csv">immunocompromised_by_income.csv</a> – all years, groups, components, variants</li>
+    <li><a href="data/sanity_checks.csv">sanity_checks.csv</a></li>
+    <li><a href="data/sensitivity_ranking.csv">sensitivity_ranking.csv</a></li>
+    <li><a href="data/flags_country_year.csv">flags_country_year.csv</a> – interpolated / extrapolated / imputed country-years</li>
+    <li><a href="data/sources.csv">sources.csv</a> – every source tried, including failures</li>
+    <li><a href="data/params.yaml">params.yaml</a> – every parameter with range and source</li>
+    <li><a href="data/chart.png">chart.png</a> / <a href="data/components.png">components.png</a> – static figures</li>
+  </ul>
+</section>
+
+<section class="card methods" aria-labelledby="h-methods">
+  <h2 id="h-methods">Methods</h2>
+  <details><summary>Read the full methods, assumptions and failed sources</summary>
+  <div>__METHODS__</div></details>
+</section>
+
+<footer id="foot"></footer>
+</main>
+
+<script type="application/json" id="data">__DATA__</script>
+<script>
+(function () {
+"use strict";
+const D = JSON.parse(document.getElementById("data").textContent);
+const Y = D.years;
+const NAMES = {"HIC": "High income", "LMIC": "Low & middle income", "Upper middle income": "Upper-middle",
+  "Lower middle income": "Lower-middle", "Low income": "Low income", "World": "World"};
+const COLORVAR = {"HIC": "--s1", "LMIC": "--s2", "Upper middle income": "--s3", "Lower middle income": "--s4",
+  "Low income": "--s7", "World": "--s6"};
+const COMP = D.components; // [[key,label],...]
+const COMPVAR = ["--s1", "--s2", "--s3", "--s4", "--s5", "--s6", "--s7", "--s8"];
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const M = a => a.map(v => v == null ? null : v / 1e6);
+const fmt = v => v == null || isNaN(v) ? "–" : (v / 1e6).toFixed(v >= 1e7 ? 1 : 2);
+const rgba = (hex, a) => { const h = hex.replace("#", ""); return `rgba(${parseInt(h.slice(0,2),16)},${parseInt(h.slice(2,4),16)},${parseInt(h.slice(4,6),16)},${a})`; };
+const CFG = {displayModeBar: false, responsive: true};
+
+function merge(a, b) { const o = Object.assign({}, a); for (const k in b) {
+  o[k] = (b[k] && typeof b[k] === "object" && !Array.isArray(b[k]) && a[k]) ? merge(a[k], b[k]) : b[k]; } return o; }
+function layout(extra) {
+  const base = {
+    paper_bgcolor: css("--surface"), plot_bgcolor: css("--surface"),
+    font: {family: 'system-ui, -apple-system, "Segoe UI", sans-serif', color: css("--ink-2"), size: 12},
+    margin: {l: 52, r: 20, t: 10, b: 36},
+    hovermode: "x unified",
+    hoverlabel: {bgcolor: css("--surface"), bordercolor: css("--border-solid"), font: {color: css("--ink"), size: 12}},
+    xaxis: {showgrid: false, linecolor: css("--axis"), ticks: "outside", tickcolor: css("--axis"), fixedrange: true, dtick: 4},
+    yaxis: {gridcolor: css("--grid"), zeroline: false, rangemode: "tozero", fixedrange: true, ticksuffix: ""},
+    legend: {orientation: "h", x: 0, y: 1.1, font: {color: css("--ink")}},
+  };
+  return merge(base, extra || {});
+}
+
+// ---------------- state & controls
+const S = {grouping: "two", variant: "main", cls: "latest", compGroup: "HIC", compMode: "abs", year: 2024};
+function seg(id, key, cb) {
+  const el = document.getElementById(id);
+  el.addEventListener("click", e => {
+    const b = e.target.closest("button"); if (!b || b.disabled) return;
+    el.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b));
+    S[key] = b.dataset.v; cb();
+  });
+}
+
+// ---------------- tiles
+function tiles() {
+  const t = document.getElementById("tiles"); t.innerHTML = "";
+  const j = Y.length - 1;
+  for (const g of ["HIC", "LMIC", "World"]) {
+    const G = D.groups[g];
+    const ch = 100 * (G.central[j] / G.central[0] - 1);
+    const per = 100 * G.central[j] / G.pop[j];
+    t.insertAdjacentHTML("beforeend", `<div class="tile">
+      <div class="label"><span class="swatch" style="background:${css(COLORVAR[g])}"></span>${NAMES[g]}, 2024</div>
+      <div class="value">${(G.central[j] / 1e6).toFixed(1)}M</div>
+      <div class="detail">95% UI ${(G.low[j]/1e6).toFixed(1)}–${(G.high[j]/1e6).toFixed(1)}M · ${per.toFixed(1)}% of population<br>
+      ${ch >= 0 ? "+" : ""}${ch.toFixed(0)}% since 2000 (${(G.central[0]/1e6).toFixed(1)}M)</div></div>`);
+  }
+}
+
+// ---------------- main chart
+function groupsShown() {
+  return S.grouping === "two" ? ["HIC", "LMIC"] : S.grouping === "world" ? ["World"]
+    : ["HIC", "Upper middle income", "Lower middle income", "Low income"];
+}
+function series(g) {
+  const G = D.groups[g];
+  if (S.variant === "main") return S.cls === "ys" ? {c: G.ys} : {c: G.central, l: G.low, h: G.high};
+  if (S.variant === "all_plhiv") return {c: G.var.all_plhiv.c, l: G.var.all_plhiv.l, h: G.var.all_plhiv.h};
+  return {c: G.var[S.variant]};
+}
+function syncControls() {
+  const clsBtns = document.querySelectorAll("#ctlClass button");
+  const ysOK = S.variant === "main" && S.grouping !== "world";
+  clsBtns.forEach(b => { if (b.dataset.v === "ys") b.disabled = !ysOK; });
+  if (!ysOK && S.cls === "ys") { S.cls = "latest"; clsBtns.forEach(b => b.setAttribute("aria-pressed", b.dataset.v === "latest")); }
+  const sick = document.querySelector('#ctlVariant option[value="sickle"]');
+  sick.disabled = S.grouping === "four";
+  if (sick.disabled && S.variant === "sickle") { S.variant = "main"; document.getElementById("ctlVariant").value = "main"; }
+}
+function mainChart() {
+  syncControls();
+  const traces = [], ann = [];
+  const gs = groupsShown();
+  for (const g of gs) {
+    const col = css(COLORVAR[g]); const s = series(g);
+    if (s.l) traces.push({x: Y.concat([...Y].reverse()), y: M(s.h).concat(M(s.l).reverse()), fill: "toself",
+      fillcolor: rgba(col, parseFloat(css("--band-alpha"))), line: {width: 0}, hoverinfo: "skip", showlegend: false, type: "scatter"});
+    if (S.variant !== "main") {
+      traces.push({x: Y, y: M(D.groups[g].central), name: NAMES[g] + " – main definition", type: "scatter", mode: "lines",
+        line: {color: col, width: 1.5, dash: "dot"}, opacity: 0.7, hovertemplate: "%{y:.1f}M"});
+    }
+    const cd = s.l ? Y.map((_, i) => [s.l[i] / 1e6, s.h[i] / 1e6]) : null;
+    traces.push({x: Y, y: M(s.c), name: NAMES[g], type: "scatter", mode: "lines", line: {color: col, width: 2.2},
+      customdata: cd, hovertemplate: s.l ? "<b>%{y:.1f}M</b> (95% UI %{customdata[0]:.1f}–%{customdata[1]:.1f})" : "<b>%{y:.1f}M</b>"});
+    const last = s.c[s.c.length - 1];
+    ann.push({x: 2024, y: last / 1e6, xanchor: "left", xshift: 8, showarrow: false, align: "left",
+      text: `${NAMES[g]}<br><b>${(last / 1e6).toFixed(1)}M</b>`, font: {color: css("--ink"), size: 12}});
+  }
+  // avoid overlapping end labels
+  ann.sort((a, b) => a.y - b.y);
+  const ymax = Math.max(...traces.filter(t => t.y).flatMap(t => t.y.filter(v => v != null)));
+  const minGap = ymax * 0.075;
+  for (let i = 1; i < ann.length; i++) if (ann[i].y - ann[i - 1].y < minGap) ann[i].y = ann[i - 1].y + minGap;
+  Plotly.react("chartMain", traces, layout({margin: {r: 130}, annotations: ann,
+    yaxis: {title: {text: "Millions of people", font: {size: 12}}},
+    xaxis: {range: [2000, 2024.3]}}), CFG);
+
+  const notes = {
+    main: S.cls === "ys" ? "Year-specific classification: each country is counted in the income group it had in that year (World Bank OGHIST; calendar year Y uses FY Y+1). Central estimate only." : "",
+    all_plhiv: "Counts every person living with HIV instead of only untreated / CD4<200. Dotted line = main definition.",
+    diabetes: "Adds all adults with diabetes (NCD-RisC crude prevalence; 2023–24 extrapolated). Central estimate only; overlap with other groups not removed. Dotted line = main definition.",
+    wasting: "Adds children under 5 with severe wasting (UNICEF/WHO/World Bank JME). Central estimate only. Dotted line = main definition.",
+    dialysis: "Adds people on dialysis (ISN Global Kidney Health Atlas 2023, with assumed growth). Central estimate only. Dotted line = main definition.",
+    sickle: "Adds people with sickle cell disease as functionally asplenic (GBD 2021; 2.5% assumed in HIC). Central estimate only. Dotted line = main definition.",
+  };
+  document.getElementById("mainNote").textContent = notes[S.variant] || "";
+  // table
+  let h = "<table><tr><th>Year</th>" + gs.map(g => `<th>${NAMES[g]}</th>`).join("") + "</tr>";
+  Y.forEach((y, i) => { h += `<tr><td>${y}</td>` + gs.map(g => { const s = series(g);
+    return `<td>${fmt(s.c[i])}${s.l ? ` <span class="note">(${fmt(s.l[i])}–${fmt(s.h[i])})</span>` : ""}</td>`; }).join("") + "</tr>"; });
+  document.getElementById("mainTable").innerHTML = h + "</table><div class='note'>Millions.</div>";
+}
+
+// ---------------- components
+function compChart() {
+  const G = D.groups[S.compGroup]; const surf = css("--surface");
+  const traces = COMP.map(([k, lab], i) => ({x: Y, y: M(G.comp[k].c), name: lab, type: "scatter", mode: "lines",
+    stackgroup: "one", groupnorm: S.compMode === "pct" ? "percent" : "",
+    line: {color: surf, width: 1}, fillcolor: css(COMPVAR[i]),
+    hovertemplate: S.compMode === "pct" ? "%{y:.1f}%" : "%{y:.2f}M"}));
+  Plotly.react("chartComp", traces, layout({legend: {y: 1.18, traceorder: "normal"}, margin: {t: 40},
+    yaxis: {title: {text: S.compMode === "pct" ? "% of total" : "Millions of people", font: {size: 12}},
+      range: S.compMode === "pct" ? [0, 100] : null}}), CFG);
+  compTable();
+}
+function compTable() {
+  const G = D.groups[S.compGroup]; const i = Y.indexOf(S.year);
+  document.getElementById("yearLbl").textContent = S.year;
+  let h = `<table><tr><th>Component (${NAMES[S.compGroup]}, ${S.year})</th><th>Central (M)</th><th>95% UI (M)</th><th>Share</th></tr>`;
+  COMP.forEach(([k, lab], j) => { const c = G.comp[k];
+    h += `<tr><td><span class="swatch" style="background:${css(COMPVAR[j])};margin-right:8px"></span>${lab}</td>
+      <td>${fmt(c.c[i])}</td><td>${fmt(c.l[i])}–${fmt(c.h[i])}</td><td>${(100 * c.c[i] / G.central[i]).toFixed(1)}%</td></tr>`; });
+  h += `<tr><td><b>Total (deduplicated)</b></td><td><b>${fmt(G.central[i])}</b></td><td>${fmt(G.low[i])}–${fmt(G.high[i])}</td><td>100%</td></tr></table>
+    <div class="note">Component intervals are each component's own 95% range; they do not add up to the total's interval.</div>`;
+  document.getElementById("compTable").innerHTML = h;
+}
+
+// ---------------- top-down
+function tdChart() {
+  const T = D.topdown; const cB = css("--s1"), cT = css("--s7"); const a = parseFloat(css("--band-alpha"));
+  const pc = v => v.map(x => 100 * x);
+  const traces = [
+    {x: Y.concat([...Y].reverse()), y: pc(T.bu_low).concat(pc(T.bu_high).reverse()), fill: "toself", fillcolor: rgba(cB, a), line: {width: 0}, hoverinfo: "skip", showlegend: false},
+    {x: Y.concat([...Y].reverse()), y: pc(T.td_low).concat(pc(T.td_high).reverse()), fill: "toself", fillcolor: rgba(cT, a), line: {width: 0}, hoverinfo: "skip", showlegend: false},
+    {x: Y, y: pc(T.bu), name: "Bottom-up (this model)", mode: "lines", line: {color: cB, width: 2.2}, hovertemplate: "%{y:.2f}%"},
+    {x: Y, y: pc(T.td), name: "Top-down fit", mode: "lines", line: {color: cT, width: 2.2, dash: "dash"}, hovertemplate: "%{y:.2f}%"},
+  ];
+  for (const core of [true, false]) {
+    const A = D.anchors.filter(x => x.core === core);
+    traces.push({x: A.map(x => x.year), y: A.map(x => 100 * x.prevalence), mode: "markers", type: "scatter",
+      name: core ? "Core studies (used)" : "Other studies (not used)",
+      marker: {size: 10, color: core ? cT : css("--surface"), line: {color: cT, width: 2}},
+      customdata: A.map(x => [x.study, x.geo, x.age, x.note]), hoverinfo: "text",
+      hovertemplate: "<b>%{customdata[0]}</b> (%{customdata[1]}, age %{customdata[2]})<br>%{y:.1f}% · %{customdata[3]}<extra></extra>"});
+  }
+  Plotly.react("chartTD", traces, layout({hovermode: "closest", yaxis: {title: {text: "% of adults", font: {size: 12}}, ticksuffix: "%"}}), CFG);
+}
+
+// ---------------- sensitivity
+function sensChart(id, g, colVar) {
+  const R = D.sens[g].slice().reverse();
+  Plotly.react(id, [{type: "bar", orientation: "h", x: R.map(r => r.r2), y: R.map(r => r.parameter),
+    marker: {color: css(colVar)}, width: 0.55,
+    customdata: R.map(r => r.spearman_r), hovertemplate: "r² %{x:.2f} (Spearman r %{customdata:+.2f})<extra></extra>"}],
+    layout({hovermode: "closest", showlegend: false, margin: {l: 230, t: 30},
+      title: {text: NAMES[g], x: 0, xanchor: "left", font: {size: 14, color: css("--ink")}},
+      xaxis: {dtick: null, gridcolor: css("--grid"), showgrid: true, range: [0, 0.6], title: {text: "r²", font: {size: 12}}},
+      yaxis: {gridcolor: "rgba(0,0,0,0)", rangemode: "normal", automargin: true}}), CFG);
+}
+
+// ---------------- checks
+function checksTable() {
+  let h = "<table><tr><th>Check</th><th>Model</th><th>Reference</th><th>Ratio</th><th>Reference source</th><th>Note</th></tr>";
+  const f = v => Math.abs(v) >= 1000 ? Math.round(v).toLocaleString("en-US") : (+v).toFixed(2);
+  for (const c of D.checks) h += `<tr><td>${c.check}</td><td>${f(c.model)}</td><td>${f(c.anchor)}</td>
+    <td>${(+c.ratio_model_to_anchor).toFixed(2)}</td><td style="text-align:left">${c.anchor_source}</td><td style="text-align:left" class="note">${c.note || ""}</td></tr>`;
+  document.getElementById("checksTable").innerHTML = h + "</table>";
+}
+
+function renderAll() { tiles(); mainChart(); compChart(); tdChart(); sensChart("chartSensH", "HIC", "--s1"); sensChart("chartSensL", "LMIC", "--s2"); }
+
+// ---------------- wiring
+seg("ctlGrouping", "grouping", mainChart);
+seg("ctlClass", "cls", mainChart);
+document.getElementById("ctlVariant").addEventListener("change", e => { S.variant = e.target.value; mainChart(); });
+seg("ctlCompGroup", "compGroup", compChart);
+seg("ctlCompMode", "compMode", compChart);
+document.getElementById("ctlYear").addEventListener("input", e => { S.year = +e.target.value; compTable(); });
+const themes = ["auto", "light", "dark"]; let ti = 0;
+document.getElementById("themeBtn").addEventListener("click", e => {
+  ti = (ti + 1) % 3; const t = themes[ti];
+  if (t === "auto") document.documentElement.removeAttribute("data-theme"); else document.documentElement.setAttribute("data-theme", t);
+  e.target.textContent = "Theme: " + t; renderAll();
+});
+window.matchMedia("(prefers-color-scheme: dark)").addEventListener("change", renderAll);
+document.getElementById("built").textContent = D.built;
+document.getElementById("foot").textContent = D.footnote;
+checksTable(); renderAll();
+})();
+</script>
+</body>
+</html>

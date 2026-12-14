@@ -1,0 +1,289 @@
+# Every model parameter: central value, range (low/high), source, and whether it is
+# measured (read from a source) or assumed (judgement, with reasoning).
+# Draws use a triangular(low, value, high) distribution unless `dist` says otherwise.
+
+hiv:
+  national_anchors:   # used ONLY to weight allocation of UNAIDS regional residuals among countries
+                      # UNAIDS does not publish; regional totals are kept exactly. Prevalence is
+                      # interpolated log-linearly between anchor years and held flat outside them.
+    USA:
+      points: {2022: 1200000}
+      flag: measured
+      source: "hiv.gov U.S. Statistics: 'At the end of 2022, an estimated 1.2 million people in the United States were living with HIV' (CDC HIV Surveillance Suppl. Rep. 29(1))"
+    CHN:
+      points: {2003: 840000, 2005: 650000, 2007: 700000, 2009: 740000, 2023: 1300000}
+      flag: measured
+      source: "Wang L et al., Int J Epidemiol 2010 'Estimating the number of people living with HIV/AIDS in China: 2003-09' (PMC2992614): 0.84, 0.65, 0.70, 0.74 million; China CDC Weekly 2024;6(48): 'By the end of 2023, China reported nearly 1.3 million people living with HIV'"
+    IND:
+      points: {2021: 2401000}
+      adult_prev_trend: {2000: 0.55, 2010: 0.32, 2021: 0.21}
+      flag: measured
+      source: "NACO India HIV Estimates 2021 fact sheets: PLHIV 24.01 lakh (2021); adult (15-49) prevalence 0.55% (2000), 0.32% (2010), 0.21% (2021). Earlier counts = 2021 count x prevalence ratio x 15-49 population ratio."
+    RUS:
+      points: {2023: 1200000}
+      flag: measured (secondary)
+      source: "Rospotrebnadzor registered PLHIV end-2023 as reported by The Moscow Times / Meduza; Health Ministry reports fewer (863k, 2024). Diagnosed only."
+    UKR:
+      points: {2023: 158803}
+      flag: measured
+      source: "WHO/Europe news 19-12-2023: 'The registered number of people living with HIV in Ukraine is currently 158 803' (registered/diagnosed only)"
+    TUR:
+      points: {2023: 41732}
+      flag: measured (secondary)
+      source: "Turkish Ministry of Health via bianet.org: '41,732 cases reported as of November 8, 2023 ... since 1985' (cumulative diagnosed; under-weights Turkey because undiagnosed excluded)"
+    JPN:
+      points: {2022: 30000}
+      flag: assumed
+      source: "Assumption. UNAIDS publishes no Japan estimate. Nishiura et al. 2024 (Math Biosci Eng 21:4) estimate 3,209 undiagnosed at end-2022 (search snippet); diagnosed living assumed ~27k. Only shapes within-region allocation (Asia-Pacific residual)."
+
+cancer:
+  gbd_incidence_change_1990_2023:   # % change in incident cases 1990->2023, all cancers excl. NMSC
+    source: "GBD 2023 Cancer Collaborators, Lancet 2025 (PMC12687902), Table 1, by World Bank income group"
+    flag: measured
+    H:  {value: 0.677, note: "HIC 7,780k cases 2023; +67.7%"}
+    UM: {value: 1.173, note: "UMIC 6,860k; +117.3%"}
+    LM: {value: 2.195, note: "LMIC 3,190k; +219.5%"}
+    L:  {value: 1.944, note: "LIC 698k; +194.4%"}
+
+  chemo_indication:   # share of incident cancers (excl. haem) with an indication for first-course chemotherapy
+    flag: measured
+    source: "Wilson et al., Lancet Oncol 2019 (abstract + UNSW/EurekAlert press releases, research/cancer.md s2): 58% globally (9.8M of 17M, 2018); optimal use 2040: HIC 55% (lowest), UMIC 60% (highest). LM/L set to the global 58%. Range +/-5 points (assumption)."
+    H:  {value: 0.55, low: 0.50, high: 0.60}
+    UM: {value: 0.60, low: 0.55, high: 0.65}
+    LM: {value: 0.58, low: 0.53, high: 0.63}
+    L:  {value: 0.58, low: 0.53, high: 0.63}
+  need_met:   # fraction of chemotherapy need actually treated; linear between 2000 and 2024 values
+    flag: assumed
+    source: "Assumption informed by access proxies (research/cancer.md s4): WHO NCD CCS 2021 public chemo availability HIC 95%, UMIC 86%, LMIC 66%, LIC 65% of countries; Fundytus 2021 essential-medicine availability; SSA registries: 24.7% of all patients received chemo/immunotherapy (JNCI 2025). 2000 values lower to reflect expansion of access (assumption)."
+    H:  {y2000: {value: 0.80, low: 0.65, high: 0.95}, y2024: {value: 0.90, low: 0.75, high: 1.0}}
+    UM: {y2000: {value: 0.45, low: 0.30, high: 0.65}, y2024: {value: 0.70, low: 0.50, high: 0.85}}
+    LM: {y2000: {value: 0.25, low: 0.12, high: 0.40}, y2024: {value: 0.40, low: 0.25, high: 0.60}}
+    L:  {y2000: {value: 0.15, low: 0.05, high: 0.30}, y2024: {value: 0.25, low: 0.10, high: 0.45}}
+  months_on_therapy:   # mean months on systemic therapy per treated patient (point prevalence = starts x months/12)
+    flag: measured (2024 HIC) / assumed (other)
+    source: "Daniels et al., Lancet Reg Health West Pac 2021 (PMC8329989), Australian PBS: mean monthly discontinuation 144/1000 -> ~6.9 months (chemo 4.6, immunotherapy 8.6, targeted 7.5). 2000 HIC value assumes the pre-targeted/immunotherapy era was chemo-dominated (~4.6 months). LMIC: shorter courses and incomplete treatment (assumption)."
+    H:    {y2000: {value: 4.6, low: 3.5, high: 6.0}, y2024: {value: 6.9, low: 4.6, high: 8.6}}
+    LMIC: {y2000: {value: 4.0, low: 2.5, high: 5.5}, y2024: {value: 5.0, low: 3.0, high: 7.0}}
+  heme_prevalence_multiplier:   # applied to GLOBOCAN 5-year prevalence of leukaemia+NHL+HL+myeloma
+    flag: measured (bounds) / assumed (central)
+    source: "Low = 3-year/5-year prevalence ratio from GLOBOCAN 2024 (computed in build). High 1.23 = GBD 2021 total haem prevalence (~5.0M, Exp Hematol Oncol 2025 PMC12273037) / GLOBOCAN 2024 5-year prevalence (4.06M). Central = 5-year prevalence."
+    value: 1.0
+    high: 1.23
+
+dialysis:   # sensitivity variant only
+  pmp_2022:
+    source: "ISN Global Kidney Health Atlas 2023 (data/raw/hiv_sens/ISN_GKHA_2023_Atlas.pdf) s3.5.2 p45: 'LICs (5 pmp), LMICs (53 pmp), UMICs (399 pmp), and HICs (601 pmp)'. Unweighted country medians, so not population-weighted; range widened +/-40% for that reason (assumption)."
+    flag: measured (range assumed)
+    H:  {value: 875, low: 601, high: 1100, flag: derived,
+         note: "Population-weighted rather than median: US ~549k on dialysis (USRDS 2023 ADR via NIDDK: 808k ESKD, 68% dialysis) = ~1650 pmp for 335M; ERA 2022 1074 pmp KRT x 61% dialysis = ~655 pmp for 530M; remaining ~500M HIC at the GKHA median 601 -> ~875 pmp. Low = GKHA median."}
+    UM: {value: 399, low: 240, high: 700}
+    LM: {value: 53, low: 30, high: 120}
+    L:  {value: 5, low: 2, high: 15}
+  rate_growth:
+    flag: assumed
+    source: "Assumption: annual growth of dialysis prevalence per million. No sourced 2000-2024 series was found (see research/hiv_sens.md B1). HIC range reflects steady growth in USRDS/ERA prevalence; LMIC reflects rapid dialysis expansion. Checked against Liyanage et al. Lancet 2015: 2.618M on RRT worldwide in 2010 (incl. transplants)."
+    H:    {value: 0.02, low: 0.01, high: 0.03}
+    LMIC: {value: 0.05, low: 0.03, high: 0.08}
+hiv_ahd:
+  cd4_on_art_2016plus:
+    value: 0.058
+    low: 0.045
+    high: 0.08
+    flag: derived
+    source: "Stelzle et al., Lancet Glob Health 2025 Table 2 (13 PHIA surveys, SSA 2016-21): CD4<200 in 4.3% of virally suppressed and 29.5% of unsuppressed people on ART; weighted by 94% suppression (UNAIDS 2025 release, 2024) -> 5.8%. Applied to HIC too: no HIC prevalent-cohort figure was found (gap)."
+  cd4_on_art_2005:
+    value: 0.15
+    low: 0.10
+    high: 0.25
+    flag: assumed
+    source: "Assumption. Early ART era: most initiators started with CD4<200 (55% overall, 95% in LICs in 2002; Anderegg/Collins CID 2018), many still below 200 in the first year of treatment, and suppression was lower. Linear between 2005 and 2016; flat before 2005."
+  cd4_untreated:
+    value: 0.17
+    low: 0.14
+    high: 0.24
+    flag: measured
+    source: "Stelzle 2025 Table 2: unaware 15.4%, aware-untreated 20.9%. Used only for the 'advanced HIV only' diagnostic variant; the main definition counts all untreated PLHIV."
+
+drugs:
+  ocs_long_term_hic:   # share of adults on oral glucocorticoids >= 3 months (point prevalence)
+    value: 0.0085
+    low: 0.006
+    high: 0.012
+    flag: derived
+    source: "Adult-weighted HIC average: US 1.2% (95% CI 1.1-1.4; Overman et al. Arthritis Care Res 2013, NHANES 1999-2008) for ~23% of HIC adults; elsewhere ~0.75%: UK 0.79% in 2008 (0.59% in 1989; Fardet et al. Rheumatology 2011, THIN), UK 0.9% (van Staa 2000, GPRD), France 0.6-0.7% (Benard-Laribiere 2017), Iceland 0.5-0.7% (>90 DDD/yr). 0.23 x 1.2 + 0.77 x 0.75 = 0.85%. Held flat 2000-2024 (Nordic any-use H02AB flat at 42-46/1000)."
+  ocs_long_term_lmic:
+    value: 0.0045
+    low: 0.0025
+    high: 0.007
+    flag: assumed
+    source: "Weak evidence. Rural Kerala: oral glucocorticoid >1 month in 0.46% of people (research/immunosuppressants.md s4). QUEST-RA: prednisone more common in low-GDP countries (60% vs 42% of RA patients), lower diagnosis and younger populations pull the other way. Applied to adults 18+."
+  l04a_exclusion:   # share of L04A users counted in the transplant/cancer components instead
+    value: 0.10
+    low: 0.05
+    high: 0.15
+    flag: derived
+    source: "Socialstyrelsen/FHI subgroup counts: calcineurin inhibitors ~7% and myeloma drugs (lenalidomide/pomalidomide) ~2% of L04A users, plus part of mycophenolate (research/immunosuppressants.md s5)."
+  point_vs_annual_users:   # point prevalence / users with >=1 dispensing in year
+    value: 0.80
+    low: 0.65
+    high: 0.95
+    flag: assumed
+    source: "Assumption: annual-user counts include people who start, stop or use briefly during the year; long-term DMARD/biologic persistence is high, so most annual users are current users at any given time."
+  hic_vs_nordic:   # other HIC per-capita non-glucocorticoid immunosuppressant use relative to Sweden/Norway
+    value: 0.80
+    low: 0.55
+    high: 1.10
+    flag: assumed
+    source: "Assumption. England INFORM 2022: 0.70% of age>=12 had immunosuppressive therapy within 12 months (Evans 2023 Table 2), below the Nordic L04A annual-user rate (~1.5% of all ages, 2022). US Wallace 2021: 2.8% of insured adults 18-64 drug-immunosuppressed (incl. glucocorticoids, antineoplastics), consistent with similar or higher US use."
+  lmic_vs_nordic:   # LMIC per-capita non-glucocorticoid immunosuppressant use relative to Nordic, by group
+    flag: assumed
+    source: "Assumption. RA prevalence SSA vs HIC ~0.33 (GBD 2021 age-standardised 96 vs 288/100k); advanced RA therapy 2.7% (low-HDI) vs 38.8% (very-high-HDI) (COVAD-2); biologics 7.5% vs 25% in low- vs high-GDP RA patients (QUEST-RA). Agent-suggested LMIC level 0.1-0.3% of population in 2024."
+    UM: {value: 0.15, low: 0.06, high: 0.30}
+    LM: {value: 0.06, low: 0.02, high: 0.15}
+    L:  {value: 0.03, low: 0.01, high: 0.08}
+  ocs_also_on_l04a:   # share of long-term OCS users also counted among L04A users
+    value: 0.20
+    low: 0.10
+    high: 0.35
+    flag: derived
+    source: "Wallace et al. JAMA Netw Open 2021 Table 2: among drug-immunosuppressed adults, category shares (oral GC>=30d 40.9%, methotrexate 24.5%, TNF 22.7%, other biologic/JAK 13.7%, antineoplastic 18.0%) sum to ~120%, implying >=20% belong to 2+ categories; RA patients commonly co-prescribed prednisone and methotrexate."
+  ocs_with_active_cancer:   # share of long-term OCS users already counted in the cancer component
+    value: 0.10
+    low: 0.05
+    high: 0.15
+    flag: assumed
+    source: "Assumption (research/immunosuppressants.md s5): Fardet 2011 shows long-term GC use dominated by PMR/GCA, RA, COPD/asthma, IBD; Wallace's 73.8% cancer-code overlap is a coding upper bound."
+
+small_groups:
+  pid_per_100k:
+    flag: measured (bounds) / assumed (central)
+    source: "Diagnosed PID: registries ~4-5/100k (France CEREDIH 4.4); INFORM England 2022: any PID 78/100k, moderate-severe 11/100k (Evans 2023); Boyle & Buckley 2007: ~1 in 1,200 (83/100k, US telephone survey). LMIC: far lower diagnosis and survival (assumption)."
+    H:    {value: 50, low: 11, high: 83}
+    LMIC: {value: 10, low: 2, high: 40}
+  asplenia_per_100k:
+    flag: assumed (derived from measured incidence)
+    source: "Surgical splenectomy ~7/100k/yr (Denmark, Thomsen et al. Ann Intern Med 2009; US) x mean years lived after splenectomy. Splenectomy cohorts include many older and cancer patients with high early mortality, so mean survival is assumed ~14 years in HIC (range 7-24). LMIC: lower surgical access and survival, assumed ~50/100k (range 15-150). No sourced prevalence of living asplenic people was found."
+    H:    {value: 100, low: 50, high: 170}
+    LMIC: {value: 50, low: 15, high: 150}
+
+sickle_cell:   # sensitivity variant: functional asplenia
+  flag: measured (counts) / assumed (HIC share)
+  source: "GBD 2021 Sickle Cell Disease Collaborators, Lancet Haematol 2023: 5.46M people living with SCD in 2000, 7.74M in 2021 (5.68M in sub-Saharan Africa). Linear interpolation; 2022-2024 extrapolated with the 2000-2021 trend (flagged). CDC/ACIP and IDSA 2013 treat SCD as functional asplenia. HIC share assumed 2.5% (1-4%)."
+  points: {2000: 5460000, 2021: 7740000}
+  hic_share: {value: 0.025, low: 0.01, high: 0.04}
+
+overlap:
+  hsct_in_heme_prevalence:   # share of HSCT recipients in window already in 5-year haem prevalence
+    value: 0.85
+    low: 0.75
+    high: 0.92
+    flag: assumed
+    source: "Assumption pending transplant research: most HSCT are for haematological malignancy (myeloma, lymphoma, leukaemia), diagnosed within ~5 years of transplant."
+
+sot:
+  loss_rate:   # annual rate of graft loss or death among prevalent recipients, US, ~2001
+    flag: derived
+    source: "Derived from US registry series: lambda = (P(t-1) + T(t) - P(t)) / P(t-1). Kidney: USRDS ADR 2026 Ref. Table D.1 functioning graft + Table E.7 transplants (research/transplant_prevalence_usrds.csv): 0.086 (2001) falling to ~0.06 (2017-2019, 2023) and 0.056 (2024). Liver/heart/lung/intestine: OPTN/SRTR 2010 Annual Report Tables x.16 (2001-2008, research/transplant_prevalence_srtr.csv). Range +/-20% (assumption). Pancreas: no series; set between kidney and liver (assumption)."
+    kidney:      {value: 0.085, low: 0.07, high: 0.10, y2024: 0.058}
+    liver:       {value: 0.107, low: 0.09, high: 0.13}
+    heart:       {value: 0.092, low: 0.075, high: 0.11}
+    lung:        {value: 0.163, low: 0.13, high: 0.20}
+    pancreas:    {value: 0.095, low: 0.075, high: 0.12, flag: assumed}
+    small_bowel: {value: 0.22, low: 0.15, high: 0.32}
+  initial_ratio:   # prevalent recipients / annual transplants in 2000 (US)
+    flag: measured
+    source: "US 2000: kidney 107,498 functioning grafts / 15,220 transplants = 7.06 (USRDS); liver 25,964/4,954 = 5.2; heart 16,412/2,246 = 7.3; lung 3,719/959 = 3.9; intestine 193/80 = 2.4 (OPTN/SRTR 2010 report). Pancreas assumed ~5 (kidney-pancreas and pancreas-alone counts 4,969+673+339 relative to ~1,400 pancreas tx/yr). European kidney ratios were higher (ERA 2009: 9-16; UK 2010: 9.8), so the range is skewed upward."
+    kidney:      {value: 7.06, low: 6.0, high: 10.0}
+    liver:       {value: 5.2, low: 4.5, high: 7.0}
+    heart:       {value: 7.3, low: 6.0, high: 9.0}
+    lung:        {value: 3.9, low: 3.0, high: 5.0}
+    pancreas:    {value: 5.0, low: 3.5, high: 6.5, flag: assumed}
+    small_bowel: {value: 2.4, low: 1.5, high: 3.5}
+  lmic_loss_multiplier:
+    value: 1.5
+    low: 1.1
+    high: 2.2
+    flag: assumed
+    source: "Assumption: worse graft and patient survival in LMIC programmes (cost of immunosuppression, infection). To be replaced if LMIC survival data are found (see research/transplant.md)."
+  lmic_initial_ratio_multiplier:
+    value: 0.6
+    low: 0.4
+    high: 0.9
+    flag: assumed
+    source: "Assumption: younger programmes and higher attrition imply a smaller accumulated stock relative to annual activity in 2000."
+  other_hic:   # high-income countries other than the US
+    source: "Derived from NHSBT annual activity reports (UK, 2010-2026: kidney 26,500->47,200 recipients; median annual loss 0.048 kidney, 0.052 liver, 0.071 cardiothoracic, 0.071 pancreas) and ANZDATA 48th report Table 7.1 (Australia kidney 2006-2025, loss 0.051) (research/transplant_prevalence_nhsbt.csv, _anzdata.csv). Those are 2010-2025 rates; 2001 rates = x1.3, the US-measured decline in loss from 2001 to ~2015 (0.086/0.063 = 1.37). Initial ratios from UK 2010 (kidney 9.8, liver 11.3, cardiothoracic 12.9, pancreas 6.0) and ERA 2009 kidney ratios (9-16), reduced ~10% for 2000 (assumption). Lung/small bowel: US values."
+    flag: derived
+    loss_rate_2001:
+      kidney:      {value: 0.064, low: 0.055, high: 0.085}
+      liver:       {value: 0.068, low: 0.058, high: 0.10}
+      heart:       {value: 0.092, low: 0.075, high: 0.11}
+      lung:        {value: 0.163, low: 0.13, high: 0.20}
+      pancreas:    {value: 0.092, low: 0.075, high: 0.12}
+      small_bowel: {value: 0.22, low: 0.15, high: 0.32}
+    initial_ratio:
+      kidney:      {value: 9.0, low: 7.0, high: 11.0}
+      liver:       {value: 8.0, low: 5.2, high: 11.0}
+      heart:       {value: 9.0, low: 7.3, high: 12.0}
+      lung:        {value: 3.9, low: 3.0, high: 5.0}
+      pancreas:    {value: 5.0, low: 3.5, high: 6.5}
+      small_bowel: {value: 2.4, low: 1.5, high: 3.5}
+
+hsct:
+  global_points:   # first HSCT per year, world (WBMT)
+    flag: measured
+    source: "WBMT surveys (research/transplant_hsct_wbmt_global_by_year.csv): 46,563 (2006, revised; Niederwieser Haematologica 2022 T1), 48,709 (2007, Atsuta 2024), 51,536 (2008, Gratwohl 2013), 68,146 (2012, Niederwieser BMT 2016), 71,036 (2013, BMT 2019), 82,718 (2016), 93,105 (2018, Atsuta Haematologica 2024 T1). Linear interpolation between survey years."
+    points: {2006: 46563, 2007: 48709, 2008: 51536, 2012: 68146, 2013: 71036, 2016: 82718, 2018: 93105}
+  growth_before_2006:
+    value: 0.04
+    low: 0.025
+    high: 0.06
+    flag: derived
+    source: "EBMT activity: 19,136 HSCT in 2000 (research/transplant_hsct_ebmt_by_year.csv) vs WBMT Europe 24,216 in 2006 -> ~4%/yr. Applied to the world back to 2000 (6-year back-extrapolation, flagged)."
+  growth_after_2018:
+    value: 0.025
+    low: 0.0
+    high: 0.05
+    flag: assumed
+    source: "Assumption. No WBMT global count after 2018. EBMT Europe flat (48,512 in 2019; 47,204 in 2024); growth continued in Asia and Latin America (WBMT 2016-18: +6%/yr globally). 2019-2024 extrapolated (flagged)."
+  hic_share:
+    flag: derived
+    source: "WBMT regional counts (Niederwieser 2022 T1 for 2006; Atsuta 2024 T1 for 2018): Europe 24,216 / 40,303; North America 12,188 / 21,466; SEAR/WPR 7,096 / 22,698; Latin America 1,833 / 5,335; EMR/AFR 1,230 / 3,303. HIC share computed assuming (judgement) Europe 90% HIC, North America 100%, SEAR/WPR 55% (2006) and 45% (2018) HIC (Japan, Korea, Australia vs China, India), Latin America 15%, EMR/AFR 35%: 0.83 (2006), 0.75 (2018). Interpolated; held flat outside."
+    y2006: {value: 0.83, low: 0.78, high: 0.88}
+    y2018: {value: 0.75, low: 0.68, high: 0.82}
+  lmic_split: {UM: 0.80, LM: 0.19, L: 0.01, flag: assumed, source: "Assumption: LMIC HSCT is dominated by China, Brazil, Iran, Turkey (UM) and India (LM); WBMT shows ~28 per 10M in EMR/AFR."}
+  allo_share:
+    flag: measured
+    source: "WBMT: allo 20,333/46,563 = 0.44 (2006); 44,425/93,105 = 0.48 (2018). Interpolated."
+    y2006: 0.44
+    y2018: 0.48
+  person_years_in_window:   # mean survivors per annual HSCT cohort within 2 years of transplant (= integral of survival over 0-2y)
+    flag: derived
+    source: "US CIBMTR 2019-2023 (Summary Slides 2025): allo survival ~76% at 1y, 67% at 2y; auto ~94%, 89%. Trapezoid over 0-2y: allo (1+0.76)/2 + (0.76+0.67)/2 = 1.595; auto 1.885. Brazil (SBTMO, 2012-2023): allo 68.5%/59.8%, auto 88.9%/82.0% -> allo 1.48, auto 1.83 used for LMIC. Range +/-10%."
+    allo_hic:  {value: 1.60, low: 1.44, high: 1.75}
+    auto_hic:  {value: 1.89, low: 1.75, high: 1.97}
+    allo_lmic: {value: 1.48, low: 1.30, high: 1.63}
+    auto_lmic: {value: 1.83, low: 1.65, high: 1.95}
+  allo_long_term_on_is:   # allo survivors 2-5 years post-transplant still on systemic immunosuppression (chronic GVHD)
+    value: 0.20
+    low: 0.10
+    high: 0.35
+    flag: assumed
+    source: "Assumption: chronic GVHD requiring prolonged systemic immunosuppression affects a minority of long-term allo survivors. Applied to 3 years of cohorts (2-5y post) with 3-year survival 63.6% (CIBMTR 2019-23, measured)."
+
+topdown:   # direct prevalence anchors (share of population in the stated age range immunocompromised)
+  source: "research/anchors.md section A. core=true: records/claims-based or narrow self-report definitions closest to this project's definition, with weight split across repeated years of one study. Excluded from the core fit (reported as alternative levels): INFORM broad (includes any solid tumour diagnosed in the last 5 years, 2.6% of the population), NHIS 2021 (changed questions, 12-month window), Clalit (severe only), Wallace (drug-only, ages 18-64), OpenSAFELY (primary-care codes only, steroids excluded; lower bound)."
+  flag: measured
+  max_abs_slope: {value: 0.05, flag: assumed, source: "Bootstrap slopes clipped to +/-5%/yr so that extrapolation outside 2013-2022 stays bounded."}
+  anchors:
+    - {study: Harpaz2016_NHIS, year: 2013, prevalence: 0.027, weight: 1.0, core: true, geo: US, age: "18+", note: "self-report + treatment/condition; JAMA 2016"}
+    - {study: Germany_SHI, year: 2020, prevalence: 0.0277, weight: 0.333, core: true, geo: DE, age: "12+", note: "claims; Haeckl DMW 2024 (derived %)"}
+    - {study: Germany_SHI, year: 2021, prevalence: 0.0281, weight: 0.333, core: true, geo: DE, age: "12+", note: "claims; Weinmann-Menke Infection 2025"}
+    - {study: Germany_SHI, year: 2022, prevalence: 0.0268, weight: 0.333, core: true, geo: DE, age: "12+", note: "claims; Weinmann-Menke Infection 2025"}
+    - {study: EPOCH_US, year: 2022, prevalence: 0.029, weight: 1.0, core: true, geo: US, age: all, note: "claims; Ketkar Adv Ther 2024"}
+    - {study: Maccabi, year: 2019, prevalence: 0.02, weight: 1.0, core: true, geo: IL, age: "18+", note: "HMO registry; Shapiro Ben David Vaccines 2022"}
+    - {study: France_SNDS, year: 2018, prevalence: 0.014, weight: 1.0, core: true, geo: FR, age: "18+", note: "claims algorithms; Wyplosz 2021 (570,035; % derived)"}
+    - {study: INFORM_broad, year: 2022, prevalence: 0.039, weight: 0.5, core: false, geo: UK-ENG, age: "12+", note: "EHR, broad incl. solid tumour <=5y; Evans 2023"}
+    - {study: INFORM_broad, year: 2023, prevalence: 0.040, weight: 0.5, core: false, geo: UK-ENG, age: "12+", note: "Quint 2025"}
+    - {study: NHIS2021, year: 2021, prevalence: 0.066, weight: 1.0, core: false, geo: US, age: "18+", note: "self-report, new questions; Martinson & Lapham JAMA 2024"}
+    - {study: OpenSAFELY, year: 2022, prevalence: 0.025, weight: 1.0, core: false, geo: UK-ENG, age: "18+", note: "primary care codes only, lower bound; Parker 2026"}

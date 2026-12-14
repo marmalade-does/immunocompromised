@@ -1,0 +1,61 @@
+edition,group,site,incidence,deaths,prev5y,source_file
+2022,World,Non-Hodgkin lymphoma,553389,250679,1738516,wb_globocan2022_900-world-fact-sheet.pdf
+2022,World,Leukaemia,487294,305405,1454585,wb_globocan2022_900-world-fact-sheet.pdf
+2022,World,Multiple myeloma,187952,121388,538948,wb_globocan2022_900-world-fact-sheet.pdf
+2022,World,Hodgkin lymphoma,82469,22733,292256,wb_globocan2022_900-world-fact-sheet.pdf
+2022,World,All cancers,19976499,9743832,53504187,wb_globocan2022_900-world-fact-sheet.pdf
+2022,World,All cancers excl. NMSC,18741966,9674416,49322012,wb_globocan2022_900-world-fact-sheet.pdf
+2022,High income,Non-Hodgkin lymphoma,254091,90169,849964,wb_globocan2022_987-high-income-fact-sheet.pdf
+2022,High income,Leukaemia,185558,95793,584691,wb_globocan2022_987-high-income-fact-sheet.pdf
+2022,High income,Multiple myeloma,93717,50805,283779,wb_globocan2022_987-high-income-fact-sheet.pdf
+2022,High income,Hodgkin lymphoma,29185,4285,119796,wb_globocan2022_987-high-income-fact-sheet.pdf
+2022,High income,All cancers,7775879,2834224,24362478,wb_globocan2022_987-high-income-fact-sheet.pdf
+2022,High income,All cancers excl. NMSC,6780844,2815677,20926256,wb_globocan2022_987-high-income-fact-sheet.pdf
+2022,Upper middle income,Non-Hodgkin lymphoma,158383,77476,500760,wb_globocan2022_988-upper-middle-income-fact-sheet.pdf
+2022,Upper middle income,Leukaemia,156765,102322,474593,wb_globocan2022_988-upper-middle-income-fact-sheet.pdf
+2022,Upper middle income,Multiple myeloma,57262,38874,163796,wb_globocan2022_988-upper-middle-income-fact-sheet.pdf
+2022,Upper middle income,Hodgkin lymphoma,22024,6930,78110,wb_globocan2022_988-upper-middle-income-fact-sheet.pdf
+2022,Upper middle income,All cancers,7811817,4105041,19128238,wb_globocan2022_988-upper-middle-income-fact-sheet.pdf
+2022,Upper middle income,All cancers excl. NMSC,7640668,4078123,18575554,wb_globocan2022_988-upper-middle-income-fact-sheet.pdf
+2022,Lower middle income,Leukaemia,125269,92763,352472,wb_globocan2022_989-lower-middle-income-fact-sheet.pdf
+2022,Lower middle income,Non-Hodgkin lymphoma,118468,68842,336506,wb_globocan2022_989-lower-middle-income-fact-sheet.pdf
+2022,Lower middle income,Multiple myeloma,33445,28694,84027,wb_globocan2022_989-lower-middle-income-fact-sheet.pdf
+2022,Lower middle income,Hodgkin lymphoma,26424,9423,82172,wb_globocan2022_989-lower-middle-income-fact-sheet.pdf
+2022,Lower middle income,All cancers,3809123,2415654,8876145,wb_globocan2022_989-lower-middle-income-fact-sheet.pdf
+2022,Lower middle income,All cancers excl. NMSC,3755395,2396776,8717694,wb_globocan2022_989-lower-middle-income-fact-sheet.pdf
+2022,Low income,Non-Hodgkin lymphoma,19988,13176,44570,wb_globocan2022_990-low-income-fact-sheet.pdf
+2022,Low income,Leukaemia,17447,13168,36947,wb_globocan2022_990-low-income-fact-sheet.pdf
+2022,Low income,Hodgkin lymphoma,4089,1912,9865,wb_globocan2022_990-low-income-fact-sheet.pdf
+2022,Low income,Multiple myeloma,2795,2448,5587,wb_globocan2022_990-low-income-fact-sheet.pdf
+2022,Low income,All cancers,501199,349121,959017,wb_globocan2022_990-low-income-fact-sheet.pdf
+2022,Low income,All cancers excl. NMSC,491596,344747,936891,wb_globocan2022_990-low-income-fact-sheet.pdf
+2024,World,Non-Hodgkin lymphoma,562793,234903,1721285,gco_factsheet_900-world.pdf
+2024,World,Leukaemia,495113,292234,1488016,gco_factsheet_900-world.pdf
+2024,World,Multiple myeloma,196157,119029,554606,gco_factsheet_900-world.pdf
+2024,World,Hodgkin lymphoma,84495,19515,295417,gco_factsheet_900-world.pdf
+2024,World,All cancers,20636441,9762507,54244091,gco_factsheet_900-world.pdf
+2024,World,All cancers excl. NMSC,19498127,9703786,50476110,gco_factsheet_900-world.pdf
+2024,High income,Non-Hodgkin lymphoma,255345,89297,872963,gco_factsheet_987-high-income.pdf
+2024,High income,Leukaemia,184632,94390,605391,gco_factsheet_987-high-income.pdf
+2024,High income,Multiple myeloma,93512,49473,293010,gco_factsheet_987-high-income.pdf
+2024,High income,Hodgkin lymphoma,29257,4330,123405,gco_factsheet_987-high-income.pdf
+2024,High income,All cancers,7809574,2861338,24725207,gco_factsheet_987-high-income.pdf
+2024,High income,All cancers excl. NMSC,6923690,2843012,21654440,gco_factsheet_987-high-income.pdf
+2024,Upper middle income,Non-Hodgkin lymphoma,162077,72775,487571,gco_factsheet_988-upper-middle-income.pdf
+2024,Upper middle income,Leukaemia,161488,98773,489972,gco_factsheet_988-upper-middle-income.pdf
+2024,Upper middle income,Multiple myeloma,62779,40000,171469,gco_factsheet_988-upper-middle-income.pdf
+2024,Upper middle income,Hodgkin lymphoma,23348,6726,82923,gco_factsheet_988-upper-middle-income.pdf
+2024,Upper middle income,All cancers,8131437,4077806,19563708,gco_factsheet_988-upper-middle-income.pdf
+2024,Upper middle income,All cancers excl. NMSC,7946964,4050974,19025555,gco_factsheet_988-upper-middle-income.pdf
+2024,Lower middle income,Leukaemia,127479,84646,348025,gco_factsheet_989-lower-middle-income.pdf
+2024,Lower middle income,Non-Hodgkin lymphoma,123481,62135,317786,gco_factsheet_989-lower-middle-income.pdf
+2024,Lower middle income,Multiple myeloma,35769,26638,82803,gco_factsheet_989-lower-middle-income.pdf
+2024,Lower middle income,Hodgkin lymphoma,26502,6994,77014,gco_factsheet_989-lower-middle-income.pdf
+2024,Lower middle income,All cancers,4034958,2418722,8788472,gco_factsheet_989-lower-middle-income.pdf
+2024,Lower middle income,All cancers excl. NMSC,3981675,2408076,8657802,gco_factsheet_989-lower-middle-income.pdf
+2024,Low income,Non-Hodgkin lymphoma,19556,9668,37800,gco_factsheet_990-low-income.pdf
+2024,Low income,Leukaemia,19409,13041,39568,gco_factsheet_990-low-income.pdf
+2024,Low income,Hodgkin lymphoma,4685,1298,9945,gco_factsheet_990-low-income.pdf
+2024,Low income,Multiple myeloma,3177,2317,5400,gco_factsheet_990-low-income.pdf
+2024,Low income,All cancers,582534,365867,998217,gco_factsheet_990-low-income.pdf
+2024,Low income,All cancers excl. NMSC,572236,363588,979637,gco_factsheet_990-low-income.pdf

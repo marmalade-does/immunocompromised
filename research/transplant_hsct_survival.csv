@@ -1,0 +1,36 @@
+# Source: overall survival (OS) after HSCT from registry sources read 2026-12-11. 'measured_exact' = number printed in text/notes; 'chart_read' = read by eye from Kaplan-Meier figure (+/- ~2 percentage points). CIBMTR = CIBMTR US Summary Slides 2025 (slides 60-61 + speaker notes); Brazil = Simione et al. JBMTCT 2025;6(1):270 (HCTBR SBTMO-CIBMTR registry, 44 centres, 2012-2023).
+setting,country_income,transplant_type,cohort_years,n,timepoint,os_pct,ci_or_range,value_type,source,notes
+US,HIC,allo,2019-2023,43494,1y,76,,chart_read,CIBMTR Summary Slides 2025 slide 60,first alloHCT all indications/ages
+US,HIC,allo,2019-2023,43494,2y,67,,chart_read,CIBMTR Summary Slides 2025 slide 60,
+US,HIC,allo,2019-2023,43494,3y,63.6,63.1-64.1,measured_exact,CIBMTR Summary Slides 2025 slide 60 notes,
+US,HIC,allo,2014-2018,41307,1y,72,,chart_read,CIBMTR Summary Slides 2025 slide 60,
+US,HIC,allo,2014-2018,41307,2y,62,,chart_read,CIBMTR Summary Slides 2025 slide 60,
+US,HIC,allo,2014-2018,41307,3y,58.6,58.1-59.1,measured_exact,CIBMTR Summary Slides 2025 slide 60 notes,
+US,HIC,allo,2009-2013,35187,1y,67,,chart_read,CIBMTR Summary Slides 2025 slide 60,
+US,HIC,allo,2009-2013,35187,2y,57,,chart_read,CIBMTR Summary Slides 2025 slide 60,
+US,HIC,allo,2009-2013,35187,3y,52.8,52.2-53.3,measured_exact,CIBMTR Summary Slides 2025 slide 60 notes,
+US,HIC,allo,2004-2008,26038,1y,62,,chart_read,CIBMTR Summary Slides 2025 slide 60,
+US,HIC,allo,2004-2008,26038,2y,52,,chart_read,CIBMTR Summary Slides 2025 slide 60,
+US,HIC,allo,2004-2008,26038,3y,47.6,46.9-48.2,measured_exact,CIBMTR Summary Slides 2025 slide 60 notes,
+US,HIC,auto,2019-2023,59171,1y,94,,chart_read,CIBMTR Summary Slides 2025 slide 61,first autoHCT all indications
+US,HIC,auto,2019-2023,59171,2y,89,,chart_read,CIBMTR Summary Slides 2025 slide 61,
+US,HIC,auto,2019-2023,59171,3y,83.9,83.5-84.2,measured_exact,CIBMTR Summary Slides 2025 slide 61 notes,
+US,HIC,auto,2014-2018,56463,1y,92,,chart_read,CIBMTR Summary Slides 2025 slide 61,
+US,HIC,auto,2014-2018,56463,2y,86,,chart_read,CIBMTR Summary Slides 2025 slide 61,
+US,HIC,auto,2014-2018,56463,3y,81.2,80.8-81.5,measured_exact,CIBMTR Summary Slides 2025 slide 61 notes,
+US,HIC,auto,2009-2013,44954,1y,91,,chart_read,CIBMTR Summary Slides 2025 slide 61,
+US,HIC,auto,2009-2013,44954,2y,84,,chart_read,CIBMTR Summary Slides 2025 slide 61,
+US,HIC,auto,2009-2013,44954,3y,77.8,77.5-78.2,measured_exact,CIBMTR Summary Slides 2025 slide 61 notes,
+US,HIC,auto,2004-2008,30358,1y,87,,chart_read,CIBMTR Summary Slides 2025 slide 61,
+US,HIC,auto,2004-2008,30358,2y,78,,chart_read,CIBMTR Summary Slides 2025 slide 61,
+US,HIC,auto,2004-2008,30358,3y,70.8,70.3-71.4,measured_exact,CIBMTR Summary Slides 2025 slide 61 notes,
+US,HIC,allo,2018,,100d,92,92-93,measured_exact,D'Souza BBMT 2020 PMC7404814,
+US,HIC,auto,2018,,100d,98,98-99,measured_exact,D'Souza BBMT 2020 PMC7404814,
+US adults,HIC,allo,2010-2019,,3y,53,,measured_exact,Auletta TCT 2022 PMC9840526,"100-day 90%"
+US children,HIC,allo,2010-2019,,3y,74,,measured_exact,Auletta TCT 2022 PMC9840526,"100-day 93%"
+Brazil,UMIC,allo,2012-2023,5984,1y,68.5,,measured_exact,Simione JBMTCT 2025 Results/Fig 1,"100d 84.9%; 6m 77.8%"
+Brazil,UMIC,allo,2012-2023,5984,2y,59.8,,measured_exact,Simione JBMTCT 2025 abstract/Results,"MRD 61.8, mismatched related 54.0, unrelated 63.3; 2y NRM 21.6%"
+Brazil,UMIC,auto,2012-2023,5226,1y,88.9,,measured_exact,Simione JBMTCT 2025 Results/Fig 1,"100d 96.0%"
+Brazil,UMIC,auto,2012-2023,5226,2y,82.0,,measured_exact,Simione JBMTCT 2025 abstract/Results,"2y NRM 8.0%"
+CIBMTR 38 countries (ALL),lowest HDI quartile,allo,2005-2013,697,100d,77,,measured_exact,Wood WA et al. BBMT 2018;24:1928 PMC6146070 abstract,"vs 88% for all other HDI quartiles; HR 2.42 (1.64-3.57)"
+WBMT 9 registries (MM upfront auto),mixed,auto,2013-2017,61725,3y,69-84,range across registries,measured_exact,WBMT Am J Hematol 2024 PMC11758675 abstract,"NRM 1-3% at 12 months; median OS 90.2 months"

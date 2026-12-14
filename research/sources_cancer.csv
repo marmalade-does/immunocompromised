@@ -1,0 +1,97 @@
+url,title,access_date,what_taken,status
+https://gco.iarc.who.int/today/en/dataviz/tables,GCO Cancer Today dataviz page (HTML + JS bundle inspected for API endpoints),2026-12-11,Found API base https://canapi.iarc.who.int/api/globocan/v3/[vdb]/ ; default_db 2024,success
+https://canapi.iarc.who.int/api/globocan/v3/2024/meta/update/,GCO API version history,2026-12-11,"Release list: GLOBOCAN 2024 released 08-07-2026; 2024 1.1 (uncertainty intervals) 08-10-2026; 2022 1.2 dated 27-03-2025",success
+https://canapi.iarc.who.int/api/globocan/v3/2024/meta/cancers/all/,GCO 2024 cancer code list,2026-12-11,Cancer codes (33 HL; 34 NHL; 35 MM; 36 leukaemia; 39 all; 40 all excl NMSC) -> data/raw/cancer/gco2024_meta_cancers.json,success
+https://canapi.iarc.who.int/api/globocan/v3/2024/meta/populations/all/,GCO 2024 population list,2026-12-11,"238 populations with ISO3, World Bank income group (987-990), HDI, WHO region -> gco2024_meta_populations.json",success
+https://canapi.iarc.who.int/api/globocan/v3/2024/data/rate/0/0/all/{39|40|33|34|35|36}/?ages_group=0_17,GLOBOCAN 2024 incidence both sexes all countries+aggregates,2026-12-11,"Incidence counts with 95% UI, population; 6 JSON files gco2024_type0_*",success
+https://canapi.iarc.who.int/api/globocan/v3/2024/data/rate/2/0/all/{39|40|33|34|35|36}/?ages_group=0_17,GLOBOCAN 2024 1/3/5-year prevalence both sexes all countries+aggregates,2026-12-11,6 JSON files gco2024_type2_*,success
+https://canapi.iarc.who.int/api/globocan/v3/2024/data/rate/{0|2}/0/900_987_988_989_990/33_34_35_36_39_40/?ages_group=0_17,GLOBOCAN 2024 world + World Bank income group aggregates,2026-12-11,Incidence (with UI) and 1/3/5y prevalence by income group,success
+https://canapi.iarc.who.int/api/globocan/v3/2022/meta/cancers/all/,GLOBOCAN 2022 via API v3 (also tried v2; versions 2022_1.2; 2020; 2018; ps; 2024dev),2026-12-11,none,"failure: API returns SQL error; only the 2024 database is served (2022 country-level no longer queryable)"
+https://gco.iarc.who.int/gateway_prod/api/globocan/v2/2022/data/rate/0/0/900/40/,Old GCO gateway API for 2022,2026-12-11,none,failure: returns HTML app shell not data
+https://gco.iarc.fr/gateway_prod/api/globocan/v2/2022/data/rate/0/0/900/40/,Old gco.iarc.fr gateway (2018/2020/2022),2026-12-11,none,failure: connection failed (host unreachable)
+https://gco.iarc.who.int/media/globocan/factsheets/populations/900-world-fact-sheet.pdf,GLOBOCAN 2024 World fact sheet,2026-12-11,"World 2024 incidence, deaths, 5y prevalence by site -> gco_factsheet_900-world.pdf",success
+https://gco.iarc.who.int/media/globocan/factsheets/populations/987-high-income-fact-sheet.pdf,GLOBOCAN 2024 High income fact sheet (also 988/989/990),2026-12-11,"Income-group 2024 incidence/deaths/5y prevalence by site -> gco_factsheet_98x/990*.pdf",success
+https://web.archive.org/web/20250523010514/https://gco.iarc.who.int/media/globocan/factsheets/populations/900-world-fact-sheet.pdf,GLOBOCAN 2022 (v1.1) World fact sheet (Wayback copy of free IARC PDF),2026-12-11,2022 world incidence/5y prevalence by site -> wb_globocan2022_900-world-fact-sheet.pdf,success
+https://web.archive.org/web/20251214033414/https://gco.iarc.who.int/media/globocan/factsheets/populations/987-high-income-fact-sheet.pdf,GLOBOCAN 2022 (v1.1) High income fact sheet (Wayback),2026-12-11,2022 HIC incidence/5y prevalence by site,success
+https://web.archive.org/web/20250530023521/https://gco.iarc.who.int/media/globocan/factsheets/populations/988-upper-middle-income-fact-sheet.pdf,GLOBOCAN 2022 Upper middle income fact sheet (Wayback),2026-12-11,2022 UMIC incidence/5y prevalence by site,success
+https://web.archive.org/web/20250922144723/https://gco.iarc.who.int/media/globocan/factsheets/populations/989-lower-middle-income-fact-sheet.pdf,GLOBOCAN 2022 Lower middle income fact sheet (Wayback),2026-12-11,2022 LMIC incidence/5y prevalence by site,success
+https://web.archive.org/web/20250814154039/https://gco.iarc.who.int/media/globocan/factsheets/populations/990-low-income-fact-sheet.pdf,GLOBOCAN 2022 Low income fact sheet (Wayback),2026-12-11,2022 LIC incidence/5y prevalence by site,success
+https://web.archive.org/web/20210226164718/https://gco.iarc.fr/today/data/factsheets/populations/900-world-fact-sheets.pdf,GLOBOCAN 2020 World fact sheet (Wayback),2026-12-11,"2020 world: 19,292,789 new cases; 50,550,287 5y prevalent",success
+https://web.archive.org/web/20190620115123/http://gco.iarc.fr/today/data/factsheets/populations/900-world-fact-sheets.pdf,GLOBOCAN 2018 World fact sheet (Wayback),2026-12-11,"2018 world: 18,078,957 new cases; 43,841,302 5y prevalent",success
+https://web.archive.org/cdx/search/cdx?url=gco.iarc.fr/today/data/factsheets/populations/&matchType=prefix,Wayback search for GLOBOCAN 2018/2020 income-group fact sheets,2026-12-11,none,failure: no archived income-group fact sheets found
+https://pubmed.ncbi.nlm.nih.gov/31078462/,Wilson et al. Lancet Oncol 2019 chemotherapy demands (PubMed abstract via E-utilities),2026-12-11,"9.8M (2018) and 15.0M (2040) first-course chemo; LMIC share 63% (6,162,240/9,782,783) and 67% (10,071,049/14,984,560); incidence 17.0M->26.0M -> pubmed_31078462_wilson2019_abstract.txt",success
+https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(19)30163-9/fulltext,Wilson et al. 2019 full text + appendix,2026-12-11,none,failure: paywalled / Cloudflare 403; archived copy not used (paywall)
+https://researchers.westernsydney.edu.au/en/publications/estimates-of-global-chemotherapy-demands-and-corresponding-physic/,Western Sydney Univ repository record for Wilson 2019,2026-12-11,none,failure: HTTP 403
+https://www.ajmc.com/view/chemotherapy-demand-will-rise-significantly-by-2040-and-workforce-will-need-to-expand-with-it,AJMC news summary of Wilson 2019,2026-12-11,"Optimal utilisation 2040: 57% overall; UMIC 60%; HIC 55%",success
+https://www.unsw.edu.au/newsroom/news/2019/05/global-study-predicts-more-than-50--rise-in-chemotherapy-demand-,UNSW press release on Wilson 2019,2026-12-11,"LMIC 67% (10.1M of 15M) in 2040; 75% of additional 5.2M in LMIC; regional counts",success
+https://pubmed.ncbi.nlm.nih.gov/11905707/,Parkin et al. Global cancer statistics in the year 2000 (Lancet Oncol 2001) abstract,2026-12-11,"2000: 10 million new cases; 22 million living with cancer -> pubmed_11905707_abstract.txt",success
+https://pubmed.ncbi.nlm.nih.gov/11668491/,Parkin et al. Estimating the world cancer burden: Globocan 2000 (IJC 2001),2026-12-11,none,failure: no abstract in PubMed record (full text not accessed)
+https://pubmed.ncbi.nlm.nih.gov/15761078/,Parkin et al. Global cancer statistics 2002 abstract,2026-12-11,"2002: 10.9M new cases; 24.6M alive within 3 years",success
+https://pubmed.ncbi.nlm.nih.gov/21351269/,Ferlay et al. GLOBOCAN 2008 abstract,2026-12-11,2008: 12.7M new cases,success
+https://pubmed.ncbi.nlm.nih.gov/25220842/,Ferlay et al. GLOBOCAN 2012 abstract,2026-12-11,2012: 14.1M new cases,success
+https://pubmed.ncbi.nlm.nih.gov/30207593/,Bray et al. Global cancer statistics 2018 abstract,2026-12-11,2018: 18.1M (17.0M excl NMSC),success
+https://pubmed.ncbi.nlm.nih.gov/33538338/,Sung et al. Global cancer statistics 2020 abstract,2026-12-11,2020: 19.3M (18.1M excl NMSC),success
+https://pubmed.ncbi.nlm.nih.gov/38572751/,Bray et al. Global cancer statistics 2022 abstract,2026-12-11,2022: close to 20M incl NMSC,success
+https://pubmed.ncbi.nlm.nih.gov/42417444/,Sung et al. Global cancer statistics 2024 (CA Cancer J Clin 2026) abstract,2026-12-11,2024: 20.6M (19.5M excl NMSC); 9.8M deaths,success
+https://www.ebi.ac.uk/europepmc/webservices/rest/search,Europe PMC search API (multiple queries),2026-12-11,paper IDs and OA status,success
+https://www.ebi.ac.uk/europepmc/webservices/rest/MED/31078462/citations,Europe PMC citations of Wilson 2019,2026-12-11,list of citing papers,success
+https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8476341/fullTextXML,Fundytus et al. 2021 Lancet Oncol (essential cancer medicines availability survey),2026-12-11,"universal availability of top-20 medicines 9-54% LIC/LMIC, 13-90% UMIC, 68-94% HIC",success
+https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5834140/fullTextXML,Cherny et al. 2017 Ann Oncol ESMO antineoplastic availability study,2026-12-11,EML medicines availability/full-cost by income group,success
+https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11717413/fullTextXML,JNCI 2025 guideline-concordant treatment in SSA population-based cohort,2026-12-11,chemo/immunotherapy 24.7% of all; 50.7% of curable,success
+https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10628567/fullTextXML,Oncologist 2023 NHL treatment in SSA,2026-12-11,37.8% any lymphoma-directed therapy; 4.1% guideline,success
+https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10188596/fullTextXML,Zhang et al. 2023 Blood Cancer J (GBD 2019 haem malignancies),2026-12-11,global incidence 1990/2019 by haem type,success
+https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12687902/fullTextXML,GBD 2023 cancer collaborators Lancet 2025 (Europe PMC),2026-12-11,none,failure: HTTP 500
+https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12687902,GBD 2023 cancer Lancet 2025 (PMC author manuscript),2026-12-11,"Tables 1-2: 2023 incident cases by WB income group, haem types",success
+https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=12273037,Exp Hematol Oncol 2025 (GBD 2021 + GLOBOCAN 2022 haem malignancies),2026-12-11,prevalence/incidence 1990-2021 by SDI,success
+https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=13382633,iScience 2026 welfare burden haem malignancies,2026-12-11,nothing usable (monetised DALYs only),failure: no useful data
+https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=9393090,Lancet Oncol Commission on cancer in sub-Saharan Africa 2022 (PMC),2026-12-11,restates Wilson 63%/67%; no gap fraction,success
+https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=42159599,Ethiopia 2026 Oncologist (Addis Ababa registry treatment) abstract,2026-12-11,71.7% received chemotherapy (n=350 selected cancers),success
+https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=38414961,Rwanda 2023 abstract,2026-12-11,nothing used,failure: no useful data
+https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=34228485,Wilson 2021 JCO Glob Oncol abstract,2026-12-11,nothing used,failure: no useful data
+https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8719276,GBD 2019 cancer JAMA Oncol 2022 full text,2026-12-11,none,failure: body restricted by PMC
+https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=34967848,GBD 2019 cancer JAMA Oncol 2022 abstract,2026-12-11,23.6M cases 2019 (17.2M excl NMSC); +26.3% since 2010,success
+https://www.who.int/news/item/04-02-2020-who-outlines-steps-to-save-7-million-lives-from-cancer,WHO press release 4 Feb 2020,2026-12-11,>90% HIC vs <15% LIC comprehensive cancer treatment available in public system,success
+https://ghoapi.azureedge.net/api/Indicator,WHO GHO indicator search,2026-12-11,indicator code NCD_CCS_chemo,success
+https://ghoapi.azureedge.net/api/NCD_CCS_chemo,WHO GHO NCD Country Capacity Survey: chemotherapy generally available in public system,2026-12-11,2021 Yes/No by country,success
+https://api.worldbank.org/v2/country?format=json&per_page=400,World Bank country income levels (current classification),2026-12-11,income group mapping,success
+https://www.eurekalert.org/news-releases/769013,EurekAlert press release on Wilson 2019,2026-12-11,"58% (9.8M of 17M) of new cases required chemotherapy in 2018",success
+https://canceratlas.cancer.org/,ACS Cancer Atlas (claim '1 in 4 in SSA received adequate treatment'),2026-12-11,none,failure: seen only in search snippet; not opened/verified
+https://www.cdc.gov/cancer-preventing-infections/patients/index.html,CDC Preventing Infections in Cancer Patients (patients page),2026-12-11,none,failure: no relevant number on page
+https://www.cdc.gov/cancer/preventinfections/providers.htm,CDC PICP providers page,2026-12-11,none,failure: HTTP 404
+https://www.cdc.gov/cancer-preventing-infections/hcp/index.html,CDC PICP HCP page,2026-12-11,none,failure: HTTP 404
+https://archive.cdc.gov/www_cdc_gov/media/releases/2011/p1025_cancer_patients.html,CDC press release 2011-10-25,2026-12-11,">1 million patients receive cancer treatment in an outpatient oncology clinic each year",success
+https://www.cdcfoundation.org/pr/2019/picp10years,CDC Foundation PICP 10-years press release 2019,2026-12-11,"about 650,000 cancer patients receive chemotherapy in an outpatient oncology clinic each year",success
+https://www.cdc.gov/antimicrobial-resistance/media/pdfs/threat-modern-medicine-508.pdf,CDC Antibiotic-Resistant Infections Threaten Modern Medicine (2019),2026-12-11,"AROUND 650,000 people receive outpatient chemotherapy each year -> sact_cdc_threat_modern_medicine_508.pdf",success
+https://www.cdc.gov/antimicrobial-resistance/media/pdfs/2019-ar-threats-report-508.pdf,CDC AR Threats Report 2019,2026-12-11,none,failure: Access Denied (Akamai)
+https://www.cdc.gov/healthcare-associated-infections/hcp/prevention-healthcare/infection-control-outpatient-oncology.html,CDC Basic Infection Control Plan for Outpatient Oncology Settings,2026-12-11,">1 million chemo or radiation per year; cites Halpern & Yabroff 2008",success
+https://pmc.ncbi.nlm.nih.gov/articles/PMC6583836/,Jairam et al. JAMA Oncol 2019,2026-12-11,"~650,000 US patients receive systemic therapy or radiotherapy per year",success
+https://pubmed.ncbi.nlm.nih.gov/18584358/,Halpern & Yabroff 2008 Cancer Invest abstract (MEPS 2000-04),2026-12-11,">1.1 million receive chemotherapy or radiation per year; full text paywalled (not accessed)",success
+https://pubmed.ncbi.nlm.nih.gov/28437150/,Tai et al. JOP 2017 neutropenia hospitalizations abstract,2026-12-11,"91,560 adult + 16,859 child neutropenia hospitalizations 2012",success
+https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7426029/fullTextXML,Bright et al. IJE 2020 SACT data resource profile,2026-12-11,"209,922 patients and 1,220,370 cycles Apr 2017-Mar 2018 (Table 3)",success
+https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6503493/fullTextXML,Haslam & Prasad JAMA Netw Open 2019,2026-12-11,ICI eligibility 1.54% (2011) to 43.63% (2018),success
+https://www.ebi.ac.uk/europepmc/webservices/rest/PMC3107566/fullTextXML,Mariotto et al. JNCI 2011 (Europe PMC XML),2026-12-11,none,failure: HTTP 500
+https://pmc.ncbi.nlm.nih.gov/articles/PMC3107566/,Mariotto et al. JNCI 2011 cancer care costs/prevalence by phase,2026-12-11,prevalence by phase of care Table 2,success
+https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9891103/fullTextXML,Yabroff et al. JNCI 2021 Annual Report to the Nation Part 2,2026-12-11,MEPS 2008-12 chemo use 3.2%/4.1% of survivors (Table 6),success
+https://pubmed.ncbi.nlm.nih.gov/39887747/,Haslam Olivier Prasad IJC 2025 abstract,2026-12-11,ICI eligibility 56.55% in 2023,success
+https://www.gov.uk/government/statistics/sact-activity-dashboard-january-2026-update,SACT Activity Dashboard Jan 2026 (gov.uk stub),2026-12-11,none,failure: no numbers on page
+https://digital.nhs.uk/data-and-information/publications/statistical/sact-activity-dashboard/january-2026-update,NHS England Digital SACT activity dashboard,2026-12-11,none,failure: HTTP 403
+https://digital.nhs.uk/ndrs/data/data-outputs/cancer-data-hub/sact-activity,NDRS SACT activity page,2026-12-11,none,failure: HTTP 403
+https://nhsd-ndrs.shinyapps.io/sact_activity/,NDRS SACT activity Shiny dashboard,2026-12-11,none,failure: JS app did not render
+https://webarchive.nationalarchives.gov.uk/ukgwa/2026/https://digital.nhs.uk/ndrs/data/data-stories/sact-data-story,NDRS SACT data story (UK Gov Web Archive),2026-12-11,none,failure: HTTP 405
+https://www.astrazeneca.co.uk/content/dam/intelligentcontent/unbranded/astrazeneca/uk/en/pdf/articles/streamlining-capacity-briefing-SACT-DIGITAL.pdf,AstraZeneca UK SACT capacity briefing Jan 2025 (reproduces NDRS data),2026-12-11,"England unique SACT patients 2019-2023: 220,961 -> 263,431",success
+https://www.rcr.ac.uk/media/updj5x5h/rcr-policy_policy-briefing-the-sact-capacity-crisis-in-the-nhs.pdf,RCR policy briefing SACT capacity crisis 2023,2026-12-11,"~3.5M SACT doses 2021/22; +6-8%/yr",success
+https://www.cancerdata.nhs.uk/covid-19/sact,NHS cancer data COVID SACT,2026-12-11,none,failure: timeout
+https://discovery.ucl.ac.uk/10116935/3/Hackshaw_COVID-19%20and%20SACT%20in%20England%205th%20Oct%202020.pdf,Clark/Hackshaw 2020 COVID and SACT in England,2026-12-11,Blueteq monthly registrations (low relevance),success
+https://publichealthscotland.scot/publications/systemic-anti-cancer-therapy-sact-activity/systemic-anti-cancer-therapy-activity-10-december-2026/,PHS Scotland SACT activity Dec 2026,2026-12-11,none,failure: figures only in dashboard
+https://ncci.canceraustralia.gov.au/treatment/systemic-anti-cancer-therapy-treatment-activity/systemic-anti-cancer-therapy-treatment,Cancer Australia NCCI SACT treatment activity,2026-12-11,none (search snippet only),failure: HTTP 403
+https://ncci.canceraustralia.gov.au/node/491,Cancer Australia NCCI SACT node,2026-12-11,none,failure: HTTP 403
+https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8329989/fullTextXML,Daniels et al. Lancet Reg Health West Pac 2021 (Australia PBS 10% sample),2026-12-11,monthly initiation/discontinuation rates of antineoplastics (Table 1),success
+https://pmc.ncbi.nlm.nih.gov/articles/PMC8329989/,Daniels et al. 2021 (PMC page),2026-12-11,none,failure: bot verification page
+https://www.ebi.ac.uk/europepmc/webservices/rest/PMC5230838/fullTextXML,de Moor et al. 2016 (Europe PMC XML),2026-12-11,none,failure: HTTP 500
+https://pmc.ncbi.nlm.nih.gov/articles/PMC5230838/,de Moor et al. Public Health Rep 2016 (MEPS 2011),2026-12-11,6.6% of survivors currently receiving treatment,success
+https://www.iqvia.com/insights/the-iqvia-institute/reports-and-publications/reports/global-oncology-trends-2025,IQVIA Global Oncology Trends 2025 web summary,2026-12-11,"$252Bn 2024 oncology spend; +11.9%/yr 2020-24; full report registration-gated (not accessed)",success
+https://www.iqvia.com/insights/the-iqvia-institute/reports-and-publications/reports/global-oncology-trends-2019,IQVIA Global Oncology Trends 2019,2026-12-11,none,failure: served 2025 content
+https://www.gov.uk/government/publications/chemotherapy-radiotherapy-and-surgical-tumour-resections-in-england/chemotherapy-radiotherapy-and-surgical-tumour-resections-in-england,PHE Chemotherapy radiotherapy and surgical tumour resections in England (2013-2016 diagnoses),2026-12-11,treatment combination shares (chemo ~27% of diagnoses),success
+https://ukhsa.blog.gov.uk/2018/07/17/seven-things-we-learned-from-our-latest-cancer-treatment-data,PHE/UKHSA blog 2018,2026-12-11,chemo % by age (34% age 60-69 to 9% age 80+),success
+https://tlcr.amegroups.org/article/view/90733/html,Netherlands NSCLC ICI trends,2026-12-11,none,failure: not fetched (search snippet only)
+https://pmc.ncbi.nlm.nih.gov/articles/PMC11869531/,Dutch mRCC immunotherapy cohort,2026-12-11,none,failure: not fetched (search snippet only)

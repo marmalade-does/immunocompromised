@@ -1,0 +1,27 @@
+check,model,anchor,ratio_model_to_anchor,anchor_source,note
+Global PLHIV 2000 (M),27.87278386944,27.9,0.9990245114494624,UNAIDS/WHO (user anchor),
+Global PLHIV 2024 (M),40.79210255782001,40.8,0.9998064352406866,UNAIDS/WHO (user anchor),
+US immunocompromised % of adults 2013,2.210245108693861,2.7,0.8186092995162447,"Harpaz JAMA 2016 (NHIS 2013, adults)",model numerator includes children
+US immunocompromised % of adults 2021,2.586614493851417,6.6,0.3919112869471844,Martinson & Lapham JAMA 2024 (NHIS 2021),"self-report, new questions"
+US % of all ages 2022 (claims),2.066974579658127,2.9,0.7127498550545266,EPOCH-US claims 2022,
+England/UK % age 12+ 2022 (UK as proxy),2.2713497043844693,3.9,0.5823973600985819,INFORM broad (Evans 2023),INFORM broad includes any solid tumour <=5y
+Germany % age 12+ 2021,2.114158998946915,2.81,0.7523697505149164,German SHI claims,
+France % adults 2018,2.2733627439090114,1.4,1.6238305313635797,Wyplosz 2021 (SNDS),
+Israel % adults 2019,2.4307630185644022,2.0,1.2153815092822011,Maccabi (Shapiro Ben David 2022),
+"Global SOT procedures 2023, GODT-reported sum",172409.0,172409.0,1.0,GODT 2023 global report,
+"Global SOT procedures 2023, gap-filled (model)",180666.49724667458,172000.0,1.0503866118992709,"GODT (~172,000; user anchor)",model adds imputed non-reporting countries
+US kidney functioning grafts 2024,281302.28326169116,286061.0,0.9833646783787066,USRDS ADR 2026 Table D.1,
+UK kidney functioning grafts 2024,41579.828477816554,44900.0,0.9260540863656248,NHSBT (31 Mar 2024),
+UK liver recipients 2024,13074.468680643611,12200.0,1.0716777607084926,NHSBT annual report (31 Mar 2024),anchor approximate; see research/transplant_prevalence_nhsbt.csv
+Australia kidney functioning grafts 2016,10560.738248206115,11036.0,0.9569353251364728,ANZDATA Table 7.1,
+Canada kidney functioning grafts 2024 (excl. Quebec anchor),24606.101876818502,19940.0,1.2340071151864846,CIHI CORR Table 15A (excl. Quebec),model includes Quebec (~22% of population)
+Global cancer incidence 2002 (excl. NMSC from 2018),12070499.353867266,10900000.0,1.107385261822685,GLOBOCAN edition papers,2002-2012 editions: NMSC treatment unclear; method changes between editions
+Global cancer incidence 2008 (excl. NMSC from 2018),13782630.89699763,12700000.0,1.0852465273226481,GLOBOCAN edition papers,2002-2012 editions: NMSC treatment unclear; method changes between editions
+Global cancer incidence 2012 (excl. NMSC from 2018),15044576.296832692,14100000.0,1.0669912267257229,GLOBOCAN edition papers,2002-2012 editions: NMSC treatment unclear; method changes between editions
+Global cancer incidence 2018 (excl. NMSC from 2018),17208913.67834956,17000000.0,1.0122890399029152,GLOBOCAN edition papers,2002-2012 editions: NMSC treatment unclear; method changes between editions
+Global cancer incidence 2020 (excl. NMSC from 2018),17959400.44352258,18100000.0,0.9922320687029049,GLOBOCAN edition papers,2002-2012 editions: NMSC treatment unclear; method changes between editions
+Global cancer incidence 2022 (excl. NMSC from 2018),18647077.482052326,18740000.0,0.9950414878363034,GLOBOCAN edition papers,2002-2012 editions: NMSC treatment unclear; method changes between editions
+HIC bottom-up / top-down 2013,21560202.0,22543519.0,0.9563813883715315,top-down core anchor fit,difference > 30% triggers investigation (see METHODS.md)
+HIC bottom-up / top-down 2018,24690223.0,24543920.0,1.0059608652570575,top-down core anchor fit,difference > 30% triggers investigation (see METHODS.md)
+HIC bottom-up / top-down 2021,26529152.0,25619343.0,1.035512581255499,top-down core anchor fit,difference > 30% triggers investigation (see METHODS.md)
+HIC bottom-up / top-down 2024,29000795.0,27174362.0,1.0672116239564335,top-down core anchor fit,difference > 30% triggers investigation (see METHODS.md)

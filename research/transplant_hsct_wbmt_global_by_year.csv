@@ -1,0 +1,29 @@
+# Source: WBMT global activity surveys - Gratwohl et al. JAMA 2010;303:1617 (2006, PMC3219875); Gratwohl et al. Haematologica 2013;98:1282 (2006-2008, PDF Table 1/text); Niederwieser et al. BMT 2016;51:778 (2012, PMC4889523 Table 1); Niederwieser et al. BMT 2019 (2006/2013 AFR/EMR vs global, PMC6363888 Table 1); Niederwieser et al. Haematologica 2022;107:1045 (2006 vs 2016, Table 1); Atsuta et al. Haematologica 2024;109:3282 (2007 vs 2018, Table 1). Counts = patients receiving FIRST HCT in year. Region codes are WHO-based (EUR incl. Turkey & Israel; SEAR/WPR incl. Australia/NZ; AMR North = US+Canada; AMR Latin = Middle+South America; EMR/AFR). TR = HCT per 10 million population. Projections flagged in 'type'. Accessed 2026-12-11.
+year,region,total,allo,auto,teams,countries,TR_per_10M,type,source,notes
+2006,World,50417,21516,28901,1327,71,,reported,Gratwohl JAMA 2010 abstract,"first-ever WBMT report; later WBMT papers revise 2006 to 46,563"
+2006,World,46563,20333,26230,1327,,,reported,Niederwieser Haematologica 2022 Table 1; Gratwohl Haematologica 2013 text,"revised figure used in all later WBMT trend papers"
+2006,EUR,24216,9128,15088,,,,reported,Niederwieser Haematologica 2022 Table 1,
+2006,North America,12188,5458,6730,,,,reported,Niederwieser Haematologica 2022 Table 1,
+2006,SEAR/WPR,7096,4058,3038,,,,reported,Niederwieser Haematologica 2022 Table 1,
+2006,Latin America,1833,886,947,,,,reported,Niederwieser Haematologica 2022 Table 1,
+2006,EMR/AFR,1230,803,427,,,,reported,Niederwieser Haematologica 2022 Table 1; BMT 2019 Table 1,
+2007,World,48709,21904,26805,,68,,reported,Atsuta Haematologica 2024 Table 1,"= 146,808 (2006-08 total, Gratwohl 2013) - 46,563 - 51,536"
+2008,World,51536,,,1407,,,reported,Gratwohl Haematologica 2013 text,"'increased from 46,563 in 2006 to 51,536 in 2008 (+10%)'"
+2012,World,68146,31926,36220,1566,77,,reported,Niederwieser BMT 2016 abstract/Table 1,"TR range 0.1-1001 per 10M"
+2013,World,71036,33572,37464,1570,78,128.5,reported,Niederwieser BMT 2019 Table 1/abstract,"Europe 47%, AMR 30%, SEA/WPR 20%, AFR/EMR 3%"
+2013,EMR/AFR,2331,1354,977,29,12,32.8,reported,Niederwieser BMT 2019 abstract/Table 1,
+2016,World,82718,38425,44293,1662,86,,reported,Niederwieser Haematologica 2022 Table 1,"'Information from 2016 onwards is given as prediction based on currently available incomplete and non-validated data'"
+2016,EUR,37368,15422,21946,,,438.5,reported,Niederwieser Haematologica 2022 Table 1 + abstract,
+2016,North America,20144,8138,12006,,,560.8,reported,Niederwieser Haematologica 2022 Table 1 + abstract,
+2016,SEAR/WPR,18789,11905,6884,,,53.6,reported,Niederwieser Haematologica 2022 Table 1 + abstract,
+2016,Latin America,4196,1635,2561,,,76.7,reported,Niederwieser Haematologica 2022 Table 1 + abstract,
+2016,EMR/AFR,2221,1325,896,,,27.8,reported,Niederwieser Haematologica 2022 Table 1 + abstract,"text: EMR 36 TR, Africa 9 TR"
+2017,World,86844,,,,,,projection,Niederwieser Haematologica 2022 text,"'Projecting a frequency of at least 86,844 HCT for 2017'"
+2018,World,89510,,,,,,projection,Niederwieser Haematologica 2022 text,"projection superseded by 93,105 reported in Atsuta 2024"
+2018,World,93105,44425,48680,1768,89,,reported,Atsuta Haematologica 2024 Table 1,
+2018,EUR,40303,17031,23272,,,,reported,Atsuta Haematologica 2024 Table 1,total derived = allo+auto
+2018,EMR/AFR,3303,1848,1455,,,,reported,Atsuta Haematologica 2024 Table 1,total derived = allo+auto
+2018,SEAR/WPR,22698,14587,8111,,,,reported,Atsuta Haematologica 2024 Table 1,total derived = allo+auto
+2018,AMR North,21466,8787,12679,,,,reported,Atsuta Haematologica 2024 Table 1,total derived = allo+auto
+2018,AMR Latin,5335,2172,3163,,,,reported,Atsuta Haematologica 2024 Table 1,total derived = allo+auto
+2019,World,1500000,,,,,,cumulative_projection,Niederwieser Haematologica 2022 abstract,"'Assuming a frequency of 84,000/year, 1.5 million HCT were performed by 2019 since 1957' (cumulative 1957-2016 = 1,298,897)"

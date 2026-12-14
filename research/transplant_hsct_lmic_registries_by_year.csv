@@ -1,0 +1,16 @@
+# Source: national/regional HCT activity surveys outside EBMT/CIBMTR, abstracts read via Europe PMC 2026-12-11 (and PMC article page for India). Counts as stated in abstracts (first HCT unless noted). World Bank income group at time of data shown for convenience (China UMIC; Pakistan, India LMIC; Latin America mostly UMIC). Use to cross-check LMIC share of WBMT totals.
+country_or_region,year,total,allo,auto,teams,source,pmid_or_pmcid,notes
+China (CBMTRG),2008-2019 cumulative,58914,,,,"Xu LP et al. BMT 2021",PMC8385702,"'Between 2008 and 2019, 58,914 HSCTs were reported'"
+China (CBMTRG),2019,12323,9597,,149,"Xu LP et al. BMT 2021",PMC8385702,"allo 78%; autologous under-reported in CBMTRG (CSCO auto group reported 4,556 first auto-HCT for lymphoma+MM in 2019 - Research Square preprint 10.21203/rs.3.rs-1747890/v1, published BMT 2023 PMID 36528754)"
+China (CBMTRG),2020,13415,10042,,166,"Xu LP et al. TCT 2023",PMC9671625,
+China (CBMTRG),2021,18110,12744,,174,"Xu LP et al. TCT 2023",PMC9671625,
+China (CBMTRG),2022,18194,12632,6562,193,"Xu LP et al. BMT 2024",39322652,"abstract internally inconsistent: 12,632+6,562=19,194 not 18,194"
+China (CBMTRG),2023,21714,,,212,"Xu LP et al. BMT 2024",39322652,"'the number of allogeneic HSCTs exceeded 15,000, maintaining a 69% share'"
+Latin America (LABMT; 14 countries),2018,5642,2196,3249,127,"LABMT 2018 activity survey, BMT 2022",35347244,"5642 HCT in 5445 patients; split is patients; TR 85/10M (51 auto, 34 allo)"
+Latin America (LABMT; 12 countries),2022,6767,2646,4121,166,"LABMT BMT 2025",PMC12234349,"TR 103/10M"
+Pakistan (PBMT; 12 centres),2021-2022 cumulative,806,595,211,12,"PBMT J Transplant 2023",PMC10555501,"auto derived = 806-595"
+India (ISBMT registry),1983-2022 cumulative,26843,15677,11166,114,"Nair et al. MJAFI 2023",PMC10654369,"114 centres (89 reporting) as of 30 Dec 2022; 80.96% of transplants performed 2012-2022"
+India (ISBMT registry),2013,,560,,,"Haplo HSCT in India review",PMC11246363,"via WebSearch snippet only - 'increased from 62 (of 560 allogeneic HSCTs) in 2013 to 683 (of 1665 allogeneic HSCTs) in 2022' - NOT verified on page"
+India (ISBMT registry),2022,,1665,,,"Haplo HSCT in India review",PMC11246363,"NOT verified on page (see above)"
+EMR/AFR (WBMT),2006,1230,803,427,,"Niederwieser BMT 2019",PMC6363888,
+EMR/AFR (WBMT),2013,2331,1354,977,29,"Niederwieser BMT 2019",PMC6363888,"TR 32.8 vs world 128.5"

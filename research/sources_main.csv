@@ -1,0 +1,24 @@
+url,title,access_date,what_taken,status
+https://api.worldbank.org/v2/country?format=json&per_page=400,World Bank API country metadata,2026-12-11,current income group (FY2027) and region for 217 economies,success
+https://api.worldbank.org/v2/country/all/indicator/<IND>,World Bank WDI API (population total; 5-year age groups by sex; diabetes %; wasting %; HIV indicators),2026-12-11,country-year population by age/sex 1995-2024 and covariates,success
+https://databankfiles.worldbank.org/public/ddpext_download/site-content/OGHIST.xlsx,World Bank OGHIST (stable filename),2026-12-11,historical income classification FY89-FY23 (stale: stops at FY23); used only as cross-check,success (stale)
+https://databankfiles.worldbank.org/public/ddpext_download/site-content/CLASS.xlsx,World Bank CLASS (stable filename),2026-12-11,nothing: file is the July 2022 classification (stale),failure: stale vintage
+https://ddh-openapi.worldbank.org/resources/DR0090755/download/,World Bank OGHIST via DDH,2026-12-11,nothing,failure: HTTP 404
+https://datacatalogapi.worldbank.org/ddhxext/DatasetDownload?dataset_unique_id=0037712,World Bank Data Catalog API (historical classification dataset),2026-12-11,nothing,failure: HTTP 429 rate-limited
+https://datahub.io/core/world-bank-income-groups,DataHub mirror of World Bank historical income groups (FY1989-FY2027),2026-12-11,year-specific income group; FY2027 verified identical to World Bank API for all 217 economies,success (secondary mirror; verified)
+https://ghoapi.azureedge.net/api/HIV_0000000001,WHO GHO: estimated number of people living with HIV,2026-12-11,country-year PLHIV (UNAIDS/WHO estimates),success
+https://ghoapi.azureedge.net/api/HIV_ARTCOVERAGE,WHO GHO: ART coverage among PLHIV (%),2026-12-11,country-year ART coverage,success
+https://ourworldindata.org/grapher/share-of-population-with-cancer.csv,OWID (IHME GBD cancer prevalence),2026-12-11,nothing,failure: HTTP 403 non-redistributable GBD data
+https://ourworldindata.org/grapher/number-of-people-with-cancer.csv,OWID (IHME GBD cancer prevalence counts),2026-12-11,nothing,failure: HTTP 403 non-redistributable GBD data
+https://ourworldindata.org/grapher/rheumatoid-arthritis-prevalence.csv,OWID (GBD rheumatoid arthritis),2026-12-11,nothing,failure: HTTP 404 no such chart
+https://vizhub.healthdata.org/gbd-results/,IHME GBD Results Tool,2026-12-11,nothing,failure: login required (manual download instructions in METHODS.md)
+https://www.hiv.gov/hiv-basics/overview/data-and-trends/statistics,hiv.gov U.S. Statistics (fetched via web-fetch agent; curl blocked),2026-12-11,US PLHIV ~1.2M end-2022 (national anchor),success
+https://www.cdc.gov/hiv-data/nhss/estimated-hiv-incidence-and-prevalence.html,CDC estimated HIV incidence and prevalence,2026-12-11,nothing (saved denial page data/raw/hiv_national/cdc_estimated_incidence_prevalence_ACCESS_DENIED.html),failure: HTTP 403 Access Denied
+https://stacks.cdc.gov/view/cdc/156513/cdc_156513_DS1.pdf,CDC HIV Surveillance Supplemental Report 29(1) 2018-2022,2026-12-11,nothing (denial page saved as data/raw/hiv_national/cdc_stacks_156513_ACCESS_DENIED.html),failure: HTTP 403 Access Denied
+https://weekly.chinacdc.cn/fileCCDCW/journal/article/ccdcw/2024/48/PDF/240594.pdf,China CDC Weekly 2024;6(48),2026-12-11,China ~1.3M PLHIV end-2023,success
+https://www.ebi.ac.uk/europepmc/webservices/rest/PMC2992614/fullTextXML,Wang et al. Int J Epidemiol 2010 (China PLHIV 2003-09),2026-12-11,"China PLHIV 0.84/0.65/0.70/0.74M (2003/05/07/09)",success
+https://www.who.int/europe/news-room/19-12-2023-on-the-frontline-of-the-fight-against-hiv--ukraine-s-resilience-and-who-s-support,WHO/Europe news Ukraine HIV 2023,2026-12-11,"Ukraine registered PLHIV 158,803",success
+https://bianet.org/haber/why-are-hiv-cases-increasing-in-turkey-291615,bianet: HIV cases in Turkey,2026-12-11,"Turkey 41,732 cumulative reported cases to Nov 2023",success
+https://naco.mohfw.gov.in/wp-content/uploads/2024/04/India-HIV-Estimates.pdf,NACO India HIV Estimates 2021 fact sheets (PDF saved in data/raw/hiv_national),2026-12-11,"India PLHIV 2.401M (2021); adult prevalence 0.55/0.32/0.21% (2000/2010/2021)",success
+https://canapi.iarc.who.int/api/globocan/v3/2024/data/rate/0/0/900_987_988_989_990/40/?ages_group=<a>_<a>,IARC GCO API: GLOBOCAN 2024 age-specific incidence by WB income group,2026-12-11,age-specific incidence rates (bands 0-14 and all ages) for demographic back-cast,success
+https://ghdx.healthdata.org/gbd-results-tool,IHME GBD Results Tool,2026-12-11,nothing; login required; manual download steps in METHODS.md (hook data/raw/manual/gbd/),failure: login required

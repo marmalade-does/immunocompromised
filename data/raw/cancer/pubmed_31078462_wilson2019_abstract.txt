@@ -1,0 +1,74 @@
+1. Lancet Oncol. 2019 Jun;20(6):769-780. doi: 10.1016/S1470-2045(19)30163-9. Epub
+ 2019 May 8.
+
+Estimates of global chemotherapy demands and corresponding physician workforce 
+requirements for 2018 and 2040: a population-based study.
+
+Wilson BE(1), Jacob S(2), Yap ML(3), Ferlay J(4), Bray F(4), Barton MB(2).
+
+Author information:
+(1)University of New South Wales, Sydney, NSW, Australia; Collaboration for 
+Cancer Outcomes, Research and Evaluation, Ingham Institute for Applied Medical 
+Research, Liverpool, NSW, Australia; Kinghorn Cancer Centre, St Vincent's 
+Hospital, Darlinghurst, NSW, Australia. Electronic address: 
+brooke.wilson2@svha.org.au.
+(2)University of New South Wales, Sydney, NSW, Australia; Collaboration for 
+Cancer Outcomes, Research and Evaluation, Ingham Institute for Applied Medical 
+Research, Liverpool, NSW, Australia.
+(3)University of New South Wales, Sydney, NSW, Australia; Collaboration for 
+Cancer Outcomes, Research and Evaluation, Ingham Institute for Applied Medical 
+Research, Liverpool, NSW, Australia; Liverpool Cancer Therapy Centre, Liverpool 
+Hospital, Liverpool, NSW, Australia; Macarthur Cancer Centre, Campbelltown 
+Hospital, Campbelltown, NSW, Australia; School of Medicine, Western Sydney 
+University, Campbelltown, NSW, Australia; School of Public Health, Sydney 
+Medical School, University of Sydney, Sydney, NSW, Australia.
+(4)Section of Cancer Surveillance, International Agency for Research on Cancer, 
+Lyon, France.
+
+Erratum in
+    Lancet Oncol. 2019 Jul;20(7):e346. doi: 10.1016/S1470-2045(19)30375-4.
+
+Comment in
+    Lancet Oncol. 2019 Jun;20(6):742-743. doi: 10.1016/S1470-2045(19)30284-0.
+    Cancer. 2019 Sep 15;125(18):3099. doi: 10.1002/cncr.32480.
+
+BACKGROUND: The incidence of cancer (excluding non-melanomatous skin cancers) is 
+projected to rise from 17·0 million to 26·0 million between 2018 and 2040. A 
+large proportion of these patients would be likely to derive benefit from 
+chemotherapy, but no studies so far have quantified current and projected global 
+chemotherapy demands. We aimed to estimate changes in national, regional, and 
+global demands for first-course chemotherapy and the cancer physician workforce 
+between 2018 and 2040 if all patients were treated according to best-practice 
+evidence-based guidelines.
+METHODS: Data for the incidence of 29 types of cancer in 183 countries in 2018, 
+and projections of incidence in 2040, were obtained from GLOBOCAN 2018. Optimal 
+chemotherapy utilisation from evidence-based guidelines was applied to these 
+incidence data to generate the number of new patients requiring first-course 
+chemotherapy in 2018 and 2040. We then estimated the corresponding cancer 
+physician workforce required to deliver this chemotherapy (on the basis of 
+physicians seeing 150 new patients requiring chemotherapy per year). We did 
+sensitivity analyses to investigate how cancer stage at presentation affected 
+chemotherapy demands. We also did sensitivity analyses to explore changes to 
+workforce requirements if each physician was seeing 100 new patients requiring 
+chemotherapy per year or 300 new patients requiring chemotherapy per year.
+FINDINGS: Between 2018 and 2040, the number of patients requiring first-course 
+chemotherapy annually will increase from 9·8 million to 15·0 million, a relative 
+increase of 53%. The estimated proportion of patients needing chemotherapy who 
+reside in low-income or middle-income countries was 63% (6 162 240 of 9 782 783) 
+in 2018, and will be 67% (10 071 049 of 14 984 560) in 2040. The most common 
+indications for chemotherapy worldwide in 2040 will be lung cancer (accounting 
+for 2 455 137 [16·4%] of 14 984 560 cases eligible for chemotherapy), breast 
+cancer (1 898 740 [12·7%]), and colorectal cancer (1 678 153 [11·1%]). We 
+estimated that, in 2018, 65 000 cancer physicians were required worldwide to 
+deliver optimal chemotherapy-a figure that we estimate will rise to 100 000 by 
+2040 (with estimates ranging from from 50 000 to 150 000, depending on 
+workload).
+INTERPRETATION: Strategic investments in chemotherapy service provision and 
+cancer physicians are needed to meet the projected increased demand for 
+chemotherapy in 2040.
+FUNDING: None.
+
+Copyright © 2019 Elsevier Ltd. All rights reserved.
+
+DOI: 10.1016/S1470-2045(19)30163-9
+PMID: 31078462 [Indexed for MEDLINE]

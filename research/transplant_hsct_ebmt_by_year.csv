@@ -1,0 +1,28 @@
+# Source: EBMT annual activity survey reports (Gratwohl/Baldomero/Passweg et al., Bone Marrow Transplant 2001-2026; 2000 from Gratwohl Int J Hematol 2002;76 Suppl1:386-392; 2023 cross-checked with EBMT 2025 Annual Meeting poster). Values transcribed from abstracts via Europe PMC REST API on 2026-12-11. Coverage = Europe + collaborating non-European countries (e.g., 2024: 42 European + 12 collaborating incl. Iran, Saudi Arabia, Algeria, Nigeria, South Africa). split_basis: 'patients_first_HCT' = allo/auto split refers to patients receiving 1st HCT; 'all_HCT' = split refers to all HCT procedures incl. re-transplants. total_hct_derived=1 means total computed as first + additional (re-/multiple) transplants reported in the abstract.
+year,total_hct,total_hct_derived,first_hct_patients,allo,auto,split_basis,centres,countries,pmid,doi,notes
+1999,21430,0,18720,5879,12841,patients_first_HCT,580,35,11436100,10.1038/sj.bmt.1702995,"additional 562 allo + 2148 auto re-/multiple"
+2000,19136,0,,,,unclear,619,,12430888,10.1007/bf03165290,"'in the year 2000, 619 teams reported 19,136 HSCT (33% allogeneic, 67% autologous)'; likely first HSCT only"
+2001,22832,1,19576,6413,13163,patients_first_HCT,596,35,12476273,10.1038/sj.bmt.1703819,"+3256 re-/multiple (868 allo, 2658 auto... as printed)"
+2002,24154,1,20207,6915,13292,patients_first_HCT,586,39,15517006,10.1038/sj.bmt.1704653,"+3947 re-/multiple"
+2003,25207,1,21028,7091,13937,patients_first_HCT,597,42,16086045,10.1038/sj.bmt.1705104,"+4179 re-/multiple"
+2004,26594,1,22216,7407,14809,patients_first_HCT,592,43,16757972,10.1038/sj.bmt.1705377,"38 European + 5 affiliated countries; +4378 re-/multiple"
+2005,27941,1,24168,8890,15278,patients_first_HCT,597,43,17213849,10.1038/sj.bmt.1705555,"+3773 re-/multiple"
+2006,28740,1,25050,9661,15389,patients_first_HCT,605,43,18084334,10.1038/sj.bmt.1705956,"+3690 re-/multiple"
+2007,29169,1,25563,10072,15491,patients_first_HCT,613,42,19169283,10.1038/bmt.2009.7,"+3606 additional"
+2008,30293,0,26810,,,patients_first_HCT,615,45,20348970,10.1038/bmt.2010.69,"first transplants 40% allo / 60% auto (counts not in abstract)"
+2009,31322,0,28033,,,patients_first_HCT,624,43,21358689,10.1038/bmt.2011.11,"first transplants 41% allo / 59% auto"
+2010,33362,0,30012,12276,17736,patients_first_HCT,634,48,22543746,10.1038/bmt.2012.66,"48 countries contacted"
+2011,35660,0,32075,13470,18605,patients_first_HCT,651,48,23584439,10.1038/bmt.2013.51,
+2012,37818,0,33678,14165,19513,patients_first_HCT,661,48,24637898,10.1038/bmt.2014.55,
+2013,39209,0,34809,14950,19859,patients_first_HCT,658,48,25642761,10.1038/bmt.2014.312,
+2014,40829,0,36469,15765,20704,patients_first_HCT,656,47,26901709,10.1038/bmt.2016.20,
+2015,42171,0,37626,16030,21596,patients_first_HCT,655,48,28287639,10.1038/bmt.2017.34,
+2016,43636,0,39313,16507,22806,patients_first_HCT,679,49,29540849,10.1038/s41409-018-0153-1,
+2017,45418,0,41100,17155,23945,patients_first_HCT,683,50,30728439,10.1038/s41409-019-0465-9,
+2018,47468,0,42901,19630,27838,all_HCT,701,50,32066864,10.1038/s41409-020-0826-4,
+2019,48512,0,43581,19798,28714,all_HCT,700,51,33623153,10.1038/s41409-021-01227-8,
+2020,45364,0,41016,18796,26568,all_HCT,690,,35194156,10.1038/s41409-022-01604-x,"SARS-CoV-2 pandemic dip"
+2021,47412,0,43109,19806,27606,all_HCT,694,,36879108,10.1038/s41409-023-01943-3,
+2022,46143,0,41854,19011,27132,all_HCT,689,54,38438647,10.1038/s41409-024-02248-9,"countries = responding (54 contacted per 2022 report)"
+2023,47731,0,43902,20485,27246,all_HCT,696,50,39939433,10.1038/s41409-025-02524-2,"EBMT poster: 1st-HCT patients 19368 allo / 24534 auto; re/additional 1117 allo / 2712 auto"
+2024,47204,0,43791,21023,26181,all_HCT,688,53,42203900,10.1038/s41409-026-02919-9,"742 centres in 54 countries contacted; >1 million HCT reported since 1990"
