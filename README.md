@@ -8,6 +8,6 @@ I found these results really interesting and was going to write a document about
 
 Some very quick high-level though:
 * Immunodeficiency is rising in HICs but not in LMICs. Most of the rise is probably because of long-term immunosupressive drugs. 
-* While HIV rates have fallen a lot in LMICs (🥳) immunodeficiency has remained flat because of a proportional increase in long-term immunosupressive drugs (😑).
+* While HIV rates have fallen a lot in LMICs (🥳), though it's unsure if immunodeficiency has fallen; there was an increase in long-term immunosupressive drugs -- however the data on long-term immunosupressive drug usage in LMICs is very bad/boarderline non-existant.
 * I didn't -but should- research what is causing this increase in long-term immunosupressive drug use, or how much this increases rates of fungal disease. -> I would like to know this.
 
